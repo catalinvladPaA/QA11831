@@ -32,38 +32,38 @@
   ],
   "OnActions": [
     {
-      "GlobalId": "44ff7626-bb54-41fe-a182-417058ee154d",
+      "GlobalId": "5f18e21b-41dd-40b6-99c3-b8882052f15c",
       "ActionType": "ExecuteActions",
       "Description": "Level 1 - outer group",
       "OrderIndex": 0,
       "IsDisabled": false,
       "ActionParameters": [
         {
-          "GlobalId": "51f8d83a-3f82-406f-8238-506ec63dd8c7",
+          "GlobalId": "83b49dc8-5191-4751-8b9b-6ce8549e094c",
           "Name": "ActionList",
           "Value": {
             "Actions": [
               {
-                "GlobalId": "7f4e2bd7-abb1-43f0-8fe8-1daba56a9ca8",
+                "GlobalId": "766c11dd-f744-489a-b99e-96013f9c905a",
                 "ActionType": "ApplyTokens",
                 "Description": "Level 2 - build answer",
                 "OrderIndex": 0,
                 "IsDisabled": false,
                 "ActionParameters": [
                   {
-                    "GlobalId": "574acc5e-808c-4e3a-ab83-6b5f19b96165",
+                    "GlobalId": "83eceacb-cc22-4428-9f18-40fd378803a8",
                     "Name": "RecursionCount",
                     "Value": "1",
                     "IsExpression": false,
                     "OrderIndex": 0
                   },
                   {
-                    "GlobalId": "6b5def75-2798-4bc1-9372-6416768756d0",
+                    "GlobalId": "7fe32f78-6825-4034-8103-f9183ee4e965",
                     "Name": "Tokens",
                     "Value": [
                       {
                         "name": "Answer",
-                        "value": "Posted by [Who]"
+                        "value": "Posted by [Who] - retest after update"
                       }
                     ],
                     "IsExpression": false,
@@ -81,14 +81,14 @@
       "Metadata": {}
     },
     {
-      "GlobalId": "0d4359d6-4160-4e8d-9097-cee7cd410145",
+      "GlobalId": "016095da-ac49-4477-9b15-d4c2f96e6ac4",
       "ActionType": "JsonObject",
       "Description": "Answer",
       "OrderIndex": 1,
       "IsDisabled": false,
       "ActionParameters": [
         {
-          "GlobalId": "4ac5d14e-2352-4cc6-9cbf-8d4f6012a145",
+          "GlobalId": "0abdbe4d-c9ec-458b-b043-1b61ac1f4305",
           "Name": "Fields",
           "Value": [
             {
@@ -100,7 +100,7 @@
           "OrderIndex": 0
         },
         {
-          "GlobalId": "9a6ffc86-c9f9-4269-b5f8-cc373feb6e22",
+          "GlobalId": "51d53e9b-71d3-421e-b1d4-efe7d0b531ba",
           "Name": "HttpCode",
           "Value": "200",
           "IsExpression": false,

@@ -29,33 +29,33 @@
   ],
   "ActionStack": [
     {
-      "GlobalId": "f7c639a1-0a0f-40ee-8403-de489f85e820",
+      "GlobalId": "c4390153-fb4a-4261-b866-2328332fcc29",
       "ActionType": "ExecuteActions",
       "Description": "Level 1 - outer group",
       "OrderIndex": 0,
       "IsDisabled": false,
       "ActionParameters": [
         {
-          "GlobalId": "4efe744c-71c9-46da-bc10-207f9beababe",
+          "GlobalId": "b2fa7281-65d5-48ba-b8e6-71c68ed5c2e5",
           "Name": "ActionList",
           "Value": {
             "Actions": [
               {
-                "GlobalId": "213d02b1-c475-4238-b8c2-5cda0d6fb1f9",
+                "GlobalId": "be3c7777-b482-4c94-b8fa-e00b708d62a8",
                 "ActionType": "ApplyTokens",
                 "Description": "Level 2 - set greeting",
                 "OrderIndex": 0,
                 "IsDisabled": false,
                 "ActionParameters": [
                   {
-                    "GlobalId": "12dd0937-6efc-4af6-bb67-a635ee9fb107",
+                    "GlobalId": "6b7c13c4-d65e-469b-bd24-b755b5686cb3",
                     "Name": "RecursionCount",
                     "Value": "1",
                     "IsExpression": false,
                     "OrderIndex": 0
                   },
                   {
-                    "GlobalId": "a9d49e20-3aed-435d-a76a-077729828762",
+                    "GlobalId": "967dc30a-f7a8-4987-a2ce-42a82b1312a1",
                     "Name": "Tokens",
                     "Value": [
                       {
@@ -70,38 +70,38 @@
                 "Metadata": {}
               },
               {
-                "GlobalId": "cb59780b-f100-49d9-b0d3-8a6fac89c588",
+                "GlobalId": "43080b57-8010-4540-8f8f-4c0fe96b3451",
                 "ActionType": "ExecuteActions",
                 "Description": "Level 2 - inner group",
                 "OrderIndex": 1,
                 "IsDisabled": false,
                 "ActionParameters": [
                   {
-                    "GlobalId": "a972c66f-cea6-46f0-85d0-92a39ee7fff6",
+                    "GlobalId": "cf62eb57-e27e-436f-8974-3c9a8b024e5d",
                     "Name": "ActionList",
                     "Value": {
                       "Actions": [
                         {
-                          "GlobalId": "1f342a39-3a35-4890-88c6-b275f27a7daf",
+                          "GlobalId": "535a1366-2bab-467d-a4d7-29fa8f0b9029",
                           "ActionType": "ApplyTokens",
                           "Description": "Level 3 - deepest action",
                           "OrderIndex": 0,
                           "IsDisabled": false,
                           "ActionParameters": [
                             {
-                              "GlobalId": "5929c1df-2b99-47ad-913d-0d99aded84e7",
+                              "GlobalId": "fe180fcf-2001-437f-a9f3-fd1b5b321b9a",
                               "Name": "RecursionCount",
                               "Value": "1",
                               "IsExpression": false,
                               "OrderIndex": 0
                             },
                             {
-                              "GlobalId": "0cfaa2a7-1a23-4a46-a8f7-a6d031fc33db",
+                              "GlobalId": "c708a4de-acf6-471b-b4f8-f47ee0be8386",
                               "Name": "Tokens",
                               "Value": [
                                 {
                                   "name": "Deep",
-                                  "value": "level 3 value"
+                                  "value": "level 3 value - retest after update"
                                 }
                               ],
                               "IsExpression": false,
@@ -116,26 +116,26 @@
                     "OrderIndex": 0
                   },
                   {
-                    "GlobalId": "d00f112b-5c37-4b0d-83ca-b80177f8b3ef",
+                    "GlobalId": "e5c7a55a-dc57-40bd-979c-b8e9a03ac7c6",
                     "Name": "OnError",
                     "Value": {
                       "Actions": [
                         {
-                          "GlobalId": "a7365122-e92a-4604-aa3b-3cc578f13685",
+                          "GlobalId": "98b86f8e-031f-4366-b015-3f53652b8d43",
                           "ActionType": "ApplyTokens",
                           "Description": "Level 3 - inner error handler",
                           "OrderIndex": 0,
                           "IsDisabled": false,
                           "ActionParameters": [
                             {
-                              "GlobalId": "26afda2c-f631-49aa-8be8-a7af560eba6f",
+                              "GlobalId": "fa0c0f46-4474-4563-ad50-2c66876ad222",
                               "Name": "RecursionCount",
                               "Value": "1",
                               "IsExpression": false,
                               "OrderIndex": 0
                             },
                             {
-                              "GlobalId": "57e36ad6-f60e-4875-a67e-e20e32b9efb1",
+                              "GlobalId": "79a82e10-6fd7-4ed6-b1fb-ed0d53243218",
                               "Name": "Tokens",
                               "Value": [
                                 {
@@ -163,26 +163,26 @@
           "OrderIndex": 0
         },
         {
-          "GlobalId": "cd35fdea-2b55-47a6-bac1-c77879f267fd",
+          "GlobalId": "9b4ea6fa-4dc8-45c3-be55-fdb15250c47f",
           "Name": "OnError",
           "Value": {
             "Actions": [
               {
-                "GlobalId": "d61c778e-6638-497e-85df-44f6e8dba218",
+                "GlobalId": "0fe162dc-8fc5-466d-9d71-84386ccd7917",
                 "ActionType": "ApplyTokens",
                 "Description": "Level 2 - outer error handler",
                 "OrderIndex": 0,
                 "IsDisabled": false,
                 "ActionParameters": [
                   {
-                    "GlobalId": "8d81e97f-2951-4f15-a522-ba9ad1c66405",
+                    "GlobalId": "7cdfc33f-9f37-4e52-a9f3-66af706b9029",
                     "Name": "RecursionCount",
                     "Value": "1",
                     "IsExpression": false,
                     "OrderIndex": 0
                   },
                   {
-                    "GlobalId": "dcefc768-b7b1-4578-ac2e-8e5852d61511",
+                    "GlobalId": "2404c503-aa30-43a1-842b-1ea09ce10ae9",
                     "Name": "Tokens",
                     "Value": [
                       {

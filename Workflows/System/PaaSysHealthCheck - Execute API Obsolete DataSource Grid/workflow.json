@@ -1,0 +1,207 @@
+{
+  "InputFields": [],
+  "OutputFields": [
+    {
+      "Id": 38,
+      "Name": "AlertsJson",
+      "DefaultValue": "[AlertsJson=[]]",
+      "Type": "Output",
+      "InputType": "Text",
+      "EntityVersionId": null,
+      "WorkflowId": 24,
+      "ContractFieldId": null,
+      "IsDeleted": false,
+      "Required": false,
+      "Description": null,
+      "OrderIndex": 0
+    }
+  ],
+  "Id": 24,
+  "GlobalId": "e6adc3b6-e35a-48e0-83e0-3a374779a3c4",
+  "ContractId": null,
+  "ConfigGenerationGlobalId": "e6adc3b6-e35a-48e0-83e0-3a374779a3c4",
+  "EnvironmentId": 1,
+  "Name": "PaaSysHealthCheck - Execute API Obsolete DataSource Grid",
+  "Description": "System Workflow - HealthCheck Execute API Obsolete DataSource Grid",
+  "IsDebug": false,
+  "IsSystem": true,
+  "ActionList": {
+    "Id": 1606,
+    "GlobalId": "7af0d232-d26c-4d8d-bcde-219d0029c1f6",
+    "Actions": [
+      {
+        "Id": 1113,
+        "GlobalId": "12b5dcb1-e91e-4c9b-a3ca-c20c7c695c05",
+        "Description": "Run SQL Query",
+        "ActionErrorMessage": null,
+        "ActionStackId": 1606,
+        "ActionType": "RunSql",
+        "Condition": null,
+        "IsDeleted": false,
+        "IsDisabled": false,
+        "OrderIndex": 0,
+        "DiagramUID": "Activity_1ib3kx0",
+        "ActionParameters": [
+          {
+            "Id": 5258,
+            "GlobalId": "05988eff-1f48-424d-9b33-87f4d3e56611",
+            "ActionId": 1113,
+            "Name": "ConnectionString",
+            "Value": null,
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5259,
+            "GlobalId": "6cde09ec-8b46-4bed-acea-6515c51ac0f8",
+            "ActionId": 1113,
+            "Name": "QueryTimeout",
+            "Value": null,
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5260,
+            "GlobalId": "8b9303ac-c99c-4bfb-8035-044f40673b5d",
+            "ActionId": 1113,
+            "Name": "UseTransactions",
+            "Value": true,
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5261,
+            "GlobalId": "37e3e04f-3154-4a4b-ada6-2a8f963cfffa",
+            "ActionId": 1113,
+            "Name": "SqlQuery",
+            "Value": "WITH FieldsCTE AS\r\n(\r\n    SELECT\r\n        f.Id AS resourceId,\r\n        'Medium' AS severity,\r\n        JSON_QUERY\r\n        (\r\n            (\r\n                SELECT\r\n                    t.TabID AS PageNumber,\r\n                    t.TabName AS PageName,\r\n                    tm.ModuleTitle,\r\n                    tm.PaneName,\r\n                    t.PortalID AS PortalId,\r\n                    pl.PortalName,\r\n                    m.ModuleID,\r\n                    f.Id AS FieldId,\r\n                    f.RefName,\r\n                    f.Title AS FieldTitle,\r\n                    ep.Value AS DataSource,\r\n                    'Inline Edit field uses APIMethod as its DataSource.' AS Details,\r\n                    'true' AS paa_preventMajorUpgrades\r\n                FOR JSON PATH, WITHOUT_ARRAY_WRAPPER\r\n            )\r\n        ) AS properties\r\n    FROM {databaseOwner}[{objectQualifier}DnnSharp_ActionGrid_Fields_EditPrm] ep\r\n    INNER JOIN {databaseOwner}[{objectQualifier}DnnSharp_ActionGrid_Fields] f\r\n        ON ep.FieldId = f.Id\r\n    INNER JOIN {databaseOwner}[{objectQualifier}Modules] m\r\n        ON f.ModuleId = m.ModuleID\r\n    INNER JOIN {databaseOwner}[{objectQualifier}TabModules] tm\r\n        ON m.ModuleID = tm.ModuleID\r\n    INNER JOIN {databaseOwner}[{objectQualifier}Tabs] t\r\n        ON tm.TabID = t.TabID\r\n    OUTER APPLY\r\n    (\r\n        SELECT TOP (1)\r\n            pl.PortalName\r\n        FROM {databaseOwner}[{objectQualifier}PortalLocalization] pl\r\n        WHERE pl.PortalID = t.PortalID\r\n        ORDER BY\r\n            CASE WHEN pl.CultureCode = 'en-US' THEN 0 ELSE 1 END,\r\n            pl.CultureCode\r\n    ) pl\r\n    WHERE ep.Name = 'DataSource'\r\n      AND ep.Value = 'APIMethod'\r\n      AND tm.IsDeleted = 0\r\n)\r\nSELECT\r\n(\r\n    SELECT\r\n        resourceId,\r\n        severity,\r\n        JSON_QUERY(properties) AS properties\r\n    FROM FieldsCTE\r\n    FOR JSON PATH\r\n) AS PAASysAlerts;",
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5262,
+            "GlobalId": "a1076378-4f04-412f-9d34-e3b923a6529a",
+            "ActionId": 1113,
+            "Name": "OnError",
+            "Value": {
+              "Id": 1607,
+              "GlobalId": "819ae3aa-fd1c-4bfd-87cb-830b50959ec0",
+              "Actions": [],
+              "IsInvalid": false
+            },
+            "ActionStackId": 1607,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5263,
+            "GlobalId": "870f4551-ae27-4d31-afc1-ac23ab352235",
+            "ActionId": 1113,
+            "Name": "ShowErrors",
+            "Value": null,
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5264,
+            "GlobalId": "8fdd3c77-9db1-4d6f-9110-7f8b53ef1f70",
+            "ActionId": 1113,
+            "Name": "DbConnector",
+            "Value": {
+              "Entry": "",
+              "Group": "",
+              "EntireGroup": false,
+              "Type": "Database",
+              "IsExpression": false,
+              "Expression": ""
+            },
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5265,
+            "GlobalId": "980b7c21-602a-4ef4-a0bb-1f57bbd367cc",
+            "ActionId": 1113,
+            "Name": "BindTokens",
+            "Value": [
+              {
+                "name": "ConfigURL",
+                "value": "[ConfigURL]"
+              }
+            ],
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5266,
+            "GlobalId": "2a419ceb-8c86-439e-8e8d-457c3a5b6fad",
+            "ActionId": 1113,
+            "Name": "OutputTokenName",
+            "Value": "AlertsJson",
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5267,
+            "GlobalId": "9e68cda5-8728-4dea-bda3-01e2982cfa85",
+            "ActionId": 1113,
+            "Name": "ExtractColumns",
+            "Value": [],
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          }
+        ],
+        "Parameters": {},
+        "Metadata": {}
+      }
+    ],
+    "IsInvalid": false
+  },
+  "ActionStackId": 0,
+  "CreatedBy": -1,
+  "CreatedOn": "2026-06-09T10:45:10.757402+03:00",
+  "LastModifiedBy": -1,
+  "LastModifiedOn": "2026-06-09T10:45:10.757402+03:00",
+  "DiagramXML": null,
+  "IsCorrupted": false,
+  "NamespaceUid": "7c267b0c-9d16-4d75-a1b6-11276424627e"
+}

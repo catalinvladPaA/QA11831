@@ -1,0 +1,50 @@
+{
+  "GlobalId": "b75211f2-811a-4a73-9863-d89bf26ee5c4",
+  "ContextPortal": 0,
+  "ContextUser": 1,
+  "IsDebug": false,
+  "IsEnabled": true,
+  "Name": "Repro 11796 Slow Job",
+  "Triggers": [
+    {
+      "IsEnabled": true,
+      "TriggerDefId": "RepeatInterval",
+      "Parameters": {
+        "Start": {
+          "Date": "",
+          "Time": ""
+        },
+        "Interval": {
+          "Qty": 1,
+          "Unit": {
+            "Value": "Minutes"
+          }
+        },
+        "SkipIfRunning": true,
+        "OnMissfire": {
+          "Value": "DoNothing"
+        }
+      }
+    }
+  ],
+  "ActionStack": [
+    {
+      "GlobalId": "3a2d709b-591f-4028-b02e-49cd85591726",
+      "ActionType": "Wait",
+      "Description": "AB#11796: run longer than the 1 minute interval",
+      "OrderIndex": 0,
+      "IsDisabled": false,
+      "ActionParameters": [
+        {
+          "GlobalId": "2d84c4ef-4926-4c73-989d-ec7f28d4ebee",
+          "Name": "TimeMs",
+          "Value": "90000",
+          "IsExpression": false,
+          "OrderIndex": 0
+        }
+      ],
+      "Metadata": {}
+    }
+  ],
+  "OnErrorActionStack": []
+}

@@ -1,0 +1,28 @@
+{
+  "GlobalId": "5ad164af-4dc6-4367-a6a5-a26e46b6fca6",
+  "Name": "test1",
+  "HttpMethod": "POST",
+  "UrlPath": "test1",
+  "IsEnabled": true,
+  "IsDebug": false,
+  "UseDetailedValidationResponse": true,
+  "OrderIndex": 0,
+  "ApiAuthType": "Public",
+  "OAuthValidateAudience": false,
+  "CrossDomainPolicy": "Public",
+  "EnableCacheResponse": false,
+  "CacheResponseTime": 60,
+  "Metadata": {},
+  "Input": [],
+  "OnActions": [
+    {
+      "GlobalId": "f776e2ef-546f-47c4-b845-570dfc8ae603",
+      "ActionType": "RawResponse",
+      "OrderIndex": 0,
+      "IsDisabled": false,
+      "ActionParameters": [],
+      "Metadata": {}
+    }
+  ],
+  "OnErrorActions": []
+}

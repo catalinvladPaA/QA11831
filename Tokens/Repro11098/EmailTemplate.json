@@ -1,0 +1,25 @@
+{
+  "globalId": "57679924-155a-44c3-8bd8-31d4ebd1658d",
+  "namespace": {
+    "globalId": "1d73bdc5-8c8f-419f-9bab-ddd780f282eb",
+    "name": "Repro11098",
+    "description": "AB#11098 nested tokens with HTML values (SuperQA setup)",
+    "isSystem": false
+  },
+  "name": "EmailTemplate",
+  "description": "AB#11098 scenario 1 (like Default:EmailTemplate): a template with a parameter that includes the HTML token",
+  "defaultValue": "",
+  "cacheTimeSec": 0,
+  "cacheLayer": "global",
+  "replaceTokens": false,
+  "decodeHtml": false,
+  "stripHtmlTags": false,
+  "src": {
+    "type": "string",
+    "text": "<h3>Dear [TknParams:Name],</h3>[Repro11098:Html]",
+    "evaluateTokens": true,
+    "params": [
+      "Name"
+    ]
+  }
+}

@@ -1,0 +1,766 @@
+<module type="PlantAnAppForm" version="02.00.177.00">
+    <contentKey />
+    <moduleID>414</moduleID>
+    <alignment />
+    <alltabs>false</alltabs>
+    <border />
+    <cachemethod />
+    <cachetime>0</cachetime>
+    <color />
+    <containersrc />
+    <displayprint>false</displayprint>
+    <displaysyndicate>false</displaysyndicate>
+    <displaytitle>true</displaytitle>
+    <enddate>0001-01-01T00:00:00</enddate>
+    <footer />
+    <header />
+    <iconfile />
+    <inheritviewpermissions>true</inheritviewpermissions>
+    <modulepermissions>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>CONTENT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Administrators</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>DELETE</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Administrators</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>EXPORT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Administrators</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>IMPORT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Administrators</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>MANAGE</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Administrators</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>EDIT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Administrators</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>CONTENT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Editors</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>DELETE</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Editors</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>EXPORT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Editors</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>IMPORT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Editors</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>MANAGE</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Editors</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>EDIT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Editors</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>CONTENT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>DELETE</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>EXPORT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>IMPORT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>MANAGE</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>EDIT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>VIEW</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Editors</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>VIEW</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+    </modulepermissions>
+    <title>Repro 12206 Repeater UpdatedEntries</title>
+    <startdate>0001-01-01T00:00:00</startdate>
+    <uniqueId>dac560a6-5f98-4849-939f-ba9969882952</uniqueId>
+    <visibility>Maximized</visibility>
+    <cultureCode />
+    <modulesettings />
+    <tabmodulesettings />
+    <definition>PlantAnApp.Form</definition>
+    <moduledefinition>Form</moduledefinition>
+    <content type="PlantAnAppForm" version="02.00.177.00"><![CDATA[{
+  &quot;Id&quot;: -1,
+  &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+  &quot;ModuleTitle&quot;: &quot;Repro 12206 Repeater UpdatedEntries&quot;,
+  &quot;OpenMode&quot;: 0,
+  &quot;RootCssClasses&quot;: &quot;&quot;,
+  &quot;CanvasWidthCssClass&quot;: &quot;&quot;,
+  &quot;ShowLoading&quot;: false,
+  &quot;ShowCondition&quot;: null,
+  &quot;PopupName&quot;: null,
+  &quot;IsDebug&quot;: false,
+  &quot;EnableLocalization&quot;: true,
+  &quot;EnableAutoSaveDrafts&quot;: false,
+  &quot;PreInitHiddenTokensFlag&quot;: false,
+  &quot;PreInitHiddenTokens&quot;: null,
+  &quot;AfterFieldsInitializationHiddenTokensFlag&quot;: false,
+  &quot;AfterFieldsInitializationHiddenTokens&quot;: null,
+  &quot;Fields&quot;: [
+    {
+      &quot;Id&quot;: -1,
+      &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+      &quot;FieldDefinitionId&quot;: &quot;Container&quot;,
+      &quot;State&quot;: 0,
+      &quot;TokenName&quot;: &quot;Root&quot;,
+      &quot;Title&quot;: &quot;Root&quot;,
+      &quot;AutoName&quot;: false,
+      &quot;VisibleOnLoad&quot;: 0,
+      &quot;VisibleOnLoadCondition&quot;: null,
+      &quot;VisibilityReactToFieldChanges&quot;: false,
+      &quot;VisibilityReactToFieldChangesCondition&quot;: null,
+      &quot;SubmitValueWhenNotVisible&quot;: false,
+      &quot;RemoveFromLayoutWhenNotVisible&quot;: false,
+      &quot;BindValue&quot;: null,
+      &quot;BindOnClickOrChange&quot;: null,
+      &quot;Hint&quot;: null,
+      &quot;EnabledOnLoad&quot;: 0,
+      &quot;EnabledOnLoadCondition&quot;: null,
+      &quot;EnableDynamically&quot;: false,
+      &quot;EnableDynamicallyCondition&quot;: null,
+      &quot;SubmitValueWhenDisabled&quot;: false,
+      &quot;ValidationCondition&quot;: null,
+      &quot;ActiveState&quot;: 0,
+      &quot;ActiveCondition&quot;: null,
+      &quot;Width&quot;: 12,
+      &quot;Offset&quot;: 0,
+      &quot;Row&quot;: 0,
+      &quot;RowSpan&quot;: 1,
+      &quot;Children&quot;: [
+        {
+          &quot;Id&quot;: -1,
+          &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+          &quot;FieldDefinitionId&quot;: &quot;RepeaterContainer&quot;,
+          &quot;State&quot;: 0,
+          &quot;TokenName&quot;: &quot;Items&quot;,
+          &quot;Title&quot;: &quot;Items (3 pre-loaded rows)&quot;,
+          &quot;AutoName&quot;: false,
+          &quot;VisibleOnLoad&quot;: 0,
+          &quot;VisibleOnLoadCondition&quot;: null,
+          &quot;VisibilityReactToFieldChanges&quot;: false,
+          &quot;VisibilityReactToFieldChangesCondition&quot;: null,
+          &quot;SubmitValueWhenNotVisible&quot;: false,
+          &quot;RemoveFromLayoutWhenNotVisible&quot;: false,
+          &quot;BindValue&quot;: null,
+          &quot;BindOnClickOrChange&quot;: null,
+          &quot;Hint&quot;: null,
+          &quot;EnabledOnLoad&quot;: 0,
+          &quot;EnabledOnLoadCondition&quot;: null,
+          &quot;EnableDynamically&quot;: false,
+          &quot;EnableDynamicallyCondition&quot;: null,
+          &quot;SubmitValueWhenDisabled&quot;: false,
+          &quot;ValidationCondition&quot;: null,
+          &quot;ActiveState&quot;: 0,
+          &quot;ActiveCondition&quot;: null,
+          &quot;Width&quot;: 12,
+          &quot;Offset&quot;: 0,
+          &quot;Row&quot;: 0,
+          &quot;RowSpan&quot;: 1,
+          &quot;Children&quot;: [
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;FieldDefinitionId&quot;: &quot;Textbox&quot;,
+              &quot;State&quot;: 0,
+              &quot;TokenName&quot;: &quot;Name&quot;,
+              &quot;Title&quot;: &quot;Name&quot;,
+              &quot;AutoName&quot;: false,
+              &quot;VisibleOnLoad&quot;: 0,
+              &quot;VisibleOnLoadCondition&quot;: null,
+              &quot;VisibilityReactToFieldChanges&quot;: false,
+              &quot;VisibilityReactToFieldChangesCondition&quot;: null,
+              &quot;SubmitValueWhenNotVisible&quot;: false,
+              &quot;RemoveFromLayoutWhenNotVisible&quot;: false,
+              &quot;BindValue&quot;: null,
+              &quot;BindOnClickOrChange&quot;: null,
+              &quot;Hint&quot;: null,
+              &quot;EnabledOnLoad&quot;: 0,
+              &quot;EnabledOnLoadCondition&quot;: null,
+              &quot;EnableDynamically&quot;: false,
+              &quot;EnableDynamicallyCondition&quot;: null,
+              &quot;SubmitValueWhenDisabled&quot;: false,
+              &quot;ValidationCondition&quot;: null,
+              &quot;ActiveState&quot;: 0,
+              &quot;ActiveCondition&quot;: null,
+              &quot;Width&quot;: 12,
+              &quot;Offset&quot;: 0,
+              &quot;Row&quot;: 0,
+              &quot;RowSpan&quot;: 1,
+              &quot;Children&quot;: [],
+              &quot;Parameters&quot;: [],
+              &quot;Validators&quot;: []
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;FieldDefinitionId&quot;: &quot;Number&quot;,
+              &quot;State&quot;: 0,
+              &quot;TokenName&quot;: &quot;Qty&quot;,
+              &quot;Title&quot;: &quot;Quantity&quot;,
+              &quot;AutoName&quot;: false,
+              &quot;VisibleOnLoad&quot;: 0,
+              &quot;VisibleOnLoadCondition&quot;: null,
+              &quot;VisibilityReactToFieldChanges&quot;: false,
+              &quot;VisibilityReactToFieldChangesCondition&quot;: null,
+              &quot;SubmitValueWhenNotVisible&quot;: false,
+              &quot;RemoveFromLayoutWhenNotVisible&quot;: false,
+              &quot;BindValue&quot;: null,
+              &quot;BindOnClickOrChange&quot;: null,
+              &quot;Hint&quot;: null,
+              &quot;EnabledOnLoad&quot;: 0,
+              &quot;EnabledOnLoadCondition&quot;: null,
+              &quot;EnableDynamically&quot;: false,
+              &quot;EnableDynamicallyCondition&quot;: null,
+              &quot;SubmitValueWhenDisabled&quot;: false,
+              &quot;ValidationCondition&quot;: null,
+              &quot;ActiveState&quot;: 0,
+              &quot;ActiveCondition&quot;: null,
+              &quot;Width&quot;: 12,
+              &quot;Offset&quot;: 0,
+              &quot;Row&quot;: 1,
+              &quot;RowSpan&quot;: 1,
+              &quot;Children&quot;: [],
+              &quot;Parameters&quot;: [],
+              &quot;Validators&quot;: []
+            }
+          ],
+          &quot;Parameters&quot;: [
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;InitialEntries&quot;,
+              &quot;Value&quot;: &quot;Repro12206Fruits&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;InitialEntriesIdKey&quot;,
+              &quot;Value&quot;: &quot;Id&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;EntryName&quot;,
+              &quot;Value&quot;: &quot;Item&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;EntryTitle&quot;,
+              &quot;Value&quot;: &quot;[Items:Name]&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;Max&quot;,
+              &quot;Value&quot;: &quot;100&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;LayoutMode&quot;,
+              &quot;Value&quot;: &quot;vertical&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;Alignment&quot;,
+              &quot;Value&quot;: &quot;start&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;Gap&quot;,
+              &quot;Value&quot;: &quot;inherit&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;Padding&quot;,
+              &quot;Value&quot;: &quot;8px 0px&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;AddTitle&quot;,
+              &quot;Value&quot;: &quot;Add&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;ColumnCount&quot;,
+              &quot;Value&quot;: &quot;4&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            }
+          ],
+          &quot;Validators&quot;: []
+        },
+        {
+          &quot;Id&quot;: -1,
+          &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+          &quot;FieldDefinitionId&quot;: &quot;Button&quot;,
+          &quot;State&quot;: 0,
+          &quot;TokenName&quot;: &quot;ShowLists&quot;,
+          &quot;Title&quot;: &quot;Show what the repeater reports&quot;,
+          &quot;AutoName&quot;: false,
+          &quot;VisibleOnLoad&quot;: 0,
+          &quot;VisibleOnLoadCondition&quot;: null,
+          &quot;VisibilityReactToFieldChanges&quot;: false,
+          &quot;VisibilityReactToFieldChangesCondition&quot;: null,
+          &quot;SubmitValueWhenNotVisible&quot;: false,
+          &quot;RemoveFromLayoutWhenNotVisible&quot;: false,
+          &quot;BindValue&quot;: null,
+          &quot;BindOnClickOrChange&quot;: null,
+          &quot;Hint&quot;: null,
+          &quot;EnabledOnLoad&quot;: 0,
+          &quot;EnabledOnLoadCondition&quot;: null,
+          &quot;EnableDynamically&quot;: false,
+          &quot;EnableDynamicallyCondition&quot;: null,
+          &quot;SubmitValueWhenDisabled&quot;: false,
+          &quot;ValidationCondition&quot;: null,
+          &quot;ActiveState&quot;: 0,
+          &quot;ActiveCondition&quot;: null,
+          &quot;Width&quot;: 12,
+          &quot;Offset&quot;: 0,
+          &quot;Row&quot;: 1,
+          &quot;RowSpan&quot;: 1,
+          &quot;Children&quot;: [],
+          &quot;Parameters&quot;: [
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;Type&quot;,
+              &quot;Value&quot;: &quot;regular&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;Size&quot;,
+              &quot;Value&quot;: &quot;btn-normal&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;ValidationScope&quot;,
+              &quot;Value&quot;: &quot;entireForm&quot;,
+              &quot;ActionStack&quot;: null,
+              &quot;Settings&quot;: null
+            },
+            {
+              &quot;Id&quot;: -1,
+              &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+              &quot;Name&quot;: &quot;Actions&quot;,
+              &quot;Value&quot;: null,
+              &quot;ActionStack&quot;: {
+                &quot;Id&quot;: 0,
+                &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+                &quot;Actions&quot;: [
+                  {
+                    &quot;Id&quot;: -1,
+                    &quot;GlobalId&quot;: &quot;7f730119-9766-4165-8874-d590c511e321&quot;,
+                    &quot;Description&quot;: &quot;Items:UpdatedEntries to JSON&quot;,
+                    &quot;ActionErrorMessage&quot;: null,
+                    &quot;ActionStackId&quot;: 843,
+                    &quot;ActionType&quot;: &quot;ListToJson&quot;,
+                    &quot;Condition&quot;: null,
+                    &quot;IsDeleted&quot;: false,
+                    &quot;IsDisabled&quot;: false,
+                    &quot;OrderIndex&quot;: 0,
+                    &quot;DiagramUID&quot;: null,
+                    &quot;ActionParameters&quot;: [
+                      {
+                        &quot;Id&quot;: 2835,
+                        &quot;GlobalId&quot;: &quot;d1b12b3b-3846-4c2c-a9ad-082c329d6d28&quot;,
+                        &quot;ActionId&quot;: 584,
+                        &quot;Name&quot;: &quot;ListName&quot;,
+                        &quot;Value&quot;: &quot;Items:UpdatedEntries&quot;,
+                        &quot;ActionStackId&quot;: null,
+                        &quot;ParentParameterId&quot;: null,
+                        &quot;IsExpression&quot;: false,
+                        &quot;OrderIndex&quot;: 0,
+                        &quot;LastModified&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+                        &quot;LastModifiedBy&quot;: null
+                      },
+                      {
+                        &quot;Id&quot;: 2836,
+                        &quot;GlobalId&quot;: &quot;3b7b0d61-a0c2-4020-9328-08f0d9ac68bc&quot;,
+                        &quot;ActionId&quot;: 584,
+                        &quot;Name&quot;: &quot;IncludeAllFields&quot;,
+                        &quot;Value&quot;: true,
+                        &quot;ActionStackId&quot;: null,
+                        &quot;ParentParameterId&quot;: null,
+                        &quot;IsExpression&quot;: false,
+                        &quot;OrderIndex&quot;: 1,
+                        &quot;LastModified&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+                        &quot;LastModifiedBy&quot;: null
+                      },
+                      {
+                        &quot;Id&quot;: 2837,
+                        &quot;GlobalId&quot;: &quot;a03ac030-5d5a-4982-a12c-87211ce479a2&quot;,
+                        &quot;ActionId&quot;: 584,
+                        &quot;Name&quot;: &quot;OutputTokenName&quot;,
+                        &quot;Value&quot;: &quot;R12206Updated&quot;,
+                        &quot;ActionStackId&quot;: null,
+                        &quot;ParentParameterId&quot;: null,
+                        &quot;IsExpression&quot;: false,
+                        &quot;OrderIndex&quot;: 2,
+                        &quot;LastModified&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+                        &quot;LastModifiedBy&quot;: null
+                      }
+                    ],
+                    &quot;Parameters&quot;: {},
+                    &quot;Metadata&quot;: {}
+                  },
+                  {
+                    &quot;Id&quot;: -1,
+                    &quot;GlobalId&quot;: &quot;a2a94102-bf91-4e24-a2c5-7952a74faaf7&quot;,
+                    &quot;Description&quot;: &quot;Items:InsertedEntries to JSON&quot;,
+                    &quot;ActionErrorMessage&quot;: null,
+                    &quot;ActionStackId&quot;: 843,
+                    &quot;ActionType&quot;: &quot;ListToJson&quot;,
+                    &quot;Condition&quot;: null,
+                    &quot;IsDeleted&quot;: false,
+                    &quot;IsDisabled&quot;: false,
+                    &quot;OrderIndex&quot;: 1,
+                    &quot;DiagramUID&quot;: null,
+                    &quot;ActionParameters&quot;: [
+                      {
+                        &quot;Id&quot;: 2838,
+                        &quot;GlobalId&quot;: &quot;1e0a0a8e-796e-4433-b950-4b6d787b3c89&quot;,
+                        &quot;ActionId&quot;: 585,
+                        &quot;Name&quot;: &quot;ListName&quot;,
+                        &quot;Value&quot;: &quot;Items:InsertedEntries&quot;,
+                        &quot;ActionStackId&quot;: null,
+                        &quot;ParentParameterId&quot;: null,
+                        &quot;IsExpression&quot;: false,
+                        &quot;OrderIndex&quot;: 0,
+                        &quot;LastModified&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+                        &quot;LastModifiedBy&quot;: null
+                      },
+                      {
+                        &quot;Id&quot;: 2839,
+                        &quot;GlobalId&quot;: &quot;5f79568b-3ac3-457a-9fd0-48c49f704d22&quot;,
+                        &quot;ActionId&quot;: 585,
+                        &quot;Name&quot;: &quot;IncludeAllFields&quot;,
+                        &quot;Value&quot;: true,
+                        &quot;ActionStackId&quot;: null,
+                        &quot;ParentParameterId&quot;: null,
+                        &quot;IsExpression&quot;: false,
+                        &quot;OrderIndex&quot;: 1,
+                        &quot;LastModified&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+                        &quot;LastModifiedBy&quot;: null
+                      },
+                      {
+                        &quot;Id&quot;: 2840,
+                        &quot;GlobalId&quot;: &quot;ce3d9bae-400c-49d2-bdc1-91a8ee62ddd0&quot;,
+                        &quot;ActionId&quot;: 585,
+                        &quot;Name&quot;: &quot;OutputTokenName&quot;,
+                        &quot;Value&quot;: &quot;R12206Inserted&quot;,
+                        &quot;ActionStackId&quot;: null,
+                        &quot;ParentParameterId&quot;: null,
+                        &quot;IsExpression&quot;: false,
+                        &quot;OrderIndex&quot;: 2,
+                        &quot;LastModified&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+                        &quot;LastModifiedBy&quot;: null
+                      }
+                    ],
+                    &quot;Parameters&quot;: {},
+                    &quot;Metadata&quot;: {}
+                  },
+                  {
+                    &quot;Id&quot;: -1,
+                    &quot;GlobalId&quot;: &quot;4e9ee83a-fd38-4195-a140-b7e5b5837e84&quot;,
+                    &quot;Description&quot;: &quot;Items:DeletedEntries to JSON&quot;,
+                    &quot;ActionErrorMessage&quot;: null,
+                    &quot;ActionStackId&quot;: 843,
+                    &quot;ActionType&quot;: &quot;ListToJson&quot;,
+                    &quot;Condition&quot;: null,
+                    &quot;IsDeleted&quot;: false,
+                    &quot;IsDisabled&quot;: false,
+                    &quot;OrderIndex&quot;: 2,
+                    &quot;DiagramUID&quot;: null,
+                    &quot;ActionParameters&quot;: [
+                      {
+                        &quot;Id&quot;: 2841,
+                        &quot;GlobalId&quot;: &quot;6eee3c5b-2817-4b0b-be09-3065e6de4dbc&quot;,
+                        &quot;ActionId&quot;: 586,
+                        &quot;Name&quot;: &quot;ListName&quot;,
+                        &quot;Value&quot;: &quot;Items:DeletedEntries&quot;,
+                        &quot;ActionStackId&quot;: null,
+                        &quot;ParentParameterId&quot;: null,
+                        &quot;IsExpression&quot;: false,
+                        &quot;OrderIndex&quot;: 0,
+                        &quot;LastModified&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+                        &quot;LastModifiedBy&quot;: null
+                      },
+                      {
+                        &quot;Id&quot;: 2842,
+                        &quot;GlobalId&quot;: &quot;1f4f7863-665b-4ffe-9252-7897152c0d52&quot;,
+                        &quot;ActionId&quot;: 586,
+                        &quot;Name&quot;: &quot;IncludeAllFields&quot;,
+                        &quot;Value&quot;: true,
+                        &quot;ActionStackId&quot;: null,
+                        &quot;ParentParameterId&quot;: null,
+                        &quot;IsExpression&quot;: false,
+                        &quot;OrderIndex&quot;: 1,
+                        &quot;LastModified&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+                        &quot;LastModifiedBy&quot;: null
+                      },
+                      {
+                        &quot;Id&quot;: 2843,
+                        &quot;GlobalId&quot;: &quot;62023025-1348-451f-be71-16a663e9a1fc&quot;,
+                        &quot;ActionId&quot;: 586,
+                        &quot;Name&quot;: &quot;OutputTokenName&quot;,
+                        &quot;Value&quot;: &quot;R12206Deleted&quot;,
+                        &quot;ActionStackId&quot;: null,
+                        &quot;ParentParameterId&quot;: null,
+                        &quot;IsExpression&quot;: false,
+                        &quot;OrderIndex&quot;: 2,
+                        &quot;LastModified&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+                        &quot;LastModifiedBy&quot;: null
+                      }
+                    ],
+                    &quot;Parameters&quot;: {},
+                    &quot;Metadata&quot;: {}
+                  },
+                  {
+                    &quot;Id&quot;: -1,
+                    &quot;GlobalId&quot;: &quot;9b805711-6d98-4059-91d7-6f9028af0010&quot;,
+                    &quot;Description&quot;: &quot;Show the three lists&quot;,
+                    &quot;ActionErrorMessage&quot;: null,
+                    &quot;ActionStackId&quot;: 843,
+                    &quot;ActionType&quot;: &quot;ShowMessage.Csp&quot;,
+                    &quot;Condition&quot;: null,
+                    &quot;IsDeleted&quot;: false,
+                    &quot;IsDisabled&quot;: false,
+                    &quot;OrderIndex&quot;: 3,
+                    &quot;DiagramUID&quot;: null,
+                    &quot;ActionParameters&quot;: [
+                      {
+                        &quot;Id&quot;: 2844,
+                        &quot;GlobalId&quot;: &quot;3d53a8fa-5431-44c8-a141-23fa45381566&quot;,
+                        &quot;ActionId&quot;: 587,
+                        &quot;Name&quot;: &quot;Message&quot;,
+                        &quot;Value&quot;: &quot;&lt;h4&gt;UpdatedEntries: [Items:UpdatedEntries:Count]&lt;/h4&gt;&lt;pre&gt;[R12206Updated]&lt;/pre&gt;&lt;h4&gt;InsertedEntries: [Items:InsertedEntries:Count]&lt;/h4&gt;&lt;pre&gt;[R12206Inserted]&lt;/pre&gt;&lt;h4&gt;DeletedEntries: [Items:DeletedEntries:Count]&lt;/h4&gt;&lt;pre&gt;[R12206Deleted]&lt;/pre&gt;&quot;,
+                        &quot;ActionStackId&quot;: null,
+                        &quot;ParentParameterId&quot;: null,
+                        &quot;IsExpression&quot;: false,
+                        &quot;OrderIndex&quot;: 0,
+                        &quot;LastModified&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+                        &quot;LastModifiedBy&quot;: null
+                      }
+                    ],
+                    &quot;Parameters&quot;: {},
+                    &quot;Metadata&quot;: {}
+                  }
+                ],
+                &quot;IsInvalid&quot;: false
+              },
+              &quot;Settings&quot;: null
+            }
+          ],
+          &quot;Validators&quot;: []
+        }
+      ],
+      &quot;Parameters&quot;: [
+        {
+          &quot;Id&quot;: -1,
+          &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+          &quot;Name&quot;: &quot;LayoutMode&quot;,
+          &quot;Value&quot;: &quot;vertical&quot;,
+          &quot;ActionStack&quot;: null,
+          &quot;Settings&quot;: null
+        },
+        {
+          &quot;Id&quot;: -1,
+          &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+          &quot;Name&quot;: &quot;Alignment&quot;,
+          &quot;Value&quot;: &quot;start&quot;,
+          &quot;ActionStack&quot;: null,
+          &quot;Settings&quot;: null
+        },
+        {
+          &quot;Id&quot;: -1,
+          &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+          &quot;Name&quot;: &quot;Gap&quot;,
+          &quot;Value&quot;: &quot;inherit&quot;,
+          &quot;ActionStack&quot;: null,
+          &quot;Settings&quot;: null
+        },
+        {
+          &quot;Id&quot;: -1,
+          &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+          &quot;Name&quot;: &quot;Padding&quot;,
+          &quot;Value&quot;: &quot;8px 0px&quot;,
+          &quot;ActionStack&quot;: null,
+          &quot;Settings&quot;: null
+        },
+        {
+          &quot;Id&quot;: -1,
+          &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+          &quot;Name&quot;: &quot;ColumnCount&quot;,
+          &quot;Value&quot;: &quot;4&quot;,
+          &quot;ActionStack&quot;: null,
+          &quot;Settings&quot;: null
+        }
+      ],
+      &quot;Validators&quot;: []
+    }
+  ],
+  &quot;OnPageLoad&quot;: {
+    &quot;Id&quot;: 0,
+    &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+    &quot;Actions&quot;: [],
+    &quot;IsInvalid&quot;: false
+  },
+  &quot;OnPreInit&quot;: {
+    &quot;Id&quot;: 0,
+    &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+    &quot;Actions&quot;: [
+      {
+        &quot;Id&quot;: -1,
+        &quot;GlobalId&quot;: &quot;fe72335a-de43-4a46-af2f-06b7a02f6cc4&quot;,
+        &quot;Description&quot;: &quot;Repro 12206: three pre-loaded rows&quot;,
+        &quot;ActionErrorMessage&quot;: null,
+        &quot;ActionStackId&quot;: 841,
+        &quot;ActionType&quot;: &quot;LoadEntitiesFromJson&quot;,
+        &quot;Condition&quot;: null,
+        &quot;IsDeleted&quot;: false,
+        &quot;IsDisabled&quot;: false,
+        &quot;OrderIndex&quot;: 0,
+        &quot;DiagramUID&quot;: null,
+        &quot;ActionParameters&quot;: [
+          {
+            &quot;Id&quot;: 2833,
+            &quot;GlobalId&quot;: &quot;89b0ab87-b4d5-465d-b44c-47d03b141e6d&quot;,
+            &quot;ActionId&quot;: 583,
+            &quot;Name&quot;: &quot;JsonModel&quot;,
+            &quot;Value&quot;: &quot;[{\&quot;Id\&quot;:\&quot;101\&quot;,\&quot;Items:Name\&quot;:\&quot;Apple\&quot;,\&quot;Items:Qty\&quot;:10},{\&quot;Id\&quot;:\&quot;102\&quot;,\&quot;Items:Name\&quot;:\&quot;Banana\&quot;,\&quot;Items:Qty\&quot;:20},{\&quot;Id\&quot;:\&quot;103\&quot;,\&quot;Items:Name\&quot;:\&quot;Cherry\&quot;,\&quot;Items:Qty\&quot;:30}]&quot;,
+            &quot;ActionStackId&quot;: null,
+            &quot;ParentParameterId&quot;: null,
+            &quot;IsExpression&quot;: false,
+            &quot;OrderIndex&quot;: 0,
+            &quot;LastModified&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+            &quot;LastModifiedBy&quot;: null
+          },
+          {
+            &quot;Id&quot;: 2834,
+            &quot;GlobalId&quot;: &quot;d1e88df6-c2d7-4bc5-a1e2-eaa68f36e139&quot;,
+            &quot;ActionId&quot;: 583,
+            &quot;Name&quot;: &quot;EntityName&quot;,
+            &quot;Value&quot;: &quot;Repro12206Fruits&quot;,
+            &quot;ActionStackId&quot;: null,
+            &quot;ParentParameterId&quot;: null,
+            &quot;IsExpression&quot;: false,
+            &quot;OrderIndex&quot;: 1,
+            &quot;LastModified&quot;: &quot;0001-01-01T00:00:00+00:00&quot;,
+            &quot;LastModifiedBy&quot;: null
+          }
+        ],
+        &quot;Parameters&quot;: {},
+        &quot;Metadata&quot;: {}
+      }
+    ],
+    &quot;IsInvalid&quot;: false
+  },
+  &quot;AfterFieldsInitialization&quot;: {
+    &quot;Id&quot;: 0,
+    &quot;GlobalId&quot;: &quot;00000000-0000-0000-0000-000000000000&quot;,
+    &quot;Actions&quot;: [],
+    &quot;IsInvalid&quot;: false
+  }
+}]]></content>
+</module>

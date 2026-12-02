@@ -1,0 +1,23 @@
+{
+  "globalId": "9b1d2426-cf85-4527-bf0d-c7ad280a321a",
+  "namespace": {
+    "globalId": "1d73bdc5-8c8f-419f-9bab-ddd780f282eb",
+    "name": "Repro11098",
+    "description": "AB#11098 nested tokens with HTML values (SuperQA setup)",
+    "isSystem": false
+  },
+  "name": "ReplaceInOutput",
+  "description": "AB#11098: Replace tokens in the output is on, the output is the HTML token",
+  "defaultValue": "",
+  "cacheTimeSec": 0,
+  "cacheLayer": "global",
+  "replaceTokens": true,
+  "decodeHtml": false,
+  "stripHtmlTags": false,
+  "src": {
+    "type": "string",
+    "text": "[Repro11098:Html]",
+    "evaluateTokens": false,
+    "params": []
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "InputFields": [],
+  "OutputFields": [
+    {
+      "Id": 43,
+      "Name": "AlertsJson",
+      "DefaultValue": "[AlertsJson=[]]",
+      "Type": "Output",
+      "InputType": "Text",
+      "EntityVersionId": null,
+      "WorkflowId": 29,
+      "ContractFieldId": null,
+      "IsDeleted": false,
+      "Required": false,
+      "Description": null,
+      "OrderIndex": 0
+    }
+  ],
+  "Id": 29,
+  "GlobalId": "2a5fda3b-b733-4ae4-99cd-410eabe87e3a",
+  "ContractId": null,
+  "ConfigGenerationGlobalId": "2a5fda3b-b733-4ae4-99cd-410eabe87e3a",
+  "EnvironmentId": 1,
+  "Name": "PaaSysHealthCheck - SQL Compatibility Level is Valid",
+  "Description": "System Workflow - HealthCheck SQL Compatibility Level is Valid",
+  "IsDebug": false,
+  "IsSystem": true,
+  "ActionList": {
+    "Id": 1621,
+    "GlobalId": "f644ded5-2c92-4a10-986f-7203a591dccc",
+    "Actions": [
+      {
+        "Id": 1130,
+        "GlobalId": "bcfea888-9b86-4e4b-8b8c-75f1821d8afa",
+        "Description": "Run SQL Query",
+        "ActionErrorMessage": null,
+        "ActionStackId": 1621,
+        "ActionType": "RunSql",
+        "Condition": null,
+        "IsDeleted": false,
+        "IsDisabled": false,
+        "OrderIndex": 0,
+        "DiagramUID": "Activity_01zhsqo",
+        "ActionParameters": [
+          {
+            "Id": 5344,
+            "GlobalId": "8af39b1f-882c-40da-9268-a6453aca0ab2",
+            "ActionId": 1130,
+            "Name": "ConnectionString",
+            "Value": null,
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5345,
+            "GlobalId": "2eb8bdc4-8795-42ef-80e5-ae2e58c88546",
+            "ActionId": 1130,
+            "Name": "QueryTimeout",
+            "Value": null,
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5346,
+            "GlobalId": "ce48bf6c-3d4d-4e2d-b561-a8f9620e0da2",
+            "ActionId": 1130,
+            "Name": "UseTransactions",
+            "Value": true,
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5347,
+            "GlobalId": "ce5e50e4-dc0a-436a-b093-f13b4f0bdbd7",
+            "ActionId": 1130,
+            "Name": "SqlQuery",
+            "Value": "SELECT \r\n    1 AS resourceId,\r\n    CASE \r\n        WHEN d.compatibility_level < 130 THEN 'Critical'\r\n        WHEN d.compatibility_level = 130 THEN 'Medium'\r\n        WHEN d.compatibility_level = 140 THEN 'Warning'\r\n    END AS severity,\r\n    JSON_QUERY(\r\n        (\r\n            SELECT \r\n                CASE \r\n                    WHEN d.compatibility_level < 130 \r\n                        THEN 'Database compatibility level ' + CAST(d.compatibility_level AS VARCHAR(10)) + \r\n                             ' is below the minimum required (130 / SQL Server 2016) for Plant an App 1.28.'\r\n                    \r\n                    WHEN d.compatibility_level = 130 \r\n                        THEN 'Database is at minimum supported compatibility level (130 / SQL Server 2016). Consider upgrading to 150+ for best performance and compatibility.'\r\n                    \r\n                    WHEN d.compatibility_level = 140 \r\n                        THEN 'Database is on SQL Server 2017 compatibility (140). Supported, but upgrading to 150+ (SQL Server 2019) is recommended.'\r\n                END AS errorMessage\r\n            FOR JSON PATH, WITHOUT_ARRAY_WRAPPER\r\n        )\r\n    ) AS properties\r\nFROM sys.databases d\r\nWHERE d.name = DB_NAME()\r\n  AND d.compatibility_level < 150\r\nFOR JSON PATH;",
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5348,
+            "GlobalId": "9b699bef-3588-4838-b623-2273509c2b44",
+            "ActionId": 1130,
+            "Name": "OnError",
+            "Value": {
+              "Id": 1622,
+              "GlobalId": "720da326-73f5-4270-be5f-19027e5f1387",
+              "Actions": [],
+              "IsInvalid": false
+            },
+            "ActionStackId": 1622,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5349,
+            "GlobalId": "f94b59ae-ffdd-4792-bf50-1e79e89d053f",
+            "ActionId": 1130,
+            "Name": "ShowErrors",
+            "Value": true,
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5350,
+            "GlobalId": "f18ab1ee-a79c-4abf-9709-209db0211fab",
+            "ActionId": 1130,
+            "Name": "DbConnector",
+            "Value": {
+              "Entry": "",
+              "Group": "",
+              "EntireGroup": false,
+              "Type": "Database",
+              "IsExpression": false,
+              "Expression": ""
+            },
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5351,
+            "GlobalId": "7f80274f-0108-44bd-aaa6-ac9d9d4bee46",
+            "ActionId": 1130,
+            "Name": "BindTokens",
+            "Value": [],
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5352,
+            "GlobalId": "ed4449f2-0dd6-471f-ad3a-36aadffe85e8",
+            "ActionId": 1130,
+            "Name": "OutputTokenName",
+            "Value": "AlertsJson",
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 5353,
+            "GlobalId": "614449c4-abb4-4075-81a8-108d617ce49c",
+            "ActionId": 1130,
+            "Name": "ExtractColumns",
+            "Value": [],
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          }
+        ],
+        "Parameters": {},
+        "Metadata": {}
+      }
+    ],
+    "IsInvalid": false
+  },
+  "ActionStackId": 0,
+  "CreatedBy": -1,
+  "CreatedOn": "2026-05-05T12:16:10.757402+03:00",
+  "LastModifiedBy": -1,
+  "LastModifiedOn": "2026-05-05T12:16:10.757402+03:00",
+  "DiagramXML": null,
+  "IsCorrupted": false,
+  "NamespaceUid": "7c267b0c-9d16-4d75-a1b6-11276424627e"
+}

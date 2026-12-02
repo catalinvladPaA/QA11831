@@ -1,0 +1,19 @@
+{
+  "Id": 1,
+  "GlobalId": "680bb4df-59cd-45da-8f0a-500ecaecac85",
+  "BuiltInEntityType": "Users",
+  "Properties": [
+    {
+      "Name": "Username",
+      "GlobalId": "569001af-f01c-43fd-ae26-551ba4a0a989"
+    },
+    {
+      "Name": "DisplayName",
+      "GlobalId": "da84ecbb-26b9-4426-9e7f-c1a65dc8dbd4"
+    },
+    {
+      "Name": "Email",
+      "GlobalId": "e7b23049-62ad-4f37-84db-28ee7e43253b"
+    }
+  ]
+}

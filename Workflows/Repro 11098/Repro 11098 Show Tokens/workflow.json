@@ -1,0 +1,133 @@
+{
+  "InputFields": [],
+  "OutputFields": [
+    {
+      "Id": 29,
+      "Name": "Nested",
+      "DefaultValue": "[Repro11098:Nested]",
+      "Type": "Output",
+      "InputType": "Text",
+      "EntityVersionId": null,
+      "WorkflowId": 20,
+      "ContractFieldId": null,
+      "IsDeleted": false,
+      "Required": false,
+      "Description": null,
+      "OrderIndex": 0
+    },
+    {
+      "Id": 30,
+      "Name": "EmailTemplate",
+      "DefaultValue": "[Repro11098:EmailTemplate(Name=\"QA\")]",
+      "Type": "Output",
+      "InputType": "Text",
+      "EntityVersionId": null,
+      "WorkflowId": 20,
+      "ContractFieldId": null,
+      "IsDeleted": false,
+      "Required": false,
+      "Description": null,
+      "OrderIndex": 1
+    },
+    {
+      "Id": 31,
+      "Name": "FromDefault",
+      "DefaultValue": "[Repro11098:FromDefault]",
+      "Type": "Output",
+      "InputType": "Text",
+      "EntityVersionId": null,
+      "WorkflowId": 20,
+      "ContractFieldId": null,
+      "IsDeleted": false,
+      "Required": false,
+      "Description": null,
+      "OrderIndex": 2
+    },
+    {
+      "Id": 32,
+      "Name": "ReplaceInOutput",
+      "DefaultValue": "[Repro11098:ReplaceInOutput]",
+      "Type": "Output",
+      "InputType": "Text",
+      "EntityVersionId": null,
+      "WorkflowId": 20,
+      "ContractFieldId": null,
+      "IsDeleted": false,
+      "Required": false,
+      "Description": null,
+      "OrderIndex": 3
+    }
+  ],
+  "Id": 20,
+  "GlobalId": "dea8ffcc-6d1c-5184-8e55-cda4cb18b89c",
+  "ContractId": null,
+  "ConfigGenerationGlobalId": "dea8ffcc-6d1c-5184-8e55-cda4cb18b89c",
+  "EnvironmentId": 1,
+  "Name": "Repro 11098 Show Tokens",
+  "Description": "AB#11098: returns the same tokens the emails use, to compare with a message on screen",
+  "IsDebug": false,
+  "IsSystem": false,
+  "ActionList": {
+    "Id": 891,
+    "GlobalId": "2657c5ec-2888-4ccd-88c4-e2c0dbce05bf",
+    "Actions": [
+      {
+        "Id": 618,
+        "GlobalId": "2468aab9-4efd-46e3-b7e0-484a14a97900",
+        "Description": "Nothing to do: the outputs read the tokens",
+        "ActionErrorMessage": null,
+        "ActionStackId": 891,
+        "ActionType": "ApplyTokens",
+        "Condition": null,
+        "IsDeleted": false,
+        "IsDisabled": false,
+        "OrderIndex": 0,
+        "DiagramUID": "Activity_015g4s6t",
+        "ActionParameters": [
+          {
+            "Id": 3032,
+            "GlobalId": "f53cfdef-8381-4a1f-ac4f-9f01535e711f",
+            "ActionId": 618,
+            "Name": "Tokens",
+            "Value": [
+              {
+                "name": "Checked",
+                "value": "yes"
+              }
+            ],
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 3033,
+            "GlobalId": "1ceb6678-d3eb-49d3-856d-837aba07d483",
+            "ActionId": 618,
+            "Name": "RecursionCount",
+            "Value": "1",
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          }
+        ],
+        "Parameters": {},
+        "Metadata": {}
+      }
+    ],
+    "IsInvalid": false
+  },
+  "ActionStackId": 0,
+  "CreatedBy": 1,
+  "CreatedOn": "2026-11-16T12:19:00.19+00:00",
+  "LastModifiedBy": 1,
+  "LastModifiedOn": "2026-11-16T12:19:00.19+00:00",
+  "DiagramXML": null,
+  "IsCorrupted": false,
+  "NamespaceUid": "ac0bad5d-aae0-4a99-bbc4-888298b7c59b"
+}

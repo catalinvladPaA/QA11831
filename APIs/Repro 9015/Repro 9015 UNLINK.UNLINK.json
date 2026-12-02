@@ -1,0 +1,42 @@
+{
+  "GlobalId": "09f10728-d920-4111-b528-fddc5965d290",
+  "Name": "Repro 9015 UNLINK",
+  "Description": "AB#9015: the input Who should come back in the body and in the X-Who header.",
+  "HttpMethod": "UNLINK",
+  "UrlPath": "repro-9015/unlink",
+  "IsEnabled": true,
+  "IsDebug": false,
+  "UseDetailedValidationResponse": true,
+  "OrderIndex": 0,
+  "ApiAuthType": "Public",
+  "OAuthValidateAudience": false,
+  "CrossDomainPolicy": "Public",
+  "AllowedDomains": "",
+  "EnableCacheResponse": false,
+  "CacheResponseTime": 0,
+  "Metadata": {},
+  "Input": [
+    {
+      "Name": "Who",
+      "IsDeleted": false,
+      "IsEnabled": true,
+      "OrderIndex": 0,
+      "Description": "",
+      "Parameters": {},
+      "InputTypeStr": "text",
+      "Validations": []
+    }
+  ],
+  "OnActions": [
+    {
+      "GlobalId": "785d27eb-75be-4f7e-9ff2-b715c7347801",
+      "ActionType": "JsonObject",
+      "Description": "Echo Who",
+      "OrderIndex": 0,
+      "IsDisabled": false,
+      "ActionParameters": [],
+      "Metadata": {}
+    }
+  ],
+  "OnErrorActions": []
+}

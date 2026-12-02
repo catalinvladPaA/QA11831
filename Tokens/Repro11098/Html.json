@@ -1,0 +1,23 @@
+{
+  "globalId": "72e73f3e-8c14-44f0-b7e1-2027bb50d9f8",
+  "namespace": {
+    "globalId": "1d73bdc5-8c8f-419f-9bab-ddd780f282eb",
+    "name": "Repro11098",
+    "description": "AB#11098 nested tokens with HTML values (SuperQA setup)",
+    "isSystem": false
+  },
+  "name": "Html",
+  "description": "AB#11098: the HTML value",
+  "defaultValue": "",
+  "cacheTimeSec": 0,
+  "cacheLayer": "global",
+  "replaceTokens": false,
+  "decodeHtml": false,
+  "stripHtmlTags": false,
+  "src": {
+    "type": "string",
+    "text": "<p>Hello <b>world</b> - AB#11098</p>",
+    "evaluateTokens": false,
+    "params": []
+  }
+}

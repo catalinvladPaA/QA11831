@@ -1,0 +1,42 @@
+{
+  "GlobalId": "4c4e7de9-fe2f-41aa-8bc4-cd9c3f8bbcb5",
+  "Name": "Repro 9015 POST",
+  "Description": "AB#9015: the input Who should come back in the body and in the X-Who header.",
+  "HttpMethod": "POST",
+  "UrlPath": "repro-9015/post",
+  "IsEnabled": true,
+  "IsDebug": false,
+  "UseDetailedValidationResponse": true,
+  "OrderIndex": 0,
+  "ApiAuthType": "Public",
+  "OAuthValidateAudience": false,
+  "CrossDomainPolicy": "Public",
+  "AllowedDomains": "",
+  "EnableCacheResponse": false,
+  "CacheResponseTime": 0,
+  "Metadata": {},
+  "Input": [
+    {
+      "Name": "Who",
+      "IsDeleted": false,
+      "IsEnabled": true,
+      "OrderIndex": 0,
+      "Description": "",
+      "Parameters": {},
+      "InputTypeStr": "text",
+      "Validations": []
+    }
+  ],
+  "OnActions": [
+    {
+      "GlobalId": "d8a42ecf-e5e3-491a-aec4-ea6fc5c4b5cf",
+      "ActionType": "JsonObject",
+      "Description": "Echo Who",
+      "OrderIndex": 0,
+      "IsDisabled": false,
+      "ActionParameters": [],
+      "Metadata": {}
+    }
+  ],
+  "OnErrorActions": []
+}

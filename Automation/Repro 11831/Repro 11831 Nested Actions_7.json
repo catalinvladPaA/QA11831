@@ -1,0 +1,239 @@
+{
+  "GlobalId": "6583af0c-1e21-498b-98d3-689f7834145d",
+  "ContextPortal": 0,
+  "ContextUser": 1,
+  "IsDebug": false,
+  "IsEnabled": false,
+  "Name": "Repro 11831 Nested Actions",
+  "Triggers": [
+    {
+      "IsEnabled": true,
+      "TriggerDefId": "RepeatInterval",
+      "Parameters": {
+        "Start": {
+          "Date": "",
+          "Time": ""
+        },
+        "Interval": {
+          "Qty": 30,
+          "Unit": {
+            "Value": "Seconds"
+          }
+        },
+        "SkipIfRunning": true,
+        "OnMissfire": {
+          "Value": "DoNothing"
+        }
+      }
+    }
+  ],
+  "ActionStack": [
+    {
+      "GlobalId": "f7c639a1-0a0f-40ee-8403-de489f85e820",
+      "ActionType": "ExecuteActions",
+      "Description": "Level 1 - outer group",
+      "OrderIndex": 0,
+      "IsDisabled": false,
+      "ActionParameters": [
+        {
+          "GlobalId": "4efe744c-71c9-46da-bc10-207f9beababe",
+          "Name": "ActionList",
+          "Value": {
+            "Actions": [
+              {
+                "GlobalId": "213d02b1-c475-4238-b8c2-5cda0d6fb1f9",
+                "ActionType": "ApplyTokens",
+                "Description": "Level 2 - set greeting",
+                "OrderIndex": 0,
+                "IsDisabled": false,
+                "ActionParameters": [
+                  {
+                    "GlobalId": "12dd0937-6efc-4af6-bb67-a635ee9fb107",
+                    "Name": "RecursionCount",
+                    "Value": "1",
+                    "IsExpression": false,
+                    "OrderIndex": 0
+                  },
+                  {
+                    "GlobalId": "a9d49e20-3aed-435d-a76a-077729828762",
+                    "Name": "Tokens",
+                    "Value": [
+                      {
+                        "name": "Greeting",
+                        "value": "Hello from AB#11831"
+                      }
+                    ],
+                    "IsExpression": false,
+                    "OrderIndex": 0
+                  }
+                ],
+                "Metadata": {}
+              },
+              {
+                "GlobalId": "cb59780b-f100-49d9-b0d3-8a6fac89c588",
+                "ActionType": "ExecuteActions",
+                "Description": "Level 2 - inner group",
+                "OrderIndex": 1,
+                "IsDisabled": false,
+                "ActionParameters": [
+                  {
+                    "GlobalId": "a972c66f-cea6-46f0-85d0-92a39ee7fff6",
+                    "Name": "ActionList",
+                    "Value": {
+                      "Actions": [
+                        {
+                          "GlobalId": "1f342a39-3a35-4890-88c6-b275f27a7daf",
+                          "ActionType": "ApplyTokens",
+                          "Description": "Level 3 - deepest action",
+                          "OrderIndex": 0,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "5929c1df-2b99-47ad-913d-0d99aded84e7",
+                              "Name": "RecursionCount",
+                              "Value": "1",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "0cfaa2a7-1a23-4a46-a8f7-a6d031fc33db",
+                              "Name": "Tokens",
+                              "Value": [
+                                {
+                                  "name": "Deep",
+                                  "value": "level 3 value"
+                                }
+                              ],
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {}
+                        }
+                      ]
+                    },
+                    "IsExpression": false,
+                    "OrderIndex": 0
+                  },
+                  {
+                    "GlobalId": "d00f112b-5c37-4b0d-83ca-b80177f8b3ef",
+                    "Name": "OnError",
+                    "Value": {
+                      "Actions": [
+                        {
+                          "GlobalId": "a7365122-e92a-4604-aa3b-3cc578f13685",
+                          "ActionType": "ApplyTokens",
+                          "Description": "Level 3 - inner error handler",
+                          "OrderIndex": 0,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "26afda2c-f631-49aa-8be8-a7af560eba6f",
+                              "Name": "RecursionCount",
+                              "Value": "1",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "57e36ad6-f60e-4875-a67e-e20e32b9efb1",
+                              "Name": "Tokens",
+                              "Value": [
+                                {
+                                  "name": "InnerError",
+                                  "value": "[ExceptionMessage]"
+                                }
+                              ],
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {}
+                        }
+                      ]
+                    },
+                    "IsExpression": false,
+                    "OrderIndex": 0
+                  }
+                ],
+                "Metadata": {}
+              }
+            ]
+          },
+          "IsExpression": false,
+          "OrderIndex": 0
+        },
+        {
+          "GlobalId": "cd35fdea-2b55-47a6-bac1-c77879f267fd",
+          "Name": "OnError",
+          "Value": {
+            "Actions": [
+              {
+                "GlobalId": "d61c778e-6638-497e-85df-44f6e8dba218",
+                "ActionType": "ApplyTokens",
+                "Description": "Level 2 - outer error handler",
+                "OrderIndex": 0,
+                "IsDisabled": false,
+                "ActionParameters": [
+                  {
+                    "GlobalId": "8d81e97f-2951-4f15-a522-ba9ad1c66405",
+                    "Name": "RecursionCount",
+                    "Value": "1",
+                    "IsExpression": false,
+                    "OrderIndex": 0
+                  },
+                  {
+                    "GlobalId": "dcefc768-b7b1-4578-ac2e-8e5852d61511",
+                    "Name": "Tokens",
+                    "Value": [
+                      {
+                        "name": "OuterError",
+                        "value": "[ExceptionMessage]"
+                      }
+                    ],
+                    "IsExpression": false,
+                    "OrderIndex": 0
+                  }
+                ],
+                "Metadata": {}
+              }
+            ]
+          },
+          "IsExpression": false,
+          "OrderIndex": 0
+        }
+      ],
+      "Metadata": {}
+    }
+  ],
+  "OnErrorActionStack": [
+    {
+      "GlobalId": "2a34539b-d337-47cf-b392-1478af917a1c",
+      "ActionType": "ApplyTokens",
+      "Description": "Automation error handler",
+      "OrderIndex": 0,
+      "IsDisabled": false,
+      "ActionParameters": [
+        {
+          "GlobalId": "601bd018-68e9-476c-80b3-d151842ae70d",
+          "Name": "RecursionCount",
+          "Value": "1",
+          "IsExpression": false,
+          "OrderIndex": 0
+        },
+        {
+          "GlobalId": "ac7bb0e3-4059-4141-9c24-e4dae2da5a58",
+          "Name": "Tokens",
+          "Value": [
+            {
+              "name": "JobError",
+              "value": "[ExceptionMessage]"
+            }
+          ],
+          "IsExpression": false,
+          "OrderIndex": 0
+        }
+      ],
+      "Metadata": {}
+    }
+  ]
+}

@@ -87,6 +87,12 @@
       "GlobalId": "3ef546e1-da36-4150-837c-d97c76fdd01b",
       "TabPath": "//QA2965Items",
       "ContentPath": "Pages/QA2965Items/tab.xml"
+    },
+    {
+      "GlobalId": "42f8e3f5-6c18-4ca6-ad71-d64555c193e7",
+      "ParentPageGlobalId": "5a62f9ee-7aef-445e-a70d-045eb5f1cbd7",
+      "TabPath": "//AI//11831",
+      "ContentPath": "Pages/AI/11831/tab.xml"
     }
   ],
   "Modules": [
@@ -790,6 +796,11 @@
       "GlobalId": "14ffaf9b-deef-5cc1-97ec-fc63b4e69192",
       "Name": "QA2965",
       "ContentPath": "Namespaces/QA2965.json"
+    },
+    {
+      "GlobalId": "73a3af77-17c1-4314-a922-3b07c5268ce4",
+      "Name": "Repro 11831",
+      "ContentPath": "Namespaces/Repro 11831.json"
     }
   ],
   "BuiltInEntities": [
@@ -892,6 +903,16 @@
       "GlobalId": "e03d0bd5-c23a-4daa-abaa-fc4ca772f2e7",
       "NamespaceGlobalId": "565eb8e3-b056-4632-929b-caa83afe0791",
       "ContentPath": "APIs/Repro 9015/Repro 9015 OPTIONS.OPTIONS.json"
+    },
+    {
+      "GlobalId": "40c0fb87-db79-464b-8927-8090c667a4b6",
+      "NamespaceGlobalId": "73a3af77-17c1-4314-a922-3b07c5268ce4",
+      "ContentPath": "APIs/Repro 11831/Repro 11831 Nested.POST.json"
+    },
+    {
+      "GlobalId": "ca915861-a2d9-481a-ac97-5a7168442927",
+      "NamespaceGlobalId": "73a3af77-17c1-4314-a922-3b07c5268ce4",
+      "ContentPath": "APIs/Repro 11831/Repro 11831 Nested.GET.json"
     }
   ],
   "Roles": [],
@@ -900,6 +921,11 @@
       "GlobalId": "b75211f2-811a-4a73-9863-d89bf26ee5c4",
       "NamespaceGlobalId": "77b64196-d214-4546-be0f-2e81216e3991",
       "ContentPath": "Automation/Repro 11796/Repro 11796 Slow Job_4.json"
+    },
+    {
+      "GlobalId": "6583af0c-1e21-498b-98d3-689f7834145d",
+      "NamespaceGlobalId": "73a3af77-17c1-4314-a922-3b07c5268ce4",
+      "ContentPath": "Automation/Repro 11831/Repro 11831 Nested Actions_7.json"
     }
   ],
   "Connectors": [

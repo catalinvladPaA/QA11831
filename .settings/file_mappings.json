@@ -810,6 +810,16 @@
       "GlobalId": "73a3af77-17c1-4314-a922-3b07c5268ce4",
       "Name": "Repro 11831",
       "ContentPath": "Namespaces/Repro 11831.json"
+    },
+    {
+      "GlobalId": "e969090b-adba-4647-b7e8-ab1bde1c1ae0",
+      "Name": "Repro 12947 Orders",
+      "ContentPath": "Namespaces/Repro 12947 Orders.json"
+    },
+    {
+      "GlobalId": "a12947a1-0000-4000-8000-0000000000b0",
+      "Name": "Repro 12947 Versioning",
+      "ContentPath": "Namespaces/Repro 12947 Versioning.json"
     }
   ],
   "BuiltInEntities": [

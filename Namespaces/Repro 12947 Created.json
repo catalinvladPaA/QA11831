@@ -1,0 +1,12 @@
+{
+  "Id": 10,
+  "GlobalId": "a12947a1-0000-4000-8000-000000000001",
+  "Name": "Repro 12947 Created",
+  "Description": "Created by import",
+  "IsDefault": false,
+  "IsSystem": false,
+  "CreatedBy": 1,
+  "CreatedOn": "2026-12-03T16:16:32.504868+02:00",
+  "LastModifiedBy": 7,
+  "LastModifiedOn": "2026-12-03T17:56:38.6761148+02:00"
+}

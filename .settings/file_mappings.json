@@ -820,6 +820,26 @@
       "GlobalId": "a12947a1-0000-4000-8000-0000000000b0",
       "Name": "Repro 12947 Versioning",
       "ContentPath": "Namespaces/Repro 12947 Versioning.json"
+    },
+    {
+      "GlobalId": "a12947a1-0000-4000-8000-000000000001",
+      "Name": "Repro 12947 Created",
+      "ContentPath": "Namespaces/Repro 12947 Created.json"
+    },
+    {
+      "GlobalId": "a12947a1-0000-4000-8000-0000000000d1",
+      "Name": "Repro 12947 New",
+      "ContentPath": "Namespaces/Repro 12947 New.json"
+    },
+    {
+      "GlobalId": "a12947a1-0000-4000-8000-00000000ce01",
+      "Name": "Repro 12947 LCE",
+      "ContentPath": "Namespaces/Repro 12947 LCE.json"
+    },
+    {
+      "GlobalId": "a12947a1-0000-4000-8000-00000000ce02",
+      "Name": "Repro 12947 LCE Versioning",
+      "ContentPath": "Namespaces/Repro 12947 LCE Versioning.json"
     }
   ],
   "BuiltInEntities": [

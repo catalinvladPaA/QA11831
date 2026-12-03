@@ -1,0 +1,10 @@
+{
+  "Id": 12,
+  "GlobalId": "a12947a1-0000-4000-8000-00000000ce01",
+  "Name": "Repro 12947 LCE",
+  "Description": "Created by import as selfqa.lce",
+  "IsDefault": false,
+  "IsSystem": false,
+  "CreatedBy": 7,
+  "CreatedOn": "2026-12-03T17:57:04.1817201+02:00"
+}

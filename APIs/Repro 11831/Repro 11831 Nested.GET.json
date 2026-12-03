@@ -1,0 +1,150 @@
+{
+  "GlobalId": "ca915861-a2d9-481a-ac97-5a7168442927",
+  "Name": "Repro 11831 Nested",
+  "Description": "AB#11831: an API method whose actions are nested two levels deep; the committed file must keep them with their settings.",
+  "HttpMethod": "GET",
+  "UrlPath": "repro-11831/nested",
+  "IsEnabled": true,
+  "IsDebug": false,
+  "UseDetailedValidationResponse": true,
+  "OrderIndex": 0,
+  "ApiAuthType": "Public",
+  "OAuthValidateAudience": false,
+  "CrossDomainPolicy": "Public",
+  "AllowedDomains": "",
+  "EnableCacheResponse": false,
+  "CacheResponseTime": 0,
+  "Metadata": {},
+  "Input": [
+    {
+      "Name": "Who",
+      "IsDeleted": false,
+      "IsEnabled": true,
+      "OrderIndex": 0,
+      "Description": "",
+      "Parameters": {},
+      "InputTypeStr": "text",
+      "Validations": []
+    }
+  ],
+  "OnActions": [
+    {
+      "GlobalId": "d02a1364-97a7-4850-b538-78bef01ec2da",
+      "ActionType": "ExecuteActions",
+      "Description": "Level 1 - outer group",
+      "OrderIndex": 0,
+      "IsDisabled": false,
+      "ActionParameters": [
+        {
+          "GlobalId": "069023f4-1cda-4093-b2cb-a0554b74934b",
+          "Name": "ActionList",
+          "Value": {
+            "Actions": [
+              {
+                "GlobalId": "33213ba8-d47c-49d8-8e99-9747aa77fee1",
+                "ActionType": "ApplyTokens",
+                "Description": "Level 2 - build answer",
+                "OrderIndex": 0,
+                "IsDisabled": false,
+                "ActionParameters": [
+                  {
+                    "GlobalId": "831b80bb-0abc-4f07-a388-6511f248e3a4",
+                    "Name": "RecursionCount",
+                    "Value": "1",
+                    "IsExpression": false,
+                    "OrderIndex": 0
+                  },
+                  {
+                    "GlobalId": "6599d7eb-a18b-4df4-9ec2-0447672f0f9e",
+                    "Name": "Tokens",
+                    "Value": [
+                      {
+                        "name": "Answer",
+                        "value": "Hello [Who] from AB#11831"
+                      }
+                    ],
+                    "IsExpression": false,
+                    "OrderIndex": 0
+                  }
+                ],
+                "Metadata": {}
+              }
+            ]
+          },
+          "IsExpression": false,
+          "OrderIndex": 0
+        },
+        {
+          "GlobalId": "c34e36b2-6ea8-4013-93ff-43a328550422",
+          "Name": "OnError",
+          "Value": {
+            "Actions": [
+              {
+                "GlobalId": "6308243e-612d-4eb8-9011-d0ade09dc207",
+                "ActionType": "ApplyTokens",
+                "Description": "Level 2 - error handler",
+                "OrderIndex": 0,
+                "IsDisabled": false,
+                "ActionParameters": [
+                  {
+                    "GlobalId": "95ce604a-b33d-4842-9390-e87e370f87af",
+                    "Name": "RecursionCount",
+                    "Value": "1",
+                    "IsExpression": false,
+                    "OrderIndex": 0
+                  },
+                  {
+                    "GlobalId": "eb896477-61bc-4976-972f-2486b0c00703",
+                    "Name": "Tokens",
+                    "Value": [
+                      {
+                        "name": "Answer",
+                        "value": "failed: [ExceptionMessage]"
+                      }
+                    ],
+                    "IsExpression": false,
+                    "OrderIndex": 0
+                  }
+                ],
+                "Metadata": {}
+              }
+            ]
+          },
+          "IsExpression": false,
+          "OrderIndex": 0
+        }
+      ],
+      "Metadata": {}
+    },
+    {
+      "GlobalId": "f6d3ce8c-3d92-4a8f-a478-2882f8406050",
+      "ActionType": "JsonObject",
+      "Description": "Answer",
+      "OrderIndex": 1,
+      "IsDisabled": false,
+      "ActionParameters": [
+        {
+          "GlobalId": "e9bd145c-db70-4870-b8de-cd7c28d9cef4",
+          "Name": "Fields",
+          "Value": [
+            {
+              "name": "answer",
+              "value": "[Answer]"
+            }
+          ],
+          "IsExpression": false,
+          "OrderIndex": 0
+        },
+        {
+          "GlobalId": "c940ae66-4ab5-4f85-9261-48f1e59cc2e0",
+          "Name": "HttpCode",
+          "Value": "200",
+          "IsExpression": false,
+          "OrderIndex": 0
+        }
+      ],
+      "Metadata": {}
+    }
+  ],
+  "OnErrorActions": []
+}

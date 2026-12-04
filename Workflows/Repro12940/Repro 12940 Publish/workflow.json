@@ -1,0 +1,99 @@
+{
+  "InputFields": [
+    {
+      "Id": 24,
+      "Name": "Title",
+      "DefaultValue": "AB#12940 QA: full publish",
+      "Type": "Input",
+      "InputType": "Text",
+      "EntityVersionId": null,
+      "WorkflowId": 19,
+      "ContractFieldId": null,
+      "IsDeleted": false,
+      "Required": false,
+      "Description": null,
+      "OrderIndex": 0
+    }
+  ],
+  "OutputFields": [],
+  "Id": 19,
+  "GlobalId": "2dcb495d-3282-5a47-8f68-a0483ea0b971",
+  "ContractId": null,
+  "ConfigGenerationGlobalId": "2dcb495d-3282-5a47-8f68-a0483ea0b971",
+  "EnvironmentId": 1,
+  "Name": "Repro 12940 Publish",
+  "Description": "AB#12940 QA: runs a full versioning publish, to check that an unchanged listing exports the same file.",
+  "IsDebug": false,
+  "IsSystem": false,
+  "ActionList": {
+    "Id": 937,
+    "GlobalId": "fadc236e-107a-499c-b677-eb367e76f6c9",
+    "Actions": [
+      {
+        "Id": 662,
+        "GlobalId": "0b6f6655-02ed-424a-b556-192dcc6543df",
+        "Description": "Full publish",
+        "ActionErrorMessage": null,
+        "ActionStackId": 937,
+        "ActionType": "PlantAnApp.MultiEnvironment.PublishChanges",
+        "Condition": null,
+        "IsDeleted": false,
+        "IsDisabled": false,
+        "OrderIndex": 0,
+        "DiagramUID": "Activity_0e79qa0",
+        "ActionParameters": [
+          {
+            "Id": 3065,
+            "GlobalId": "a5e01945-e82c-4532-86de-4ad4de91418e",
+            "ActionId": 662,
+            "Name": "Title",
+            "Value": "[Title]",
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 3066,
+            "GlobalId": "61ae86a3-3f68-4218-a7fe-da3476f95a69",
+            "ActionId": 662,
+            "Name": "Description",
+            "Value": "AB#12940 QA, no changes since the previous publish",
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          },
+          {
+            "Id": 3067,
+            "GlobalId": "7f89e970-5eb6-4b2c-becd-23a280898d3b",
+            "ActionId": 662,
+            "Name": "FullPublish",
+            "Value": true,
+            "ActionStackId": null,
+            "ParentParameterId": null,
+            "IsExpression": false,
+            "OrderIndex": 0,
+            "LastModified": "0001-01-01T00:00:00+00:00",
+            "LastModifiedBy": null
+          }
+        ],
+        "Parameters": {},
+        "Metadata": {}
+      }
+    ],
+    "IsInvalid": false
+  },
+  "ActionStackId": 0,
+  "CreatedBy": 1,
+  "CreatedOn": "2026-12-04T16:18:34.4139777+02:00",
+  "LastModifiedBy": 1,
+  "LastModifiedOn": "2026-12-04T16:18:34.4139777+02:00",
+  "DiagramXML": null,
+  "IsCorrupted": false,
+  "NamespaceUid": "93ea245c-bf0a-5ea6-a515-126a50d4065c"
+}

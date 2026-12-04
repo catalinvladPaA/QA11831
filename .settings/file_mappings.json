@@ -602,6 +602,12 @@
       "NamespaceGlobalId": "813d4a72-84c3-4d7a-b261-7625367b848d",
       "DefinitionPath": "Workflows/System/Get App Builder Updates/workflow.json",
       "DiagramPath": "Workflows/System/Get App Builder Updates/diagram.xml"
+    },
+    {
+      "GlobalId": "2dcb495d-3282-5a47-8f68-a0483ea0b971",
+      "NamespaceGlobalId": "93ea245c-bf0a-5ea6-a515-126a50d4065c",
+      "DefinitionPath": "Workflows/Repro12940/Repro 12940 Publish/workflow.json",
+      "DiagramPath": "Workflows/Repro12940/Repro 12940 Publish/diagram.xml"
     }
   ]
 }

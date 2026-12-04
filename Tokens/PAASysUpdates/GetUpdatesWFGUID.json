@@ -1,7 +1,7 @@
 {
   "globalId": "8d0b3710-2b66-4c1d-b616-177275cb4e81",
   "namespace": {
-    "globalId": "e1faaef6-d370-442e-ad1a-01c26fb70c63",
+    "globalId": "e5a6fb29-c8c9-4adc-91d4-032ec017b367",
     "name": "PAASysUpdates",
     "description": "",
     "isSystem": true
@@ -17,8 +17,6 @@
   "src": {
     "type": "db",
     "sql": "SELECT GlobalId FROM {databaseOwner}[{objectQualifier}PlantAnApp_Workflows_Workflows]\r\nWHERE Name = 'Get App Builder Updates'",
-    "col": "",
-    "cols": "",
     "connStr": "",
     "params": []
   }

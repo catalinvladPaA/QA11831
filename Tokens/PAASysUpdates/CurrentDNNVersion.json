@@ -1,7 +1,7 @@
 {
   "globalId": "dd0f3726-30c8-4af3-bfe2-c174d504f55a",
   "namespace": {
-    "globalId": "e1faaef6-d370-442e-ad1a-01c26fb70c63",
+    "globalId": "e5a6fb29-c8c9-4adc-91d4-032ec017b367",
     "name": "PAASysUpdates",
     "description": "",
     "isSystem": true
@@ -17,8 +17,6 @@
   "src": {
     "type": "db",
     "sql": "SELECT TOP 1 CONCAT(Major, '.', Minor, '.', Build) AS CurrentVersion\r\nFROM {databaseOwner}[{objectQualifier}Version]\r\nORDER BY VersionId DESC",
-    "col": "",
-    "cols": "",
     "connStr": "",
     "params": []
   }

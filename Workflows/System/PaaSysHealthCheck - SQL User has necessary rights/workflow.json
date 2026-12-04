@@ -2,13 +2,13 @@
   "InputFields": [],
   "OutputFields": [
     {
-      "Id": 44,
+      "Id": 13,
       "Name": "AlertsJson",
       "DefaultValue": "[AlertsJson=[]]",
       "Type": "Output",
       "InputType": "Text",
       "EntityVersionId": null,
-      "WorkflowId": 30,
+      "WorkflowId": 11,
       "ContractFieldId": null,
       "IsDeleted": false,
       "Required": false,
@@ -16,7 +16,7 @@
       "OrderIndex": 0
     }
   ],
-  "Id": 30,
+  "Id": 11,
   "GlobalId": "28eb6565-e488-463f-85b9-e942d9486d6d",
   "ContractId": null,
   "ConfigGenerationGlobalId": "28eb6565-e488-463f-85b9-e942d9486d6d",
@@ -26,15 +26,15 @@
   "IsDebug": false,
   "IsSystem": true,
   "ActionList": {
-    "Id": 1623,
-    "GlobalId": "6f0ff46b-f8f2-4c3e-9408-f09e92c78d2e",
+    "Id": 795,
+    "GlobalId": "b6eedcf1-af0e-4250-8849-e0e0c0a0c763",
     "Actions": [
       {
-        "Id": 1131,
-        "GlobalId": "84820538-37b4-45cb-a533-494725ad67ec",
+        "Id": 554,
+        "GlobalId": "f3d99027-d3c5-4860-b7b9-703ddda95c38",
         "Description": "Run SQL Query",
         "ActionErrorMessage": null,
-        "ActionStackId": 1623,
+        "ActionStackId": 795,
         "ActionType": "RunSql",
         "Condition": null,
         "IsDeleted": false,
@@ -43,9 +43,9 @@
         "DiagramUID": "Activity_01zhsqo",
         "ActionParameters": [
           {
-            "Id": 5354,
-            "GlobalId": "0d4cb13b-8b92-432f-bd1b-4975613478c5",
-            "ActionId": 1131,
+            "Id": 2587,
+            "GlobalId": "cb65583d-3c53-4bc5-975a-85a2f0b2e488",
+            "ActionId": 554,
             "Name": "ConnectionString",
             "Value": null,
             "ActionStackId": null,
@@ -56,9 +56,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5355,
-            "GlobalId": "54e58b60-7d0b-4974-b517-8201497afb48",
-            "ActionId": 1131,
+            "Id": 2588,
+            "GlobalId": "cabc8857-b24f-43a6-a644-70890a59b546",
+            "ActionId": 554,
             "Name": "QueryTimeout",
             "Value": null,
             "ActionStackId": null,
@@ -69,9 +69,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5356,
-            "GlobalId": "551cf460-83f3-4156-8b7c-be85c53a1006",
-            "ActionId": 1131,
+            "Id": 2589,
+            "GlobalId": "40237ca9-e16a-4ed4-9641-b42a17797a5c",
+            "ActionId": 554,
             "Name": "UseTransactions",
             "Value": true,
             "ActionStackId": null,
@@ -82,9 +82,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5357,
-            "GlobalId": "6f7db806-b720-4b1e-805d-47098f61c7bc",
-            "ActionId": 1131,
+            "Id": 2590,
+            "GlobalId": "caa9eb1a-31c4-4ac1-9af0-46d367c1570a",
+            "ActionId": 554,
             "Name": "SqlQuery",
             "Value": "WITH Checks AS (\r\n    SELECT\r\n        IS_MEMBER('db_owner') AS IsDbOwner,\r\n        IS_MEMBER('db_ddladmin') AS IsDdlAdmin,\r\n        HAS_PERMS_BY_NAME(DB_NAME(), 'DATABASE', 'CREATE SCHEMA') AS HasCreateSchema\r\n),\r\nEvaluation AS (\r\n    SELECT\r\n        CASE \r\n            WHEN IsDbOwner = 1 THEN 1\r\n            WHEN IsDdlAdmin = 1 AND HasCreateSchema = 1 THEN 1\r\n            ELSE 0\r\n        END AS IsPass,\r\n        CASE \r\n            WHEN IsDbOwner = 1 THEN NULL\r\n            WHEN IsDdlAdmin = 0 AND HasCreateSchema = 0 \r\n                THEN 'User is missing db_ddladmin role and CREATE SCHEMA permission'\r\n            WHEN IsDdlAdmin = 0 \r\n                THEN 'User is missing db_ddladmin role'\r\n            WHEN HasCreateSchema = 0 \r\n                THEN 'User is missing CREATE SCHEMA permission'\r\n            ELSE 'User does not meet required permission model'\r\n        END AS ErrorMessage\r\n    FROM Checks\r\n)\r\nSELECT \r\n    1 AS resourceId,\r\n    'Critical' AS severity,\r\n    JSON_QUERY(\r\n        (SELECT ErrorMessage AS errorMessage FOR JSON PATH, WITHOUT_ARRAY_WRAPPER)\r\n    ) AS properties\r\nFROM Evaluation\r\nWHERE IsPass = 0\r\nFOR JSON PATH",
             "ActionStackId": null,
@@ -95,17 +95,17 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5358,
-            "GlobalId": "e33cde41-9f2c-47c4-b8c9-ecbd424312c9",
-            "ActionId": 1131,
+            "Id": 2591,
+            "GlobalId": "cc226cce-2115-42b0-8f62-7365cec5a8bb",
+            "ActionId": 554,
             "Name": "OnError",
             "Value": {
-              "Id": 1624,
-              "GlobalId": "af88b976-db4e-44f9-81b2-b1a7860280e8",
+              "Id": 796,
+              "GlobalId": "0826a9ba-5087-4f33-afce-28309b66ac6d",
               "Actions": [],
               "IsInvalid": false
             },
-            "ActionStackId": 1624,
+            "ActionStackId": 796,
             "ParentParameterId": null,
             "IsExpression": false,
             "OrderIndex": 0,
@@ -113,9 +113,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5359,
-            "GlobalId": "2b54990e-6c9d-438e-ba6f-956425688c40",
-            "ActionId": 1131,
+            "Id": 2592,
+            "GlobalId": "05b028ad-b515-4e02-9321-2237b2e54985",
+            "ActionId": 554,
             "Name": "ShowErrors",
             "Value": true,
             "ActionStackId": null,
@@ -126,9 +126,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5360,
-            "GlobalId": "c1efd18b-c1a3-42a8-9c52-22fb23059dd1",
-            "ActionId": 1131,
+            "Id": 2593,
+            "GlobalId": "e6d9bc05-b15e-40b1-8c1b-71ae3a7d7860",
+            "ActionId": 554,
             "Name": "DbConnector",
             "Value": {
               "Entry": "",
@@ -146,9 +146,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5361,
-            "GlobalId": "7ec01c76-afe3-4fd0-8be5-93b06d0a7f7f",
-            "ActionId": 1131,
+            "Id": 2594,
+            "GlobalId": "0051ea33-6b24-4461-b39b-2cad07e6ac52",
+            "ActionId": 554,
             "Name": "BindTokens",
             "Value": [],
             "ActionStackId": null,
@@ -159,9 +159,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5362,
-            "GlobalId": "c72eeda8-6a9f-41e8-9ebc-2b295469f0ba",
-            "ActionId": 1131,
+            "Id": 2595,
+            "GlobalId": "62d819fc-d221-4585-bd48-e26b0329c0ea",
+            "ActionId": 554,
             "Name": "OutputTokenName",
             "Value": "AlertsJson",
             "ActionStackId": null,
@@ -172,9 +172,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5363,
-            "GlobalId": "fb4cc850-9caa-455c-a783-9c317f0a912e",
-            "ActionId": 1131,
+            "Id": 2596,
+            "GlobalId": "3a6c601a-853a-4923-b777-f5d0d1d07d9b",
+            "ActionId": 554,
             "Name": "ExtractColumns",
             "Value": [],
             "ActionStackId": null,

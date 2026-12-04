@@ -1,7 +1,7 @@
 {
   "globalId": "21e498b6-5ce6-4456-8035-51cf531be2e2",
   "namespace": {
-    "globalId": "e1faaef6-d370-442e-ad1a-01c26fb70c63",
+    "globalId": "e5a6fb29-c8c9-4adc-91d4-032ec017b367",
     "name": "PAASysUpdates",
     "description": "",
     "isSystem": true
@@ -17,12 +17,7 @@
   "src": {
     "type": "db",
     "sql": "SELECT ModuleID\r\nFROM {databaseOwner}[{objectQualifier}TabModules]\r\nWHERE TabID = '[TknParams:TabID]' AND ModuleTitle = '[TknParams:ModuleName]'",
-    "col": "",
-    "cols": "",
     "connStr": "",
-    "params": [
-      "TabID",
-      "ModuleName"
-    ]
+    "params": []
   }
 }

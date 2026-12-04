@@ -1,7 +1,7 @@
 {
   "globalId": "f5dfe3d1-96a5-42a2-a58b-2c2975b28912",
   "namespace": {
-    "globalId": "4618f171-6a9c-4a77-864e-3a04060c0b56",
+    "globalId": "172a4be9-5cf1-4218-b8f2-8754c6971bf1",
     "name": "PAASysAutomation",
     "description": "",
     "isSystem": true
@@ -21,8 +21,6 @@
     "debugScript": false,
     "lang": "csharp",
     "language": "csharp",
-    "params": [
-      "Status"
-    ]
+    "params": []
   }
 }

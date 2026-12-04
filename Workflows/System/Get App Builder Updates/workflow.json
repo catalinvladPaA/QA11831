@@ -1,7 +1,7 @@
 {
   "InputFields": [],
   "OutputFields": [],
-  "Id": 37,
+  "Id": 18,
   "GlobalId": "ef26cf67-5294-48b9-b1f3-66b050ee77aa",
   "ContractId": null,
   "ConfigGenerationGlobalId": "ef26cf67-5294-48b9-b1f3-66b050ee77aa",
@@ -11,15 +11,15 @@
   "IsDebug": false,
   "IsSystem": true,
   "ActionList": {
-    "Id": 1641,
-    "GlobalId": "2aa0f611-d788-4bea-aedf-695c8c4683c4",
+    "Id": 813,
+    "GlobalId": "ddaafd44-a8a1-440b-bd0f-17ab917e43aa",
     "Actions": [
       {
-        "Id": 1144,
-        "GlobalId": "a8b848f2-d4cd-44be-935a-1e8938a891ff",
+        "Id": 567,
+        "GlobalId": "151a83ba-6264-4045-bd83-5a9cadc2c6f1",
         "Description": "Load SuperUser",
         "ActionErrorMessage": null,
-        "ActionStackId": 1641,
+        "ActionStackId": 813,
         "ActionType": "LoadUser",
         "Condition": null,
         "IsDeleted": false,
@@ -28,9 +28,9 @@
         "DiagramUID": "Activity_0cg5cm7",
         "ActionParameters": [
           {
-            "Id": 5501,
-            "GlobalId": "b266dce7-df24-41e3-99eb-609e0cecf571",
-            "ActionId": 1144,
+            "Id": 2734,
+            "GlobalId": "7eedfb64-0cb9-4430-93f6-21cc96e825cc",
+            "ActionId": 567,
             "Name": "Id",
             "Value": "1",
             "ActionStackId": null,
@@ -41,9 +41,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5502,
-            "GlobalId": "79aa07d0-b2e3-4ad1-9eeb-914e9f5d13f6",
-            "ActionId": 1144,
+            "Id": 2735,
+            "GlobalId": "207f33e0-c39e-485c-a396-6bc056f1e445",
+            "ActionId": 567,
             "Name": "Portal",
             "Value": null,
             "ActionStackId": null,
@@ -58,11 +58,11 @@
         "Metadata": {}
       },
       {
-        "Id": 1145,
-        "GlobalId": "3df43f5b-900b-46a6-9cbe-918bd42b91ba",
+        "Id": 568,
+        "GlobalId": "439e126c-eaa0-440c-bb27-2bfda21ce973",
         "Description": "Check if app is marked as Development",
         "ActionErrorMessage": null,
-        "ActionStackId": 1641,
+        "ActionStackId": 813,
         "ActionType": "ApplyTokens",
         "Condition": null,
         "IsDeleted": false,
@@ -71,9 +71,9 @@
         "DiagramUID": "Activity_1p21pyr",
         "ActionParameters": [
           {
-            "Id": 5503,
-            "GlobalId": "70367512-d9be-4264-9e10-1081b13a8ef2",
-            "ActionId": 1145,
+            "Id": 2736,
+            "GlobalId": "df4c6509-bee1-45f4-986b-7ae2db808e45",
+            "ActionId": 568,
             "Name": "TokenizeTokenNames",
             "Value": null,
             "ActionStackId": null,
@@ -84,9 +84,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5504,
-            "GlobalId": "6e13c640-5c6b-4c25-808a-7d5515db38fb",
-            "ActionId": 1145,
+            "Id": 2737,
+            "GlobalId": "9825c430-c03c-45a9-bd0c-5236dcaee0e5",
+            "ActionId": 568,
             "Name": "RecursionCount",
             "Value": "1",
             "ActionStackId": null,
@@ -97,9 +97,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5505,
-            "GlobalId": "ea3c6076-b8b1-4fd8-8642-3a93c1ef0b01",
-            "ActionId": 1145,
+            "Id": 2738,
+            "GlobalId": "f67e5ef6-dad8-44cc-8ed6-85e3f9fbec6f",
+            "ActionId": 568,
             "Name": "Tokens",
             "Value": [
               {
@@ -119,11 +119,11 @@
         "Metadata": {}
       },
       {
-        "Id": 1146,
-        "GlobalId": "a8d23d79-8e80-415d-8594-bfdbd908b461",
+        "Id": 569,
+        "GlobalId": "d4303712-a496-4d1b-9fa1-5def4f80dc5e",
         "Description": "Clear tables before getting new entries",
         "ActionErrorMessage": null,
-        "ActionStackId": 1641,
+        "ActionStackId": 813,
         "ActionType": "RunSql",
         "Condition": null,
         "IsDeleted": false,
@@ -132,9 +132,9 @@
         "DiagramUID": "Activity_0xxjjdc",
         "ActionParameters": [
           {
-            "Id": 5506,
-            "GlobalId": "2698059b-7150-4696-a1d3-5502badf17af",
-            "ActionId": 1146,
+            "Id": 2739,
+            "GlobalId": "21a0306c-06d4-4a6b-a478-f94a981e6a46",
+            "ActionId": 569,
             "Name": "ConnectionString",
             "Value": null,
             "ActionStackId": null,
@@ -145,9 +145,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5507,
-            "GlobalId": "dfe25506-be81-4e40-bfc0-0d32a80abd3e",
-            "ActionId": 1146,
+            "Id": 2740,
+            "GlobalId": "d7a1b812-229f-4925-be94-6e581b106de7",
+            "ActionId": 569,
             "Name": "QueryTimeout",
             "Value": null,
             "ActionStackId": null,
@@ -158,9 +158,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5508,
-            "GlobalId": "99fe8f63-e2f6-4941-8f7d-a9575c833880",
-            "ActionId": 1146,
+            "Id": 2741,
+            "GlobalId": "f277b325-462a-4cdf-a9a6-af79b561d651",
+            "ActionId": 569,
             "Name": "SqlQuery",
             "Value": "-- Clear Updates table before getting new entries\r\nDELETE FROM {databaseOwner}[{objectQualifier}PlantAnApp_Updates]\r\n\r\n-- Clear Hotfixes table before getting new entries\r\nDELETE FROM {databaseOwner}[{objectQualifier}PlantAnApp_Updates_Hotfixes]\r\n\r\n-- Clear Specific Updates table before getting new entries\r\nDELETE FROM {databaseOwner}[{objectQualifier}PlantAnApp_Updates_SpecificUpdates]\r\n\r\n-- Clear Add-ons table before getting new entries\r\nDELETE FROM {databaseOwner}[{objectQualifier}PlantAnApp_Updates_Addons]\r\n\r\n-- Clear Cumulative Hotfixes Package table before getting new entries\r\nDELETE FROM paa.Updates_CumulativeHotfixes\r\n\r\n-- Clear Cumulative Hotfixes table before getting new entries\r\nDELETE FROM paa.Updates_Cumulative",
             "ActionStackId": null,
@@ -171,17 +171,17 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5509,
-            "GlobalId": "a9aa22f2-a181-4339-9fe6-04239d11af44",
-            "ActionId": 1146,
+            "Id": 2742,
+            "GlobalId": "fec85c42-59a9-4d89-b931-31770497f566",
+            "ActionId": 569,
             "Name": "OnError",
             "Value": {
-              "Id": 1642,
-              "GlobalId": "b22b1401-b44d-42ec-90b4-e08e8bc403fb",
+              "Id": 814,
+              "GlobalId": "e7c7281e-d20e-473a-99c5-e3c3102d916c",
               "Actions": [],
               "IsInvalid": false
             },
-            "ActionStackId": 1642,
+            "ActionStackId": 814,
             "ParentParameterId": null,
             "IsExpression": false,
             "OrderIndex": 0,
@@ -189,9 +189,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5510,
-            "GlobalId": "044569d7-776e-4661-a953-a3310f5eadd6",
-            "ActionId": 1146,
+            "Id": 2743,
+            "GlobalId": "8900bc75-2940-43e6-bf84-22aff004a937",
+            "ActionId": 569,
             "Name": "ShowErrors",
             "Value": null,
             "ActionStackId": null,
@@ -202,9 +202,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5511,
-            "GlobalId": "0d81ccbb-1b8e-4e4d-9ea4-4a1c74c9f820",
-            "ActionId": 1146,
+            "Id": 2744,
+            "GlobalId": "ff6c318a-5cdc-4fce-a989-5eb84432bd21",
+            "ActionId": 569,
             "Name": "DbConnector",
             "Value": {
               "Entry": "",
@@ -222,9 +222,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5512,
-            "GlobalId": "92dfe5f9-5165-492d-af63-b93ba39f2465",
-            "ActionId": 1146,
+            "Id": 2745,
+            "GlobalId": "0d144680-aabe-425a-82c0-5f84d247fc11",
+            "ActionId": 569,
             "Name": "BindTokens",
             "Value": [],
             "ActionStackId": null,
@@ -235,9 +235,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5513,
-            "GlobalId": "87320552-3e7a-49fe-8468-06f83b9f373a",
-            "ActionId": 1146,
+            "Id": 2746,
+            "GlobalId": "0e5f9d63-f71a-41fa-9c82-38d668c4a7f9",
+            "ActionId": 569,
             "Name": "OutputTokenName",
             "Value": null,
             "ActionStackId": null,
@@ -248,24 +248,11 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5514,
-            "GlobalId": "c83d6507-5952-46b0-92a9-7863723e6334",
-            "ActionId": 1146,
+            "Id": 2747,
+            "GlobalId": "1d36d352-4e09-4015-bf39-3c2bb49424c5",
+            "ActionId": 569,
             "Name": "ExtractColumns",
             "Value": [],
-            "ActionStackId": null,
-            "ParentParameterId": null,
-            "IsExpression": false,
-            "OrderIndex": 0,
-            "LastModified": "0001-01-01T00:00:00+00:00",
-            "LastModifiedBy": null
-          },
-          {
-            "Id": 5784,
-            "GlobalId": "d09c79b3-6963-40b2-9096-3ccfdc5f001f",
-            "ActionId": 1146,
-            "Name": "UseTransactions",
-            "Value": true,
             "ActionStackId": null,
             "ParentParameterId": null,
             "IsExpression": false,
@@ -278,11 +265,11 @@
         "Metadata": {}
       },
       {
-        "Id": 1147,
-        "GlobalId": "0ba0f409-b1a2-416e-a714-07aebeec2fd9",
+        "Id": 570,
+        "GlobalId": "788eb9af-201b-4af3-a013-91ae22ab5729",
         "Description": "Updates",
         "ActionErrorMessage": null,
-        "ActionStackId": 1641,
+        "ActionStackId": 813,
         "ActionType": "ExecuteActions",
         "Condition": null,
         "IsDeleted": false,
@@ -291,20 +278,20 @@
         "DiagramUID": "Activity_17zio2h",
         "ActionParameters": [
           {
-            "Id": 5541,
-            "GlobalId": "742e9d57-f280-4913-9e11-c928f735da0a",
-            "ActionId": 1147,
+            "Id": 2774,
+            "GlobalId": "5b3d0678-8969-41fb-8624-cb67f8d45fe5",
+            "ActionId": 570,
             "Name": "ActionList",
             "Value": {
-              "Id": 1643,
-              "GlobalId": "63506dcc-a114-4e6a-a695-1aa64186733b",
+              "Id": 815,
+              "GlobalId": "271a7653-65e9-428e-a117-14935eb31bba",
               "Actions": [
                 {
-                  "Id": 1148,
-                  "GlobalId": "c3dfbfba-119e-4467-bfa2-6d0d71741c99",
+                  "Id": 571,
+                  "GlobalId": "699bacb2-7a45-4a7a-982c-1a5abdd3156b",
                   "Description": "Get Updates",
                   "ActionErrorMessage": null,
-                  "ActionStackId": 1643,
+                  "ActionStackId": 815,
                   "ActionType": "ServerRequestHttpClient",
                   "Condition": null,
                   "IsDeleted": false,
@@ -313,9 +300,9 @@
                   "DiagramUID": null,
                   "ActionParameters": [
                     {
-                      "Id": 5515,
-                      "GlobalId": "c798c9a8-4550-4e21-9ece-9cd91cd41422",
-                      "ActionId": 1148,
+                      "Id": 2748,
+                      "GlobalId": "cb256876-b8c0-448d-a31b-268bb5315238",
+                      "ActionId": 571,
                       "Name": "URL",
                       "Value": "https://services.plantanapp.com/api/GetAppUpdates",
                       "ActionStackId": null,
@@ -326,9 +313,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5516,
-                      "GlobalId": "09b22665-367d-486a-a343-ad39bbde318a",
-                      "ActionId": 1148,
+                      "Id": 2749,
+                      "GlobalId": "f89fcc29-b655-4bc4-9211-b910158dd38d",
+                      "ActionId": 571,
                       "Name": "UrlTokenContext",
                       "Value": "Url",
                       "ActionStackId": null,
@@ -339,9 +326,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5517,
-                      "GlobalId": "f01ef33e-8f16-4d95-aab3-071a131afaa4",
-                      "ActionId": 1148,
+                      "Id": 2750,
+                      "GlobalId": "47dbb965-c222-4bd1-9753-be629ae9962a",
+                      "ActionId": 571,
                       "Name": "UseSSL",
                       "Value": null,
                       "ActionStackId": null,
@@ -352,9 +339,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5518,
-                      "GlobalId": "943c4f3b-2f3c-492f-bb75-b8a4e02177a2",
-                      "ActionId": 1148,
+                      "Id": 2751,
+                      "GlobalId": "642d272f-204b-4a32-9684-88fce6fc9245",
+                      "ActionId": 571,
                       "Name": "Certificate",
                       "Value": null,
                       "ActionStackId": null,
@@ -365,9 +352,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5519,
-                      "GlobalId": "538925a0-f172-4719-a517-ccd286c178a1",
-                      "ActionId": 1148,
+                      "Id": 2752,
+                      "GlobalId": "08538e04-bca9-4fc4-b0d6-54103bf741f9",
+                      "ActionId": 571,
                       "Name": "Timeout",
                       "Value": null,
                       "ActionStackId": null,
@@ -378,9 +365,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5520,
-                      "GlobalId": "13d48072-e083-4fc3-8a07-3293a4fcc73d",
-                      "ActionId": 1148,
+                      "Id": 2753,
+                      "GlobalId": "3a4d0585-f9a1-4049-9a45-5d5480767a80",
+                      "ActionId": 571,
                       "Name": "HttpMethod",
                       "Value": "GET",
                       "ActionStackId": null,
@@ -391,9 +378,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5521,
-                      "GlobalId": "d3b3c597-ad56-4750-a754-3cca385c92ed",
-                      "ActionId": 1148,
+                      "Id": 2754,
+                      "GlobalId": "5f0b49a3-28cb-420e-b984-c0d44ff668d7",
+                      "ActionId": 571,
                       "Name": "Data",
                       "Value": "ReleaseVersion=[PAASysUpdates:ReleaseVersion]",
                       "ActionStackId": null,
@@ -404,9 +391,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5522,
-                      "GlobalId": "f36980bb-1edb-46b5-8449-8dd3ff27090a",
-                      "ActionId": 1148,
+                      "Id": 2755,
+                      "GlobalId": "74953c4f-7053-4531-bb13-cf5f79e87c68",
+                      "ActionId": 571,
                       "Name": "DoNotEscapeTokens",
                       "Value": null,
                       "ActionStackId": null,
@@ -417,9 +404,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5523,
-                      "GlobalId": "d37e82c0-be3e-4288-844f-3ca4115987d4",
-                      "ActionId": 1148,
+                      "Id": 2756,
+                      "GlobalId": "39d8d27e-4a60-4a68-a764-391361991565",
+                      "ActionId": 571,
                       "Name": "DisableReferer",
                       "Value": null,
                       "ActionStackId": null,
@@ -430,9 +417,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5524,
-                      "GlobalId": "e8137ab3-1ce7-4d20-90c4-31ab161f3d2c",
-                      "ActionId": 1148,
+                      "Id": 2757,
+                      "GlobalId": "61ed7894-67f1-45e8-938d-4dbfe3e5a93d",
+                      "ActionId": 571,
                       "Name": "UseDNNProxySettings",
                       "Value": null,
                       "ActionStackId": null,
@@ -443,9 +430,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5525,
-                      "GlobalId": "60e466eb-d7eb-4f96-be28-2a019a37f90e",
-                      "ActionId": 1148,
+                      "Id": 2758,
+                      "GlobalId": "51c528da-a98a-46e3-92e9-bd4cf0c7a1ad",
+                      "ActionId": 571,
                       "Name": "AddCurrentCookies",
                       "Value": null,
                       "ActionStackId": null,
@@ -456,9 +443,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5526,
-                      "GlobalId": "c601cb2e-7292-4071-acb1-53e11951affc",
-                      "ActionId": 1148,
+                      "Id": 2759,
+                      "GlobalId": "a300e985-0b04-4db5-8903-54d4afc3d5bd",
+                      "ActionId": 571,
                       "Name": "IgnoreErrors",
                       "Value": null,
                       "ActionStackId": null,
@@ -469,17 +456,17 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5527,
-                      "GlobalId": "dd5fc425-29ad-4583-9cf5-c3e946155536",
-                      "ActionId": 1148,
+                      "Id": 2760,
+                      "GlobalId": "cba043cd-ec95-4a46-89f6-c5dfbf6d9388",
+                      "ActionId": 571,
                       "Name": "OnError",
                       "Value": {
-                        "Id": 1644,
-                        "GlobalId": "f3bd55d8-73f3-46bd-89c3-447182898675",
+                        "Id": 816,
+                        "GlobalId": "f3a30d45-567c-439f-b462-d6a3fad388ca",
                         "Actions": [],
                         "IsInvalid": false
                       },
-                      "ActionStackId": 1644,
+                      "ActionStackId": 816,
                       "ParentParameterId": null,
                       "IsExpression": false,
                       "OrderIndex": 0,
@@ -487,9 +474,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5528,
-                      "GlobalId": "d3cc836b-cb78-46a2-b22f-e7438d546d27",
-                      "ActionId": 1148,
+                      "Id": 2761,
+                      "GlobalId": "f82153ad-f8c5-4544-aa61-4ebfa4ffe11d",
+                      "ActionId": 571,
                       "Name": "CookieContainerToken",
                       "Value": null,
                       "ActionStackId": null,
@@ -500,9 +487,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5529,
-                      "GlobalId": "b5c0368f-4e04-4630-bf2a-547b342c0a9a",
-                      "ActionId": 1148,
+                      "Id": 2762,
+                      "GlobalId": "4b14576f-7338-4302-99ce-daf7a1356a7e",
+                      "ActionId": 571,
                       "Name": "Headers",
                       "Value": [],
                       "ActionStackId": null,
@@ -513,9 +500,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5530,
-                      "GlobalId": "7050ece8-29aa-4936-9460-cd3ddea94adf",
-                      "ActionId": 1148,
+                      "Id": 2763,
+                      "GlobalId": "e187d1d5-0099-43d8-afc2-977cfb286f57",
+                      "ActionId": 571,
                       "Name": "OutputTokenName",
                       "Value": "UpdatesJSON",
                       "ActionStackId": null,
@@ -526,9 +513,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5531,
-                      "GlobalId": "09c3a1b7-a780-48ee-a8a2-d285c6bb56ba",
-                      "ActionId": 1148,
+                      "Id": 2764,
+                      "GlobalId": "da575fc7-2369-4462-80f7-0e75a484062d",
+                      "ActionId": 571,
                       "Name": "OutputHeaders",
                       "Value": [],
                       "ActionStackId": null,
@@ -543,11 +530,11 @@
                   "Metadata": {}
                 },
                 {
-                  "Id": 1149,
-                  "GlobalId": "b186ff43-8bc0-4809-b44d-e8863978d20a",
+                  "Id": 572,
+                  "GlobalId": "ca5c7ecb-8e22-444a-9be0-5953a2e2299e",
                   "Description": "Insert Updates",
                   "ActionErrorMessage": null,
-                  "ActionStackId": 1643,
+                  "ActionStackId": 815,
                   "ActionType": "RunSql",
                   "Condition": null,
                   "IsDeleted": false,
@@ -556,9 +543,9 @@
                   "DiagramUID": null,
                   "ActionParameters": [
                     {
-                      "Id": 5532,
-                      "GlobalId": "699bba21-5a68-4616-800d-6fa91c9f827b",
-                      "ActionId": 1149,
+                      "Id": 2765,
+                      "GlobalId": "dd0472d4-ef02-44f5-a21c-27ab964dd2e8",
+                      "ActionId": 572,
                       "Name": "ConnectionString",
                       "Value": null,
                       "ActionStackId": null,
@@ -569,9 +556,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5533,
-                      "GlobalId": "6154488a-0b6f-429a-b40b-bac7ca4ddcab",
-                      "ActionId": 1149,
+                      "Id": 2766,
+                      "GlobalId": "2218734c-d55c-4d6e-8d6b-3df4b7e61309",
+                      "ActionId": 572,
                       "Name": "QueryTimeout",
                       "Value": null,
                       "ActionStackId": null,
@@ -582,9 +569,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5534,
-                      "GlobalId": "49e09e91-1087-4ba0-9d7f-486e4401961a",
-                      "ActionId": 1149,
+                      "Id": 2767,
+                      "GlobalId": "ddff8393-f1ce-47e6-92b7-0dc1366ca967",
+                      "ActionId": 572,
                       "Name": "SqlQuery",
                       "Value": "SELECT Title, DnnFriendlyName, Version\r\nINTO #TempUpdates\r\nFROM OPENJSON(@json)\r\nWITH (\r\n    Title NVARCHAR(450),\r\n    DnnFriendlyName NVARCHAR(450),\r\n    Version NVARCHAR(450)\r\n);\r\n\r\nCREATE INDEX IX_TempUpdates_DnnFriendlyName ON #TempUpdates(DnnFriendlyName);\r\n\r\nINSERT INTO {databaseOwner}[{objectQualifier}PlantAnApp_Updates] (Title, DnnFriendlyName, Version, CreatedDate)\r\nSELECT \r\n    s.Title,\r\n    s.DnnFriendlyName,\r\n    s.Version,\r\n    GETDATE()\r\nFROM #TempUpdates AS s\r\nLEFT JOIN {databaseOwner}[{objectQualifier}PlantAnApp_Updates] AS t WITH (UPDLOCK, HOLDLOCK)\r\n    ON t.DnnFriendlyName = s.DnnFriendlyName\r\nWHERE t.DnnFriendlyName IS NULL;\r\n\r\nDROP TABLE #TempUpdates;",
                       "ActionStackId": null,
@@ -595,17 +582,17 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5535,
-                      "GlobalId": "76f51dda-f504-4816-82a2-9492cbd9b6e5",
-                      "ActionId": 1149,
+                      "Id": 2768,
+                      "GlobalId": "7a2080e0-d4f9-41fd-9cc2-8e55c0e4ac5e",
+                      "ActionId": 572,
                       "Name": "OnError",
                       "Value": {
-                        "Id": 1645,
-                        "GlobalId": "4bbebfb2-a1bd-4914-907f-1c3528502c98",
+                        "Id": 817,
+                        "GlobalId": "015fa7ec-24aa-4829-8edd-691a83081f6a",
                         "Actions": [],
                         "IsInvalid": false
                       },
-                      "ActionStackId": 1645,
+                      "ActionStackId": 817,
                       "ParentParameterId": null,
                       "IsExpression": false,
                       "OrderIndex": 0,
@@ -613,9 +600,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5536,
-                      "GlobalId": "d735b6e7-1367-47e7-a2e4-4132c093ee80",
-                      "ActionId": 1149,
+                      "Id": 2769,
+                      "GlobalId": "850d16c1-9300-4ad3-9e49-960abb2d3575",
+                      "ActionId": 572,
                       "Name": "ShowErrors",
                       "Value": true,
                       "ActionStackId": null,
@@ -626,9 +613,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5537,
-                      "GlobalId": "7165e131-f13f-47a3-93f3-01d7c7a943f4",
-                      "ActionId": 1149,
+                      "Id": 2770,
+                      "GlobalId": "06ff69e7-c5cf-41e0-a298-84af68839ff7",
+                      "ActionId": 572,
                       "Name": "DbConnector",
                       "Value": {
                         "Entry": "",
@@ -646,9 +633,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5538,
-                      "GlobalId": "0f654496-0887-48a6-82cb-944ca59e92e0",
-                      "ActionId": 1149,
+                      "Id": 2771,
+                      "GlobalId": "de74e342-ad18-4046-91e6-be1efca13c70",
+                      "ActionId": 572,
                       "Name": "BindTokens",
                       "Value": [
                         {
@@ -664,9 +651,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5539,
-                      "GlobalId": "d6a679fa-608e-4520-a33b-8cfeb046244a",
-                      "ActionId": 1149,
+                      "Id": 2772,
+                      "GlobalId": "41bddd00-a454-4316-9a6d-5626b4dcd329",
+                      "ActionId": 572,
                       "Name": "OutputTokenName",
                       "Value": null,
                       "ActionStackId": null,
@@ -677,24 +664,11 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5540,
-                      "GlobalId": "d89f59d8-d3ab-4383-9771-f5b318fee60a",
-                      "ActionId": 1149,
+                      "Id": 2773,
+                      "GlobalId": "197baf58-e140-4d46-8a1c-8fea422ee110",
+                      "ActionId": 572,
                       "Name": "ExtractColumns",
                       "Value": [],
-                      "ActionStackId": null,
-                      "ParentParameterId": null,
-                      "IsExpression": false,
-                      "OrderIndex": 0,
-                      "LastModified": "0001-01-01T00:00:00+00:00",
-                      "LastModifiedBy": null
-                    },
-                    {
-                      "Id": 5785,
-                      "GlobalId": "5713e009-c67a-4749-add5-9d975a9829cf",
-                      "ActionId": 1149,
-                      "Name": "UseTransactions",
-                      "Value": true,
                       "ActionStackId": null,
                       "ParentParameterId": null,
                       "IsExpression": false,
@@ -709,7 +683,7 @@
               ],
               "IsInvalid": false
             },
-            "ActionStackId": 1643,
+            "ActionStackId": 815,
             "ParentParameterId": null,
             "IsExpression": false,
             "OrderIndex": 0,
@@ -717,17 +691,17 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5542,
-            "GlobalId": "b7703f1f-7697-4e2b-a2e1-972cd5368fce",
-            "ActionId": 1147,
+            "Id": 2775,
+            "GlobalId": "146b5fc9-ff58-4b6a-86bd-3c578fe77135",
+            "ActionId": 570,
             "Name": "OnError",
             "Value": {
-              "Id": 1646,
-              "GlobalId": "2d411afb-972e-4c43-8002-25e3086c0743",
+              "Id": 818,
+              "GlobalId": "bde3dd3b-0e34-4ce9-bed7-86c5ba5bc302",
               "Actions": [],
               "IsInvalid": false
             },
-            "ActionStackId": 1646,
+            "ActionStackId": 818,
             "ParentParameterId": null,
             "IsExpression": false,
             "OrderIndex": 0,
@@ -739,11 +713,11 @@
         "Metadata": {}
       },
       {
-        "Id": 1150,
-        "GlobalId": "637a8b83-bcc1-467a-a4f1-60e3f55e3278",
+        "Id": 573,
+        "GlobalId": "8d7326a8-b6e2-417c-9c75-3babcb158260",
         "Description": "Split",
         "ActionErrorMessage": "",
-        "ActionStackId": 1641,
+        "ActionStackId": 813,
         "ActionType": "PlantAnApp.ExecuteConditionally",
         "Condition": "",
         "IsDeleted": false,
@@ -755,11 +729,11 @@
         "Metadata": {}
       },
       {
-        "Id": 1153,
-        "GlobalId": "fb290510-9255-484e-9a40-1712de898d4f",
+        "Id": 576,
+        "GlobalId": "c3c79704-7046-4238-8b84-ad4091849e1a",
         "Description": "Insert Hotfixes",
         "ActionErrorMessage": null,
-        "ActionStackId": 1641,
+        "ActionStackId": 813,
         "ActionType": "RunSql",
         "Condition": null,
         "IsDeleted": false,
@@ -768,9 +742,9 @@
         "DiagramUID": "Activity_0eqdzwv",
         "ActionParameters": [
           {
-            "Id": 5582,
-            "GlobalId": "1e0dc0d4-f2b1-4028-b439-d9527769d16f",
-            "ActionId": 1153,
+            "Id": 2815,
+            "GlobalId": "3401a8cc-f512-4f10-b4f0-4ab0290c68dc",
+            "ActionId": 576,
             "Name": "ConnectionString",
             "Value": null,
             "ActionStackId": null,
@@ -781,9 +755,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5583,
-            "GlobalId": "4bb1dc74-e7ca-4050-b20f-05ac6b847d9b",
-            "ActionId": 1153,
+            "Id": 2816,
+            "GlobalId": "d1c074eb-b432-4302-a381-16c555c70f36",
+            "ActionId": 576,
             "Name": "QueryTimeout",
             "Value": null,
             "ActionStackId": null,
@@ -794,9 +768,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5584,
-            "GlobalId": "a9ef210b-b810-4345-9530-c4ddd1b9df3a",
-            "ActionId": 1153,
+            "Id": 2817,
+            "GlobalId": "51f15496-65f1-49c0-bf8a-c7e0eb804f94",
+            "ActionId": 576,
             "Name": "SqlQuery",
             "Value": "SELECT\r\n    FeatureType,\r\n    ChangeType,\r\n    [Date],\r\n    Version,\r\n    DnnFriendlyName,\r\n    Details,\r\n    Product AS ProductId,\r\n    Link,\r\n    State,\r\n    Priority,\r\n    [Order]\r\nINTO #TempHotfixes\r\nFROM OPENJSON(@json)\r\nWITH (\r\n    FeatureType NVARCHAR(450),\r\n    ChangeType NVARCHAR(450),\r\n    [Date] DATE,\r\n    Version NVARCHAR(450),\r\n    DnnFriendlyName NVARCHAR(450),\r\n    Details NVARCHAR(MAX),\r\n    Product NVARCHAR(450),\r\n    Link NVARCHAR(2000),\r\n    State NVARCHAR(450),\r\n    Priority INT,\r\n    [Order] INT\r\n);\r\n\r\nCREATE INDEX IX_TempHotfixes_DnnFriendlyName ON #TempHotfixes(DnnFriendlyName);\r\n\r\nINSERT INTO {databaseOwner}[{objectQualifier}PlantAnApp_Updates_Hotfixes] (\r\n    FeatureType, ChangeType, [Date], Version, DnnFriendlyName, Details,\r\n    InstalledVersion, ProductId, Link, State, CreatedDate, Priority, [Order]\r\n)\r\nSELECT\r\n    h.FeatureType,\r\n    h.ChangeType,\r\n    h.[Date],\r\n    h.Version,\r\n    h.DnnFriendlyName,\r\n    h.Details,\r\n    p.Version AS InstalledVersion,\r\n    h.ProductId,\r\n    h.Link,\r\n    h.State,\r\n    GETDATE(),\r\n    h.Priority,\r\n    h.[Order]\r\nFROM #TempHotfixes AS h\r\nLEFT JOIN {databaseOwner}[{objectQualifier}Packages] AS p\r\n    ON p.FriendlyName = h.DnnFriendlyName\r\nLEFT JOIN {databaseOwner}[{objectQualifier}PlantAnApp_Updates_Hotfixes] AS t WITH (UPDLOCK, HOLDLOCK)\r\n    ON t.ProductId = h.ProductId\r\nWHERE t.ProductId IS NULL\r\n  AND ISNULL(p.Version,'00.00.00') <> '00.00.00'\r\n  AND (\r\n        CAST(PARSENAME(h.Version,3) AS INT) > CAST(PARSENAME(ISNULL(p.Version,'0.0.0'),3) AS INT)\r\n     OR (CAST(PARSENAME(h.Version,3) AS INT) = CAST(PARSENAME(ISNULL(p.Version,'0.0.0'),3) AS INT)\r\n         AND CAST(PARSENAME(h.Version,2) AS INT) > CAST(PARSENAME(ISNULL(p.Version,'0.0.0'),2) AS INT))\r\n     OR (CAST(PARSENAME(h.Version,3) AS INT) = CAST(PARSENAME(ISNULL(p.Version,'0.0.0'),3) AS INT)\r\n         AND CAST(PARSENAME(h.Version,2) AS INT) = CAST(PARSENAME(ISNULL(p.Version,'0.0.0'),2) AS INT)\r\n         AND CAST(PARSENAME(h.Version,1) AS INT) > CAST(PARSENAME(ISNULL(p.Version,'0.0.0'),1) AS INT))\r\n  );\r\n\r\nDROP TABLE #TempHotfixes;",
             "ActionStackId": null,
@@ -807,17 +781,17 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5585,
-            "GlobalId": "0b1e4264-b3da-422f-9324-10426eac4a13",
-            "ActionId": 1153,
+            "Id": 2818,
+            "GlobalId": "92d7c2e0-31c8-40fe-a9f6-4ba5dab83e78",
+            "ActionId": 576,
             "Name": "OnError",
             "Value": {
-              "Id": 1651,
-              "GlobalId": "376c1b3d-a2af-49bd-8ae2-6878f2abb785",
+              "Id": 823,
+              "GlobalId": "0c58e91d-a913-4c6e-af8b-3da833458413",
               "Actions": [],
               "IsInvalid": false
             },
-            "ActionStackId": 1651,
+            "ActionStackId": 823,
             "ParentParameterId": null,
             "IsExpression": false,
             "OrderIndex": 0,
@@ -825,9 +799,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5586,
-            "GlobalId": "de60ec32-748a-4651-8c4d-8ebc6826cfa5",
-            "ActionId": 1153,
+            "Id": 2819,
+            "GlobalId": "2af9b668-d235-44e8-a6af-07e3366787b9",
+            "ActionId": 576,
             "Name": "ShowErrors",
             "Value": true,
             "ActionStackId": null,
@@ -838,9 +812,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5587,
-            "GlobalId": "5a263013-b596-4af9-80a9-c5495adf4a48",
-            "ActionId": 1153,
+            "Id": 2820,
+            "GlobalId": "b24bb4c6-a767-45ba-b73a-3290d374501e",
+            "ActionId": 576,
             "Name": "DbConnector",
             "Value": {
               "Entry": "",
@@ -858,9 +832,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5588,
-            "GlobalId": "9da855a4-b570-4503-b62d-33481b6c11dd",
-            "ActionId": 1153,
+            "Id": 2821,
+            "GlobalId": "43028757-0d59-44b4-9a5d-2854736affee",
+            "ActionId": 576,
             "Name": "BindTokens",
             "Value": [
               {
@@ -876,9 +850,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5589,
-            "GlobalId": "ece99164-10a1-49ce-89b5-e5077fe375bb",
-            "ActionId": 1153,
+            "Id": 2822,
+            "GlobalId": "5ad24440-6c6e-44ba-a670-c85376b46a8a",
+            "ActionId": 576,
             "Name": "OutputTokenName",
             "Value": null,
             "ActionStackId": null,
@@ -889,24 +863,11 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5590,
-            "GlobalId": "6e56db2c-8868-4e2f-bfec-060bc0e8edd6",
-            "ActionId": 1153,
+            "Id": 2823,
+            "GlobalId": "7ece1ae2-0033-4164-8775-e5dada1064bc",
+            "ActionId": 576,
             "Name": "ExtractColumns",
             "Value": [],
-            "ActionStackId": null,
-            "ParentParameterId": null,
-            "IsExpression": false,
-            "OrderIndex": 0,
-            "LastModified": "0001-01-01T00:00:00+00:00",
-            "LastModifiedBy": null
-          },
-          {
-            "Id": 5786,
-            "GlobalId": "6a9cc972-e94f-432d-834e-6532a4c3fca4",
-            "ActionId": 1153,
-            "Name": "UseTransactions",
-            "Value": true,
             "ActionStackId": null,
             "ParentParameterId": null,
             "IsExpression": false,
@@ -919,11 +880,11 @@
         "Metadata": {}
       },
       {
-        "Id": 1154,
-        "GlobalId": "e0fd9442-a978-4b93-936f-2e4517c90b93",
+        "Id": 577,
+        "GlobalId": "fd0b2699-0543-4ae9-a057-2f92aad793e3",
         "Description": "Split",
         "ActionErrorMessage": "",
-        "ActionStackId": 1641,
+        "ActionStackId": 813,
         "ActionType": "PlantAnApp.ExecuteConditionally",
         "Condition": "",
         "IsDeleted": false,
@@ -935,11 +896,11 @@
         "Metadata": {}
       },
       {
-        "Id": 1157,
-        "GlobalId": "e6d42f3a-d0c9-4aea-ac33-91171ce9c3af",
+        "Id": 580,
+        "GlobalId": "519b93d8-894e-4bf2-abf3-567d56a54f20",
         "Description": "Insert specific updates",
         "ActionErrorMessage": null,
-        "ActionStackId": 1641,
+        "ActionStackId": 813,
         "ActionType": "RunSql",
         "Condition": null,
         "IsDeleted": false,
@@ -948,9 +909,9 @@
         "DiagramUID": "Activity_0f8nf9k",
         "ActionParameters": [
           {
-            "Id": 5630,
-            "GlobalId": "d09e28c2-38b2-4857-b8db-3f45f3aa34aa",
-            "ActionId": 1157,
+            "Id": 2863,
+            "GlobalId": "a53bb304-a134-427f-895b-8f9c9ceded54",
+            "ActionId": 580,
             "Name": "ConnectionString",
             "Value": null,
             "ActionStackId": null,
@@ -961,9 +922,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5631,
-            "GlobalId": "2dd13d7a-0c80-4106-89a6-e1c2e5899ed8",
-            "ActionId": 1157,
+            "Id": 2864,
+            "GlobalId": "9a853881-fd3b-4cdf-999f-d01e9b0207f0",
+            "ActionId": 580,
             "Name": "QueryTimeout",
             "Value": null,
             "ActionStackId": null,
@@ -974,9 +935,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5632,
-            "GlobalId": "a8fae852-71a1-4732-8d5d-7be0c34a54fe",
-            "ActionId": 1157,
+            "Id": 2865,
+            "GlobalId": "4fda4b9a-ba1b-4e88-8a39-e9c4db7da4f8",
+            "ActionId": 580,
             "Name": "SqlQuery",
             "Value": "SELECT \r\n    Product, \r\n    Version, \r\n    Info, \r\n    Link, \r\n    State, \r\n    Priority\r\nINTO #TempSpecificUpdates\r\nFROM OPENJSON(@json)\r\nWITH (\r\n    Product NVARCHAR(450),\r\n    Version NVARCHAR(450),\r\n    Info NVARCHAR(MAX),\r\n    Link NVARCHAR(2000),\r\n    State NVARCHAR(450),\r\n    Priority INT\r\n);\r\n\r\nCREATE INDEX IX_TempSpecificUpdates_Product_Version ON #TempSpecificUpdates(Product, Version);\r\n\r\nINSERT INTO {databaseOwner}[{objectQualifier}PlantAnApp_Updates_SpecificUpdates] (\r\n    Product, Version, Info, Link, State, CreatedDate, Priority\r\n)\r\nSELECT \r\n    s.Product,\r\n    s.Version,\r\n    s.Info,\r\n    s.Link,\r\n    s.State,\r\n    GETDATE(),\r\n    s.Priority\r\nFROM #TempSpecificUpdates AS s\r\nLEFT JOIN {databaseOwner}[{objectQualifier}PlantAnApp_Updates_SpecificUpdates] AS t WITH (UPDLOCK, HOLDLOCK)\r\n    ON t.Product = s.Product AND t.Version = s.Version\r\nWHERE t.Product IS NULL;\r\n\r\nDROP TABLE #TempSpecificUpdates;",
             "ActionStackId": null,
@@ -987,17 +948,17 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5633,
-            "GlobalId": "f4705f7d-69cc-4c7d-bd8f-239c1ffdea9e",
-            "ActionId": 1157,
+            "Id": 2866,
+            "GlobalId": "2a7ae85b-eca1-4df2-acc7-f774419d8aea",
+            "ActionId": 580,
             "Name": "OnError",
             "Value": {
-              "Id": 1656,
-              "GlobalId": "024523b4-8445-4ceb-a29e-01686e4148dd",
+              "Id": 828,
+              "GlobalId": "598ff0ff-1555-409a-a311-5b2a22764aeb",
               "Actions": [],
               "IsInvalid": false
             },
-            "ActionStackId": 1656,
+            "ActionStackId": 828,
             "ParentParameterId": null,
             "IsExpression": false,
             "OrderIndex": 0,
@@ -1005,9 +966,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5634,
-            "GlobalId": "08d2853a-9b47-48a5-8544-d9c2eac7a4f6",
-            "ActionId": 1157,
+            "Id": 2867,
+            "GlobalId": "adf97016-2246-444c-86ee-bd8c49ab995b",
+            "ActionId": 580,
             "Name": "ShowErrors",
             "Value": true,
             "ActionStackId": null,
@@ -1018,9 +979,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5635,
-            "GlobalId": "799972c3-ccb3-483a-8e37-fc524b3ecbb0",
-            "ActionId": 1157,
+            "Id": 2868,
+            "GlobalId": "da62271c-8aa8-40a9-bed5-3fe51a07e643",
+            "ActionId": 580,
             "Name": "DbConnector",
             "Value": {
               "Entry": "",
@@ -1038,9 +999,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5636,
-            "GlobalId": "513f3aef-4b7a-4802-ba6a-447adeff50aa",
-            "ActionId": 1157,
+            "Id": 2869,
+            "GlobalId": "506c67f4-a15c-4147-8673-9371c11b3788",
+            "ActionId": 580,
             "Name": "BindTokens",
             "Value": [
               {
@@ -1056,9 +1017,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5637,
-            "GlobalId": "448b3d89-e4d4-4af5-afa9-b05d3af25862",
-            "ActionId": 1157,
+            "Id": 2870,
+            "GlobalId": "dda3dc04-be26-4177-bf2e-72fe45cef04a",
+            "ActionId": 580,
             "Name": "OutputTokenName",
             "Value": null,
             "ActionStackId": null,
@@ -1069,24 +1030,11 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5638,
-            "GlobalId": "6c98bc88-ea21-4f74-bb3e-d783c5eaa2cf",
-            "ActionId": 1157,
+            "Id": 2871,
+            "GlobalId": "014e1b5c-7338-4acb-a283-54ff72a28364",
+            "ActionId": 580,
             "Name": "ExtractColumns",
             "Value": [],
-            "ActionStackId": null,
-            "ParentParameterId": null,
-            "IsExpression": false,
-            "OrderIndex": 0,
-            "LastModified": "0001-01-01T00:00:00+00:00",
-            "LastModifiedBy": null
-          },
-          {
-            "Id": 5787,
-            "GlobalId": "98ff9757-d972-4a6f-8ed5-829f8b06fdfe",
-            "ActionId": 1157,
-            "Name": "UseTransactions",
-            "Value": true,
             "ActionStackId": null,
             "ParentParameterId": null,
             "IsExpression": false,
@@ -1099,11 +1047,11 @@
         "Metadata": {}
       },
       {
-        "Id": 1158,
-        "GlobalId": "0bf73d24-f24a-485a-b72c-3b2e6eb6d106",
+        "Id": 581,
+        "GlobalId": "f3e7996a-b281-4629-a3f1-e0da2558d155",
         "Description": "Add-ons",
         "ActionErrorMessage": null,
-        "ActionStackId": 1641,
+        "ActionStackId": 813,
         "ActionType": "ExecuteActions",
         "Condition": null,
         "IsDeleted": false,
@@ -1112,20 +1060,20 @@
         "DiagramUID": "Activity_0ai5xbw",
         "ActionParameters": [
           {
-            "Id": 5665,
-            "GlobalId": "02c5831b-b03b-44b1-bb40-4ce77c595966",
-            "ActionId": 1158,
+            "Id": 2898,
+            "GlobalId": "6338d24d-3dad-493e-b23b-97b8f6f3a3e3",
+            "ActionId": 581,
             "Name": "ActionList",
             "Value": {
-              "Id": 1657,
-              "GlobalId": "544cabfa-b65f-47a7-9b41-0dbca6994d9d",
+              "Id": 829,
+              "GlobalId": "20e49e68-4fc0-453a-b333-2f6b83bc5acd",
               "Actions": [
                 {
-                  "Id": 1159,
-                  "GlobalId": "0316cd5b-5828-4717-abdf-c2510f0ce7fd",
+                  "Id": 582,
+                  "GlobalId": "839eadcf-fc2b-49fb-b43b-905038e4893e",
                   "Description": "Get Add-ons",
                   "ActionErrorMessage": null,
-                  "ActionStackId": 1657,
+                  "ActionStackId": 829,
                   "ActionType": "ServerRequestHttpClient",
                   "Condition": null,
                   "IsDeleted": false,
@@ -1134,9 +1082,9 @@
                   "DiagramUID": null,
                   "ActionParameters": [
                     {
-                      "Id": 5639,
-                      "GlobalId": "5ee09f61-7bf8-48db-bede-a395b44ad1d0",
-                      "ActionId": 1159,
+                      "Id": 2872,
+                      "GlobalId": "5598a033-c370-4fa2-bba5-87eb6d87a5c0",
+                      "ActionId": 582,
                       "Name": "URL",
                       "Value": "https://services.plantanapp.com/api/GetNewAddons?ReleaseVersion=[PAASysUpdates:ReleaseVersion]",
                       "ActionStackId": null,
@@ -1147,9 +1095,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5640,
-                      "GlobalId": "76bddd15-b2da-4bb5-9f44-7cefc10a36a2",
-                      "ActionId": 1159,
+                      "Id": 2873,
+                      "GlobalId": "862fa85a-5b7b-493b-870d-5a580718948e",
+                      "ActionId": 582,
                       "Name": "UrlTokenContext",
                       "Value": "Url",
                       "ActionStackId": null,
@@ -1160,9 +1108,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5641,
-                      "GlobalId": "5061c926-f613-406b-a586-5ebf6e2fb35c",
-                      "ActionId": 1159,
+                      "Id": 2874,
+                      "GlobalId": "ac2e159e-3f89-485d-927f-47a1f992268d",
+                      "ActionId": 582,
                       "Name": "UseSSL",
                       "Value": null,
                       "ActionStackId": null,
@@ -1173,9 +1121,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5642,
-                      "GlobalId": "489c4004-0272-4a89-8591-efe43a8eaf44",
-                      "ActionId": 1159,
+                      "Id": 2875,
+                      "GlobalId": "2dab16d7-4619-40e5-8431-6d33b2b97cc4",
+                      "ActionId": 582,
                       "Name": "Certificate",
                       "Value": null,
                       "ActionStackId": null,
@@ -1186,9 +1134,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5643,
-                      "GlobalId": "1557b865-e446-4d02-b140-96d0534e6bc0",
-                      "ActionId": 1159,
+                      "Id": 2876,
+                      "GlobalId": "26a940c0-5496-47fc-addd-ede9fee10dbc",
+                      "ActionId": 582,
                       "Name": "Timeout",
                       "Value": null,
                       "ActionStackId": null,
@@ -1199,9 +1147,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5644,
-                      "GlobalId": "0f66c249-2f2f-4c02-85a9-068b850d081a",
-                      "ActionId": 1159,
+                      "Id": 2877,
+                      "GlobalId": "1bc9ad77-12b1-4f9e-9855-04a0188ad2d9",
+                      "ActionId": 582,
                       "Name": "HttpMethod",
                       "Value": "GET",
                       "ActionStackId": null,
@@ -1212,9 +1160,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5645,
-                      "GlobalId": "4ae366e0-8265-4f52-861d-cc800f37421d",
-                      "ActionId": 1159,
+                      "Id": 2878,
+                      "GlobalId": "7c2250e4-4346-4c40-8cad-b229f08c9bee",
+                      "ActionId": 582,
                       "Name": "Data",
                       "Value": null,
                       "ActionStackId": null,
@@ -1225,9 +1173,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5646,
-                      "GlobalId": "a521804e-b7db-4266-a8b4-8d98ab2ca67d",
-                      "ActionId": 1159,
+                      "Id": 2879,
+                      "GlobalId": "ace76868-24b7-4e5a-bb4b-34497b301f10",
+                      "ActionId": 582,
                       "Name": "DoNotEscapeTokens",
                       "Value": null,
                       "ActionStackId": null,
@@ -1238,9 +1186,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5647,
-                      "GlobalId": "3a7a7bbe-f9f8-4cc2-ad11-3566499b92cf",
-                      "ActionId": 1159,
+                      "Id": 2880,
+                      "GlobalId": "8ae980f9-6ee7-407b-b1aa-15bfa5af8e64",
+                      "ActionId": 582,
                       "Name": "DisableReferer",
                       "Value": null,
                       "ActionStackId": null,
@@ -1251,9 +1199,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5648,
-                      "GlobalId": "a89e86b1-3982-4244-ab88-b1f36b608c99",
-                      "ActionId": 1159,
+                      "Id": 2881,
+                      "GlobalId": "2e651349-bbf5-4f22-a3c7-66b7f1bbcdc8",
+                      "ActionId": 582,
                       "Name": "UseDNNProxySettings",
                       "Value": null,
                       "ActionStackId": null,
@@ -1264,9 +1212,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5649,
-                      "GlobalId": "ceae6c00-e516-4421-8c94-89544ac248a0",
-                      "ActionId": 1159,
+                      "Id": 2882,
+                      "GlobalId": "a02c1311-6ff8-4e33-9e0c-c5579834f0d8",
+                      "ActionId": 582,
                       "Name": "AddCurrentCookies",
                       "Value": null,
                       "ActionStackId": null,
@@ -1277,9 +1225,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5650,
-                      "GlobalId": "4353d4c3-a492-49cd-9b1f-48315918e0db",
-                      "ActionId": 1159,
+                      "Id": 2883,
+                      "GlobalId": "14497787-44d4-43ef-93cb-46cc4e9951ac",
+                      "ActionId": 582,
                       "Name": "IgnoreErrors",
                       "Value": null,
                       "ActionStackId": null,
@@ -1290,17 +1238,17 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5651,
-                      "GlobalId": "806fc1bd-9bda-45c8-90cd-444164587020",
-                      "ActionId": 1159,
+                      "Id": 2884,
+                      "GlobalId": "54ea4270-d640-4a7d-baaa-7df28053c283",
+                      "ActionId": 582,
                       "Name": "OnError",
                       "Value": {
-                        "Id": 1658,
-                        "GlobalId": "df87d083-cf8c-4a40-8f26-c98e49ce9537",
+                        "Id": 830,
+                        "GlobalId": "017d94fd-c3f8-4816-b256-c185c13ef79d",
                         "Actions": [],
                         "IsInvalid": false
                       },
-                      "ActionStackId": 1658,
+                      "ActionStackId": 830,
                       "ParentParameterId": null,
                       "IsExpression": false,
                       "OrderIndex": 0,
@@ -1308,9 +1256,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5652,
-                      "GlobalId": "6545bbad-3357-4da8-be91-16f704f26ef3",
-                      "ActionId": 1159,
+                      "Id": 2885,
+                      "GlobalId": "28e74172-76ec-417c-a03a-a0271c9727f4",
+                      "ActionId": 582,
                       "Name": "CookieContainerToken",
                       "Value": null,
                       "ActionStackId": null,
@@ -1321,9 +1269,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5653,
-                      "GlobalId": "84552f86-b75e-4e5b-8949-6ca94d2b2769",
-                      "ActionId": 1159,
+                      "Id": 2886,
+                      "GlobalId": "f6355590-b313-4b9b-b519-77866154572b",
+                      "ActionId": 582,
                       "Name": "Headers",
                       "Value": [],
                       "ActionStackId": null,
@@ -1334,9 +1282,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5654,
-                      "GlobalId": "3a3e6212-31c8-4d3e-9f8a-a55093f1d241",
-                      "ActionId": 1159,
+                      "Id": 2887,
+                      "GlobalId": "23d3098a-e6c7-48fa-b0be-7f35d7726896",
+                      "ActionId": 582,
                       "Name": "OutputTokenName",
                       "Value": "AddonsJSON",
                       "ActionStackId": null,
@@ -1347,9 +1295,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5655,
-                      "GlobalId": "ec3600d1-9f81-4a33-8f7f-42bc12275939",
-                      "ActionId": 1159,
+                      "Id": 2888,
+                      "GlobalId": "15d3afd1-374d-4c4e-a5a8-3065a0cfff78",
+                      "ActionId": 582,
                       "Name": "OutputHeaders",
                       "Value": [],
                       "ActionStackId": null,
@@ -1364,11 +1312,11 @@
                   "Metadata": {}
                 },
                 {
-                  "Id": 1160,
-                  "GlobalId": "07e01919-c703-4899-b9be-4c9d2f7a5f8e",
+                  "Id": 583,
+                  "GlobalId": "0bdbd22f-9bc2-421b-b6f6-6fc8eb0568d0",
                   "Description": "Insert Add-ons",
                   "ActionErrorMessage": null,
-                  "ActionStackId": 1657,
+                  "ActionStackId": 829,
                   "ActionType": "RunSql",
                   "Condition": null,
                   "IsDeleted": false,
@@ -1377,9 +1325,9 @@
                   "DiagramUID": null,
                   "ActionParameters": [
                     {
-                      "Id": 5656,
-                      "GlobalId": "0cb1f2d3-5fcc-4315-babd-b041818a0616",
-                      "ActionId": 1160,
+                      "Id": 2889,
+                      "GlobalId": "f5651bfe-f81d-4782-a9d1-e6b60cb151aa",
+                      "ActionId": 583,
                       "Name": "ConnectionString",
                       "Value": null,
                       "ActionStackId": null,
@@ -1390,9 +1338,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5657,
-                      "GlobalId": "6f2db980-9628-48b7-a911-6187f69cf823",
-                      "ActionId": 1160,
+                      "Id": 2890,
+                      "GlobalId": "08ac7418-e2cb-4c07-9c5a-76da2d48371a",
+                      "ActionId": 583,
                       "Name": "QueryTimeout",
                       "Value": null,
                       "ActionStackId": null,
@@ -1403,9 +1351,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5658,
-                      "GlobalId": "0db51a43-4bea-403d-90d3-0a1ed0953fd9",
-                      "ActionId": 1160,
+                      "Id": 2891,
+                      "GlobalId": "eb814de5-a05b-4e4d-97fe-b2d789370aee",
+                      "ActionId": 583,
                       "Name": "SqlQuery",
                       "Value": "SELECT \r\n    DnnFriendlyName, \r\n    Code, \r\n    Title, \r\n    Version, \r\n    Description, \r\n    Link\r\nINTO #TempAddons\r\nFROM OPENJSON(@json)\r\nWITH (\r\n    DnnFriendlyName NVARCHAR(450),\r\n    Code NVARCHAR(450),\r\n    Title NVARCHAR(450),\r\n    Version NVARCHAR(450),\r\n    Description NVARCHAR(MAX),\r\n    Link NVARCHAR(2000)\r\n);\r\n\r\nCREATE INDEX IX_TempAddons_Code ON #TempAddons(Code);\r\n\r\nINSERT INTO {databaseOwner}[{objectQualifier}PlantAnApp_Updates_Addons] (\r\n    DnnFriendlyName, Code, Title, Version, Description, Link, CreatedDate\r\n)\r\nSELECT \r\n    s.DnnFriendlyName,\r\n    s.Code,\r\n    s.Title,\r\n    s.Version,\r\n    s.Description,\r\n    s.Link,\r\n    GETDATE()\r\nFROM #TempAddons AS s\r\nLEFT JOIN {databaseOwner}[{objectQualifier}PlantAnApp_Updates_Addons] AS t WITH (UPDLOCK, HOLDLOCK)\r\n    ON t.Code = s.Code\r\nWHERE t.Code IS NULL;\r\n\r\nDROP TABLE #TempAddons;",
                       "ActionStackId": null,
@@ -1416,17 +1364,17 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5659,
-                      "GlobalId": "9dd76947-23d8-4e7d-ad02-feec3821ba75",
-                      "ActionId": 1160,
+                      "Id": 2892,
+                      "GlobalId": "06722cc6-7e44-4429-b6d3-215116ed2e29",
+                      "ActionId": 583,
                       "Name": "OnError",
                       "Value": {
-                        "Id": 1659,
-                        "GlobalId": "4db5becc-f00a-4993-b04f-65495f7e03d0",
+                        "Id": 831,
+                        "GlobalId": "d00497d8-c80e-4952-b5eb-c1affb364e5f",
                         "Actions": [],
                         "IsInvalid": false
                       },
-                      "ActionStackId": 1659,
+                      "ActionStackId": 831,
                       "ParentParameterId": null,
                       "IsExpression": false,
                       "OrderIndex": 0,
@@ -1434,9 +1382,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5660,
-                      "GlobalId": "3a23a31c-bc96-4f5e-a305-4d8e86a4f81d",
-                      "ActionId": 1160,
+                      "Id": 2893,
+                      "GlobalId": "2e9f3691-9d6c-4bd8-8fbf-40a5a268d870",
+                      "ActionId": 583,
                       "Name": "ShowErrors",
                       "Value": true,
                       "ActionStackId": null,
@@ -1447,9 +1395,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5661,
-                      "GlobalId": "a6ddf1f1-a66e-4f83-b382-af0a82a70a00",
-                      "ActionId": 1160,
+                      "Id": 2894,
+                      "GlobalId": "62fd3020-57bf-4cb3-abe4-8e5be2dd969c",
+                      "ActionId": 583,
                       "Name": "DbConnector",
                       "Value": {
                         "Entry": "",
@@ -1467,9 +1415,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5662,
-                      "GlobalId": "376f8035-4c3a-4572-89cb-2b49f8acb476",
-                      "ActionId": 1160,
+                      "Id": 2895,
+                      "GlobalId": "c4c6d02a-c115-4c2a-bcaf-9c42ac5b5f1c",
+                      "ActionId": 583,
                       "Name": "BindTokens",
                       "Value": [
                         {
@@ -1485,9 +1433,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5663,
-                      "GlobalId": "5b517d87-164a-4faf-9a9f-2983b40daf64",
-                      "ActionId": 1160,
+                      "Id": 2896,
+                      "GlobalId": "a3743106-4cfa-4ec2-b5d2-07d3bade02fb",
+                      "ActionId": 583,
                       "Name": "OutputTokenName",
                       "Value": null,
                       "ActionStackId": null,
@@ -1498,24 +1446,11 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5664,
-                      "GlobalId": "4ddfe71c-5a3e-4661-a48e-36c13b795372",
-                      "ActionId": 1160,
+                      "Id": 2897,
+                      "GlobalId": "6c4e0ec7-cb07-4db3-9b7d-c6cfdaa952f0",
+                      "ActionId": 583,
                       "Name": "ExtractColumns",
                       "Value": [],
-                      "ActionStackId": null,
-                      "ParentParameterId": null,
-                      "IsExpression": false,
-                      "OrderIndex": 0,
-                      "LastModified": "0001-01-01T00:00:00+00:00",
-                      "LastModifiedBy": null
-                    },
-                    {
-                      "Id": 5788,
-                      "GlobalId": "b98425ca-e291-432e-97db-5bc043752f5e",
-                      "ActionId": 1160,
-                      "Name": "UseTransactions",
-                      "Value": true,
                       "ActionStackId": null,
                       "ParentParameterId": null,
                       "IsExpression": false,
@@ -1530,7 +1465,7 @@
               ],
               "IsInvalid": false
             },
-            "ActionStackId": 1657,
+            "ActionStackId": 829,
             "ParentParameterId": null,
             "IsExpression": false,
             "OrderIndex": 0,
@@ -1538,17 +1473,17 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5666,
-            "GlobalId": "f8a079b6-49c3-4bac-9bb7-684fa6e64d7a",
-            "ActionId": 1158,
+            "Id": 2899,
+            "GlobalId": "41573b07-0c79-459f-a0d8-8240ec82a4f9",
+            "ActionId": 581,
             "Name": "OnError",
             "Value": {
-              "Id": 1660,
-              "GlobalId": "eabad040-320b-4e47-acc6-d13a90c4d917",
+              "Id": 832,
+              "GlobalId": "c3a24826-f6b8-4a19-a795-fea14626eac7",
               "Actions": [],
               "IsInvalid": false
             },
-            "ActionStackId": 1660,
+            "ActionStackId": 832,
             "ParentParameterId": null,
             "IsExpression": false,
             "OrderIndex": 0,
@@ -1560,11 +1495,11 @@
         "Metadata": {}
       },
       {
-        "Id": 1161,
-        "GlobalId": "8babb12f-3efb-442d-88da-0bd10a67c4d1",
+        "Id": 584,
+        "GlobalId": "2b12ab7e-3854-4f24-a8b4-9682ffcc211e",
         "Description": "Cumulative Hotfixes",
         "ActionErrorMessage": null,
-        "ActionStackId": 1641,
+        "ActionStackId": 813,
         "ActionType": "ExecuteActions",
         "Condition": null,
         "IsDeleted": false,
@@ -1573,20 +1508,20 @@
         "DiagramUID": "Activity_0va4i92",
         "ActionParameters": [
           {
-            "Id": 5693,
-            "GlobalId": "8b129aef-8eb0-490d-ae07-18362cd00472",
-            "ActionId": 1161,
+            "Id": 2926,
+            "GlobalId": "c7c15cb5-3bbf-4ac4-872c-6c2ab414ee46",
+            "ActionId": 584,
             "Name": "ActionList",
             "Value": {
-              "Id": 1661,
-              "GlobalId": "04358541-8e3d-4e77-be1a-eba2a31a7347",
+              "Id": 833,
+              "GlobalId": "d3f83399-efff-4022-bd7c-e067fd9afd95",
               "Actions": [
                 {
-                  "Id": 1162,
-                  "GlobalId": "ab3999d9-1cf6-48e2-96dc-b70cd1960438",
+                  "Id": 585,
+                  "GlobalId": "148cbdc8-0464-4ddd-b10d-9506866923c8",
                   "Description": "Get Cumulative Hotfixes",
                   "ActionErrorMessage": null,
-                  "ActionStackId": 1661,
+                  "ActionStackId": 833,
                   "ActionType": "ServerRequestHttpClient",
                   "Condition": null,
                   "IsDeleted": false,
@@ -1595,9 +1530,9 @@
                   "DiagramUID": null,
                   "ActionParameters": [
                     {
-                      "Id": 5667,
-                      "GlobalId": "e35ab783-82aa-46e6-9739-a563d2d77a31",
-                      "ActionId": 1162,
+                      "Id": 2900,
+                      "GlobalId": "c34196ed-72d3-4995-8a4a-395adb3762a3",
+                      "ActionId": 585,
                       "Name": "URL",
                       "Value": "https://build.internal.plantanapp.com/api/GetCumulativeHotfixes",
                       "ActionStackId": null,
@@ -1608,9 +1543,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5668,
-                      "GlobalId": "d701a37d-12ad-433a-8cc6-cdbe11682946",
-                      "ActionId": 1162,
+                      "Id": 2901,
+                      "GlobalId": "98c13975-026a-4ffb-a714-c8ca8e6e63de",
+                      "ActionId": 585,
                       "Name": "UrlTokenContext",
                       "Value": "Url",
                       "ActionStackId": null,
@@ -1621,9 +1556,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5669,
-                      "GlobalId": "5bba79d1-0271-4709-8941-d9e51a838b5a",
-                      "ActionId": 1162,
+                      "Id": 2902,
+                      "GlobalId": "6af66dda-2ae0-4feb-aae2-1f6312f7a2e9",
+                      "ActionId": 585,
                       "Name": "UseSSL",
                       "Value": null,
                       "ActionStackId": null,
@@ -1634,9 +1569,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5670,
-                      "GlobalId": "60b4f0d8-63c9-4d7f-8857-34ac36e56df5",
-                      "ActionId": 1162,
+                      "Id": 2903,
+                      "GlobalId": "872dc9a7-7b7c-41b9-95e3-a9ece4293f93",
+                      "ActionId": 585,
                       "Name": "Certificate",
                       "Value": null,
                       "ActionStackId": null,
@@ -1647,9 +1582,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5671,
-                      "GlobalId": "a422ff80-d7ba-41b3-acb4-dcc7cbba45f4",
-                      "ActionId": 1162,
+                      "Id": 2904,
+                      "GlobalId": "f53fffd6-e5bf-4fef-b333-dd66845c5426",
+                      "ActionId": 585,
                       "Name": "Timeout",
                       "Value": null,
                       "ActionStackId": null,
@@ -1660,9 +1595,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5672,
-                      "GlobalId": "97efb586-1cea-468b-b6e9-dee2e05afbdf",
-                      "ActionId": 1162,
+                      "Id": 2905,
+                      "GlobalId": "be9837ee-0a2a-462e-a4a6-2d76ecf1f2a1",
+                      "ActionId": 585,
                       "Name": "HttpMethod",
                       "Value": "GET",
                       "ActionStackId": null,
@@ -1673,9 +1608,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5673,
-                      "GlobalId": "6087003b-04f4-4046-a507-42dbd3ae04c4",
-                      "ActionId": 1162,
+                      "Id": 2906,
+                      "GlobalId": "88ac84d8-fbf1-41cb-ba90-db8000b31fa8",
+                      "ActionId": 585,
                       "Name": "Data",
                       "Value": "ReleaseVersion=[PAASysUpdates:ReleaseVersion]\nDevCheck=[CheckApp]",
                       "ActionStackId": null,
@@ -1686,9 +1621,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5674,
-                      "GlobalId": "66ce34bf-fe8f-45b7-9a31-08753f43ceaf",
-                      "ActionId": 1162,
+                      "Id": 2907,
+                      "GlobalId": "4534ae38-c699-4a17-b053-b548efefca0c",
+                      "ActionId": 585,
                       "Name": "DoNotEscapeTokens",
                       "Value": null,
                       "ActionStackId": null,
@@ -1699,9 +1634,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5675,
-                      "GlobalId": "417de7a1-2fe9-4e74-800e-0676a6a9a53f",
-                      "ActionId": 1162,
+                      "Id": 2908,
+                      "GlobalId": "83becc6e-a60b-4cb3-8cf9-66c06d996ae9",
+                      "ActionId": 585,
                       "Name": "DisableReferer",
                       "Value": null,
                       "ActionStackId": null,
@@ -1712,9 +1647,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5676,
-                      "GlobalId": "18d0c9e0-33dc-4d27-a099-5e1d801eb1ec",
-                      "ActionId": 1162,
+                      "Id": 2909,
+                      "GlobalId": "db465468-201a-414b-a73e-40128577cb98",
+                      "ActionId": 585,
                       "Name": "UseDNNProxySettings",
                       "Value": null,
                       "ActionStackId": null,
@@ -1725,9 +1660,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5677,
-                      "GlobalId": "6ee4942a-b154-49ee-b96c-279bf57f5771",
-                      "ActionId": 1162,
+                      "Id": 2910,
+                      "GlobalId": "f39ee759-f53e-49aa-9185-684f8860af83",
+                      "ActionId": 585,
                       "Name": "AddCurrentCookies",
                       "Value": null,
                       "ActionStackId": null,
@@ -1738,9 +1673,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5678,
-                      "GlobalId": "ff4f0293-82a6-43a7-8cab-9cadb113e5ca",
-                      "ActionId": 1162,
+                      "Id": 2911,
+                      "GlobalId": "7d354305-ab55-4334-8da8-71e30231f5f8",
+                      "ActionId": 585,
                       "Name": "IgnoreErrors",
                       "Value": null,
                       "ActionStackId": null,
@@ -1751,17 +1686,17 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5679,
-                      "GlobalId": "e0cb7c7b-0b9b-42a7-90ea-45cb7ae76420",
-                      "ActionId": 1162,
+                      "Id": 2912,
+                      "GlobalId": "47d8f0d2-0802-42cf-982b-b2b9061bc0d4",
+                      "ActionId": 585,
                       "Name": "OnError",
                       "Value": {
-                        "Id": 1662,
-                        "GlobalId": "db44e173-3e69-4c87-873d-f0d2b8a4c1ab",
+                        "Id": 834,
+                        "GlobalId": "23995f9a-2ee6-4b71-8092-15f173cbb43b",
                         "Actions": [],
                         "IsInvalid": false
                       },
-                      "ActionStackId": 1662,
+                      "ActionStackId": 834,
                       "ParentParameterId": null,
                       "IsExpression": false,
                       "OrderIndex": 0,
@@ -1769,9 +1704,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5680,
-                      "GlobalId": "812ca05f-b469-4db8-8a23-86dbcd50404e",
-                      "ActionId": 1162,
+                      "Id": 2913,
+                      "GlobalId": "881a5350-d3b5-4687-bc3f-2e3ffd1e5b5a",
+                      "ActionId": 585,
                       "Name": "CookieContainerToken",
                       "Value": null,
                       "ActionStackId": null,
@@ -1782,9 +1717,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5681,
-                      "GlobalId": "46b7fc66-461b-438d-a129-1bbba0908bda",
-                      "ActionId": 1162,
+                      "Id": 2914,
+                      "GlobalId": "f3aceab4-2567-4f87-9422-6f282cd17aec",
+                      "ActionId": 585,
                       "Name": "Headers",
                       "Value": [],
                       "ActionStackId": null,
@@ -1795,9 +1730,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5682,
-                      "GlobalId": "4abc4668-0f31-4518-8304-f1a8ee95a884",
-                      "ActionId": 1162,
+                      "Id": 2915,
+                      "GlobalId": "003883e4-4242-4e9c-b1e4-3919c055bc06",
+                      "ActionId": 585,
                       "Name": "OutputTokenName",
                       "Value": "CumulativeHotfixesJSON",
                       "ActionStackId": null,
@@ -1808,9 +1743,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5683,
-                      "GlobalId": "d8847a2c-c692-4136-a51e-3e8dddb12e51",
-                      "ActionId": 1162,
+                      "Id": 2916,
+                      "GlobalId": "d0afc971-b650-4dbc-bbbf-a4cd81e4571f",
+                      "ActionId": 585,
                       "Name": "OutputHeaders",
                       "Value": [],
                       "ActionStackId": null,
@@ -1825,11 +1760,11 @@
                   "Metadata": {}
                 },
                 {
-                  "Id": 1163,
-                  "GlobalId": "3e84fce0-fe4e-42b8-94f3-953a225d6ca3",
+                  "Id": 586,
+                  "GlobalId": "3d71bde8-f996-462e-ae44-249a567d2b9a",
                   "Description": "Insert Cumulative Hotfixes",
                   "ActionErrorMessage": null,
-                  "ActionStackId": 1661,
+                  "ActionStackId": 833,
                   "ActionType": "RunSql",
                   "Condition": null,
                   "IsDeleted": false,
@@ -1838,9 +1773,9 @@
                   "DiagramUID": null,
                   "ActionParameters": [
                     {
-                      "Id": 5684,
-                      "GlobalId": "c6d5e82b-4357-4cb3-a5a1-847653586555",
-                      "ActionId": 1163,
+                      "Id": 2917,
+                      "GlobalId": "c4fdb14d-a1f4-4dd7-8a84-ca771e8bccdd",
+                      "ActionId": 586,
                       "Name": "ConnectionString",
                       "Value": null,
                       "ActionStackId": null,
@@ -1851,9 +1786,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5685,
-                      "GlobalId": "851562fb-fadc-4aa4-83aa-31a9a6bb6384",
-                      "ActionId": 1163,
+                      "Id": 2918,
+                      "GlobalId": "d6c177e7-4b9d-4227-81b0-ba7336eae5c6",
+                      "ActionId": 586,
                       "Name": "QueryTimeout",
                       "Value": null,
                       "ActionStackId": null,
@@ -1864,9 +1799,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5686,
-                      "GlobalId": "c8f9d52c-2ae2-410a-aa46-83b93fe40a2f",
-                      "ActionId": 1163,
+                      "Id": 2919,
+                      "GlobalId": "0afc1939-1148-4e0f-906d-b49f45bb74c8",
+                      "ActionId": 586,
                       "Name": "SqlQuery",
                       "Value": "SELECT\r\n    Id,\r\n    Title,\r\n    Description,\r\n    [Date],\r\n    Severity,\r\n    Priority,\r\n    Packages AS PackagesJSON\r\nINTO #TempCumulative\r\nFROM OPENJSON(@json)\r\nWITH (\r\n    Id INT,\r\n    Title NVARCHAR(450),\r\n    Description NVARCHAR(MAX),\r\n    [Date] DATE,\r\n    Severity NVARCHAR(450),\r\n    Priority INT,\r\n    Packages NVARCHAR(MAX)\r\n);\r\n\r\nCREATE INDEX IX_TempCumulative_Id ON #TempCumulative(Id);\r\n\r\nINSERT INTO paa.Updates_Cumulative (\r\n    Id, Title, Description, [Date], Severity, Priority\r\n)\r\nSELECT \r\n    s.Id,\r\n    s.Title,\r\n    s.Description,\r\n    s.[Date],\r\n    s.Severity,\r\n    s.Priority\r\nFROM #TempCumulative AS s\r\nLEFT JOIN paa.Updates_Cumulative AS t WITH (UPDLOCK, HOLDLOCK)\r\n    ON t.Id = s.Id\r\nWHERE t.Id IS NULL;\r\n\r\nINSERT INTO paa.Updates_CumulativeHotfixes (\r\n    Id, CumulativeId, FeatureType, ChangeType, [Date], Version, DnnFriendlyName, Title,\r\n    Details, InstalledVersion, ProductID, Link, Severity, Priority, [Order]\r\n)\r\nSELECT\r\n    p.ProductChangeId,\r\n    c.Id AS CumulativeId,\r\n    p.FeatureType,\r\n    p.ChangeType,\r\n    p.[Date],\r\n    p.Version,\r\n    p.DnnFriendlyName,\r\n    p.Title AS PackageTitle,\r\n    p.Details,\r\n    i.Version AS InstalledVersion,\r\n    p.ProductId,\r\n    p.Link,\r\n    p.Severity AS PackageSeverity,\r\n    p.Priority AS PackagePriority,\r\n    p.[Order]\r\nFROM #TempCumulative AS c\r\nCROSS APPLY OPENJSON(c.PackagesJSON)\r\nWITH (\r\n    ProductChangeId INT,\r\n    ProductId INT,\r\n    DnnFriendlyName NVARCHAR(450),\r\n    FeatureType NVARCHAR(450),\r\n    Title NVARCHAR(MAX),\r\n    Details NVARCHAR(MAX),\r\n    ChangeType NVARCHAR(450),\r\n    Severity NVARCHAR(450),\r\n    Priority INT,\r\n    Version NVARCHAR(450),\r\n    [Date] DATE,\r\n    Link NVARCHAR(2000),\r\n    [Order] INT\r\n) AS p\r\nLEFT JOIN {databaseOwner}[{objectQualifier}Packages] AS i ON i.FriendlyName = p.DnnFriendlyName\r\nLEFT JOIN paa.Updates_CumulativeHotfixes AS t WITH (UPDLOCK, HOLDLOCK)\r\n    ON t.ProductID = p.ProductID AND t.CumulativeId = c.Id\r\nWHERE \r\n    t.ProductID IS NULL\r\n    AND ISNULL(i.Version,'00.00.00') <> '00.00.00'\r\n    AND (\r\n        CAST(PARSENAME(p.Version,3) AS INT) > CAST(PARSENAME(ISNULL(i.Version,'0.0.0'),3) AS INT)\r\n        OR (\r\n            CAST(PARSENAME(p.Version,3) AS INT) = CAST(PARSENAME(ISNULL(i.Version,'0.0.0'),3) AS INT)\r\n            AND CAST(PARSENAME(p.Version,2) AS INT) > CAST(PARSENAME(ISNULL(i.Version,'0.0.0'),2) AS INT)\r\n        )\r\n        OR (\r\n            CAST(PARSENAME(p.Version,3) AS INT) = CAST(PARSENAME(ISNULL(i.Version,'0.0.0'),3) AS INT)\r\n            AND CAST(PARSENAME(p.Version,2) AS INT) = CAST(PARSENAME(ISNULL(i.Version,'0.0.0'),2) AS INT)\r\n            AND CAST(PARSENAME(p.Version,1) AS INT) > CAST(PARSENAME(ISNULL(i.Version,'0.0.0'),1) AS INT)\r\n        )\r\n    );\r\n\r\nDELETE c\r\nFROM paa.Updates_Cumulative AS c\r\nWHERE NOT EXISTS (\r\n    SELECT 1\r\n    FROM paa.Updates_CumulativeHotfixes AS h\r\n    WHERE h.CumulativeId = c.Id\r\n);\r\n\r\nDROP TABLE #TempCumulative;",
                       "ActionStackId": null,
@@ -1877,17 +1812,17 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5687,
-                      "GlobalId": "379fc773-9d5e-417b-9055-dd0a1b74b04f",
-                      "ActionId": 1163,
+                      "Id": 2920,
+                      "GlobalId": "f197ecc2-7b8c-4dfb-b0cf-25ca16dd5872",
+                      "ActionId": 586,
                       "Name": "OnError",
                       "Value": {
-                        "Id": 1663,
-                        "GlobalId": "d119d3cf-ff40-4854-9898-13588fabc3ad",
+                        "Id": 835,
+                        "GlobalId": "e9d31606-ec78-40ac-92a2-4daf2d1c279b",
                         "Actions": [],
                         "IsInvalid": false
                       },
-                      "ActionStackId": 1663,
+                      "ActionStackId": 835,
                       "ParentParameterId": null,
                       "IsExpression": false,
                       "OrderIndex": 0,
@@ -1895,9 +1830,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5688,
-                      "GlobalId": "f2908577-07cd-48ea-bc8e-c995c904f12e",
-                      "ActionId": 1163,
+                      "Id": 2921,
+                      "GlobalId": "8023273b-6157-4d76-bfc5-fb3942f88ab4",
+                      "ActionId": 586,
                       "Name": "ShowErrors",
                       "Value": true,
                       "ActionStackId": null,
@@ -1908,9 +1843,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5689,
-                      "GlobalId": "89ef1e52-446f-4e0d-bcce-c056cbd11121",
-                      "ActionId": 1163,
+                      "Id": 2922,
+                      "GlobalId": "c351d67e-bf42-4cea-8e76-824e546da176",
+                      "ActionId": 586,
                       "Name": "DbConnector",
                       "Value": {
                         "Entry": "",
@@ -1928,9 +1863,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5690,
-                      "GlobalId": "3168dac0-1820-40b9-a615-ca35b63df0c3",
-                      "ActionId": 1163,
+                      "Id": 2923,
+                      "GlobalId": "199caae6-de21-4d95-9b50-452f29c2de2f",
+                      "ActionId": 586,
                       "Name": "BindTokens",
                       "Value": [
                         {
@@ -1946,9 +1881,9 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5691,
-                      "GlobalId": "21706e56-5d2a-4a39-b8c0-f239369dbdbb",
-                      "ActionId": 1163,
+                      "Id": 2924,
+                      "GlobalId": "75ec9c89-14d9-4b27-8899-c65ec51a5101",
+                      "ActionId": 586,
                       "Name": "OutputTokenName",
                       "Value": "PackagesJSON",
                       "ActionStackId": null,
@@ -1959,24 +1894,11 @@
                       "LastModifiedBy": null
                     },
                     {
-                      "Id": 5692,
-                      "GlobalId": "bb4ee8e2-b0c0-49d3-bb5a-95362b5e3556",
-                      "ActionId": 1163,
+                      "Id": 2925,
+                      "GlobalId": "498bb0e9-8051-4c8a-b697-c8a661e8c434",
+                      "ActionId": 586,
                       "Name": "ExtractColumns",
                       "Value": [],
-                      "ActionStackId": null,
-                      "ParentParameterId": null,
-                      "IsExpression": false,
-                      "OrderIndex": 0,
-                      "LastModified": "0001-01-01T00:00:00+00:00",
-                      "LastModifiedBy": null
-                    },
-                    {
-                      "Id": 5789,
-                      "GlobalId": "b25b3305-4e2a-4136-9bfe-0f89689f920c",
-                      "ActionId": 1163,
-                      "Name": "UseTransactions",
-                      "Value": true,
                       "ActionStackId": null,
                       "ParentParameterId": null,
                       "IsExpression": false,
@@ -1991,7 +1913,7 @@
               ],
               "IsInvalid": false
             },
-            "ActionStackId": 1661,
+            "ActionStackId": 833,
             "ParentParameterId": null,
             "IsExpression": false,
             "OrderIndex": 0,
@@ -1999,17 +1921,17 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5694,
-            "GlobalId": "66a04468-8421-4ad9-9c1c-64bf7e08bca3",
-            "ActionId": 1161,
+            "Id": 2927,
+            "GlobalId": "ca20c6af-2d0e-4f16-91f0-7f973711789d",
+            "ActionId": 584,
             "Name": "OnError",
             "Value": {
-              "Id": 1664,
-              "GlobalId": "ff865dd6-241e-4db7-9fca-a3060d65cb11",
+              "Id": 836,
+              "GlobalId": "90842b86-59bb-4176-b6bc-603505bdb57b",
               "Actions": [],
               "IsInvalid": false
             },
-            "ActionStackId": 1664,
+            "ActionStackId": 836,
             "ParentParameterId": null,
             "IsExpression": false,
             "OrderIndex": 0,

@@ -1,4 +1,4 @@
-<module type="avtSearchBoostResults" version="06.00.22.00">
+<module type="avtSearchBoostResults" version="06.00.29.00">
     <contentKey />
     <moduleID>356</moduleID>
     <alignment />
@@ -110,13 +110,13 @@
     </modulepermissions>
     <title>avt.SearchBoost.Results</title>
     <startdate>0001-01-01T00:00:00</startdate>
-    <uniqueId>83b47ee5-a0be-4df3-8d47-90f7f25b5550</uniqueId>
+    <uniqueId>41d5fa7d-74c1-4ae1-9692-65b2adf12ff6</uniqueId>
     <visibility>Maximized</visibility>
     <cultureCode />
     <modulesettings>
         <modulesetting>
             <settingname>InitBehavior</settingname>
-            <settingvalue>41bb93a8-8caf-47d2-88de-16289d66dd1b</settingvalue>
+            <settingvalue>1</settingvalue>
         </modulesetting>
     </modulesettings>
     <tabmodulesettings />

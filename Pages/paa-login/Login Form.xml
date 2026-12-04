@@ -1,4 +1,4 @@
-<module type="ActionForm" version="06.00.28.00">
+<module type="ActionForm" version="06.00.32.00">
     <contentKey />
     <moduleID>361</moduleID>
     <alignment />
@@ -55,6 +55,24 @@
         </permission>
         <permission>
             <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>IMPORT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>MANAGE</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>EDIT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
             <permissionkey>MANAGE</permissionkey>
             <allowaccess>true</allowaccess>
             <rolename>Content Editors</rolename>
@@ -89,35 +107,17 @@
             <allowaccess>true</allowaccess>
             <rolename>Content Managers</rolename>
         </permission>
-        <permission>
-            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
-            <permissionkey>IMPORT</permissionkey>
-            <allowaccess>true</allowaccess>
-            <rolename>Content Managers</rolename>
-        </permission>
-        <permission>
-            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
-            <permissionkey>MANAGE</permissionkey>
-            <allowaccess>true</allowaccess>
-            <rolename>Content Managers</rolename>
-        </permission>
-        <permission>
-            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
-            <permissionkey>EDIT</permissionkey>
-            <allowaccess>true</allowaccess>
-            <rolename>Content Managers</rolename>
-        </permission>
     </modulepermissions>
     <title>Login Form</title>
     <startdate>0001-01-01T00:00:00</startdate>
-    <uniqueId>85d2bd0a-4c94-4958-b06b-6c0ddb19283f</uniqueId>
+    <uniqueId>8f353dce-e664-47fa-b195-6855976de616</uniqueId>
     <visibility>Maximized</visibility>
     <cultureCode />
     <modulesettings />
     <tabmodulesettings />
     <definition>Action Form</definition>
     <moduledefinition>avt.Action Form</moduledefinition>
-    <content type="ActionForm" version="06.00.28.00"><![CDATA[&lt;ActionForm&gt;
+    <content type="ActionForm" version="06.00.32.00"><![CDATA[&lt;ActionForm&gt;
   &lt;Fields&gt;
     &lt;Field&gt;
       &lt;Title&gt;&lt;![CDATA[Email]]&gt;&lt;/Title&gt;

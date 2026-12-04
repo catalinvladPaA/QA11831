@@ -55,6 +55,24 @@
         </permission>
         <permission>
             <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>IMPORT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>MANAGE</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>EDIT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
             <permissionkey>MANAGE</permissionkey>
             <allowaccess>true</allowaccess>
             <rolename>Content Editors</rolename>
@@ -89,28 +107,10 @@
             <allowaccess>true</allowaccess>
             <rolename>Content Managers</rolename>
         </permission>
-        <permission>
-            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
-            <permissionkey>IMPORT</permissionkey>
-            <allowaccess>true</allowaccess>
-            <rolename>Content Managers</rolename>
-        </permission>
-        <permission>
-            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
-            <permissionkey>MANAGE</permissionkey>
-            <allowaccess>true</allowaccess>
-            <rolename>Content Managers</rolename>
-        </permission>
-        <permission>
-            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
-            <permissionkey>EDIT</permissionkey>
-            <allowaccess>true</allowaccess>
-            <rolename>Content Managers</rolename>
-        </permission>
     </modulepermissions>
     <title>Account Login</title>
     <startdate>0001-01-01T00:00:00</startdate>
-    <uniqueId>48549cf4-ff48-4dd9-a9a1-cd561102db98</uniqueId>
+    <uniqueId>0b9accde-f010-46d6-90d0-4937e6093127</uniqueId>
     <visibility>Maximized</visibility>
     <cultureCode />
     <modulesettings />

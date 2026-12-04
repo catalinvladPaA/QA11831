@@ -1,4 +1,4 @@
-<module type="ActionForm" version="06.00.28.00">
+<module type="ActionForm" version="06.00.32.00">
     <contentKey />
     <moduleID>358</moduleID>
     <alignment />
@@ -110,14 +110,14 @@
     </modulepermissions>
     <title>My Profile</title>
     <startdate>0001-01-01T00:00:00</startdate>
-    <uniqueId>75d9367b-4f42-4663-8f92-66984b0b7547</uniqueId>
+    <uniqueId>56b429bc-8792-40fb-a638-49361cee43a2</uniqueId>
     <visibility>Maximized</visibility>
     <cultureCode />
     <modulesettings />
     <tabmodulesettings />
     <definition>Action Form</definition>
     <moduledefinition>avt.Action Form</moduledefinition>
-    <content type="ActionForm" version="06.00.28.00"><![CDATA[&lt;ActionForm&gt;
+    <content type="ActionForm" version="06.00.32.00"><![CDATA[&lt;ActionForm&gt;
   &lt;Fields&gt;
     &lt;Field&gt;
       &lt;Title&gt;&lt;![CDATA[My Profile]]&gt;&lt;/Title&gt;
@@ -495,7 +495,7 @@
       &lt;Metadata /&gt;
       &lt;OrderIndex&gt;0&lt;/OrderIndex&gt;
       &lt;ActionType&gt;SendResetPassword&lt;/ActionType&gt;
-      &lt;ActionData&gt;{&quot;IdentifierField&quot;:{&quot;IsExpression&quot;:false,&quot;Expression&quot;:&quot;&quot;,&quot;Value&quot;:&quot;Email&quot;},&quot;ResetPasswordPage&quot;:{&quot;IsExpression&quot;:false,&quot;Expression&quot;:&quot;&quot;,&quot;Value&quot;:&quot;33&quot;},&quot;SenderEmail&quot;:null,&quot;TemplateSource&quot;:{&quot;IsExpression&quot;:false,&quot;Expression&quot;:&quot;&quot;,&quot;Value&quot;:&quot;Default&quot;},&quot;TemplateSubject&quot;:&quot;Reset Password Link for [Email]&quot;,&quot;TemplateBody&quot;:&quot;Dear [Email],\n\nYou have requested a Password Reset Token.\nPlease login using the following information:\n\nWebsite Address: console.plantanapp.com\nUsername:  [Email]\nLink to reset password: [PasswordResetUri] \n\nSincerely,\nPlantAnApp Team\n*Note: If you did not request a Password Reset Token, please disregard this Message&quot;,&quot;HTMLBody&quot;:false,&quot;UseConfiguredResetPasswordPage&quot;:true}&lt;/ActionData&gt;
+      &lt;ActionData&gt;{&quot;IdentifierField&quot;:{&quot;IsExpression&quot;:false,&quot;Expression&quot;:&quot;&quot;,&quot;Value&quot;:&quot;Email&quot;},&quot;ResetPasswordPage&quot;:{&quot;IsExpression&quot;:false,&quot;Expression&quot;:&quot;&quot;,&quot;Value&quot;:&quot;55a29fad-9568-41e8-9ab9-bc635124cb4c&quot;},&quot;SenderEmail&quot;:null,&quot;TemplateSource&quot;:{&quot;IsExpression&quot;:false,&quot;Expression&quot;:&quot;&quot;,&quot;Value&quot;:&quot;Default&quot;},&quot;TemplateSubject&quot;:&quot;Reset Password Link for [Email]&quot;,&quot;TemplateBody&quot;:&quot;Dear [Email],\n\nYou have requested a Password Reset Token.\nPlease login using the following information:\n\nWebsite Address: console.plantanapp.com\nUsername:  [Email]\nLink to reset password: [PasswordResetUri] \n\nSincerely,\nPlantAnApp Team\n*Note: If you did not request a Password Reset Token, please disregard this Message&quot;,&quot;HTMLBody&quot;:false,&quot;UseConfiguredResetPasswordPage&quot;:true}&lt;/ActionData&gt;
       &lt;IsDeleted&gt;false&lt;/IsDeleted&gt;
     &lt;/ActionInfo&gt;
     &lt;ActionInfo&gt;

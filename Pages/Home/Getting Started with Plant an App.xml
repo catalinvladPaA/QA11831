@@ -1,4 +1,4 @@
-<module type="ActionForm" version="06.00.28.00">
+<module type="ActionForm" version="06.00.32.00">
     <contentKey />
     <moduleID>354</moduleID>
     <alignment />
@@ -57,6 +57,36 @@
             <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
             <permissionkey>IMPORT</permissionkey>
             <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>MANAGE</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>EDIT</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>VIEW</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Editors</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>VIEW</permissionkey>
+            <allowaccess>true</allowaccess>
+            <rolename>Content Managers</rolename>
+        </permission>
+        <permission>
+            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
+            <permissionkey>IMPORT</permissionkey>
+            <allowaccess>true</allowaccess>
             <rolename>Content Editors</rolename>
         </permission>
         <permission>
@@ -89,47 +119,17 @@
             <allowaccess>true</allowaccess>
             <rolename>Content Managers</rolename>
         </permission>
-        <permission>
-            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
-            <permissionkey>IMPORT</permissionkey>
-            <allowaccess>true</allowaccess>
-            <rolename>Content Managers</rolename>
-        </permission>
-        <permission>
-            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
-            <permissionkey>MANAGE</permissionkey>
-            <allowaccess>true</allowaccess>
-            <rolename>Content Managers</rolename>
-        </permission>
-        <permission>
-            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
-            <permissionkey>EDIT</permissionkey>
-            <allowaccess>true</allowaccess>
-            <rolename>Content Managers</rolename>
-        </permission>
-        <permission>
-            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
-            <permissionkey>VIEW</permissionkey>
-            <allowaccess>true</allowaccess>
-            <rolename>Content Editors</rolename>
-        </permission>
-        <permission>
-            <permissioncode>SYSTEM_MODULE_DEFINITION</permissioncode>
-            <permissionkey>VIEW</permissionkey>
-            <allowaccess>true</allowaccess>
-            <rolename>Content Managers</rolename>
-        </permission>
     </modulepermissions>
     <title>Getting Started with Plant an App</title>
     <startdate>0001-01-01T00:00:00</startdate>
-    <uniqueId>1358c33f-8e9b-4016-9a57-87f58a930430</uniqueId>
+    <uniqueId>d2fae53f-2cc4-4d69-a0ae-7ae1f21e617b</uniqueId>
     <visibility>Maximized</visibility>
     <cultureCode />
     <modulesettings />
     <tabmodulesettings />
     <definition>Action Form</definition>
     <moduledefinition>avt.Action Form</moduledefinition>
-    <content type="ActionForm" version="06.00.28.00"><![CDATA[&lt;ActionForm&gt;
+    <content type="ActionForm" version="06.00.32.00"><![CDATA[&lt;ActionForm&gt;
   &lt;Fields&gt;
     &lt;Field&gt;
       &lt;Title&gt;&lt;![CDATA[Part 1]]&gt;&lt;/Title&gt;

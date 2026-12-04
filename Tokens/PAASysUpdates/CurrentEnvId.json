@@ -1,7 +1,7 @@
 {
   "globalId": "f1fc6758-3aef-4210-932a-03c29a3ab5d4",
   "namespace": {
-    "globalId": "e1faaef6-d370-442e-ad1a-01c26fb70c63",
+    "globalId": "e5a6fb29-c8c9-4adc-91d4-032ec017b367",
     "name": "PAASysUpdates",
     "description": "",
     "isSystem": true
@@ -17,8 +17,6 @@
   "src": {
     "type": "db",
     "sql": "SELECT EnvId FROM {databaseOwner}[{objectQualifier}PlantAnApp_Configuration_Environment]\r\nWHERE PortalId = '[Portal:PortalId]'",
-    "col": "",
-    "cols": "",
     "connStr": "",
     "params": []
   }

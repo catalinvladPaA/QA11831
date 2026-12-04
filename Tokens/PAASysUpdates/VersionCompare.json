@@ -1,7 +1,7 @@
 {
   "globalId": "e8b07ee5-f7b1-4317-959c-51ddf7cc651e",
   "namespace": {
-    "globalId": "e1faaef6-d370-442e-ad1a-01c26fb70c63",
+    "globalId": "e5a6fb29-c8c9-4adc-91d4-032ec017b367",
     "name": "PAASysUpdates",
     "description": "",
     "isSystem": true
@@ -21,9 +21,6 @@
     "debugScript": false,
     "lang": "csharp",
     "language": "csharp",
-    "params": [
-      "LeftValue",
-      "RightValue"
-    ]
+    "params": []
   }
 }

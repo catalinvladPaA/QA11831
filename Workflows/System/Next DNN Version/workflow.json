@@ -1,13 +1,13 @@
 {
   "InputFields": [
     {
-      "Id": 53,
+      "Id": 22,
       "Name": "NextPAAVersion",
       "DefaultValue": "",
       "Type": "Input",
       "InputType": "Text",
       "EntityVersionId": null,
-      "WorkflowId": 36,
+      "WorkflowId": 17,
       "ContractFieldId": null,
       "IsDeleted": false,
       "Required": true,
@@ -17,13 +17,13 @@
   ],
   "OutputFields": [
     {
-      "Id": 54,
+      "Id": 23,
       "Name": "Version",
       "DefaultValue": "[Version]",
       "Type": "Output",
       "InputType": "Text",
       "EntityVersionId": null,
-      "WorkflowId": 36,
+      "WorkflowId": 17,
       "ContractFieldId": null,
       "IsDeleted": false,
       "Required": false,
@@ -31,7 +31,7 @@
       "OrderIndex": 0
     }
   ],
-  "Id": 36,
+  "Id": 17,
   "GlobalId": "84650210-1219-4946-b846-a24c7ac7185f",
   "ContractId": null,
   "ConfigGenerationGlobalId": "84650210-1219-4946-b846-a24c7ac7185f",
@@ -41,15 +41,15 @@
   "IsDebug": false,
   "IsSystem": true,
   "ActionList": {
-    "Id": 1639,
-    "GlobalId": "93de37f4-a589-489b-b466-16b563905979",
+    "Id": 811,
+    "GlobalId": "9612b88b-cb6b-452c-8d8a-43a690198d32",
     "Actions": [
       {
-        "Id": 1143,
-        "GlobalId": "aea9c03b-5beb-4fbb-b6ad-51a893d7c32d",
+        "Id": 566,
+        "GlobalId": "bfbafd15-6e7f-43b7-979c-cc49c7f4b394",
         "Description": "Server Request",
         "ActionErrorMessage": null,
-        "ActionStackId": 1639,
+        "ActionStackId": 811,
         "ActionType": "ServerRequestHttpClient",
         "Condition": null,
         "IsDeleted": false,
@@ -58,9 +58,9 @@
         "DiagramUID": "Activity_1194qa3",
         "ActionParameters": [
           {
-            "Id": 5484,
-            "GlobalId": "a83dc1f0-66b1-4787-a348-45e0d66c28d6",
-            "ActionId": 1143,
+            "Id": 2717,
+            "GlobalId": "88862b58-18c8-40a2-ab55-1397d762492b",
+            "ActionId": 566,
             "Name": "URL",
             "Value": "https://services.plantanapp.com/api/GetNextDNNversion?NextPAAversion=[NextPAAVersion]",
             "ActionStackId": null,
@@ -71,9 +71,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5485,
-            "GlobalId": "b2cae2f9-9ed1-466c-a87e-c8b1629b0b79",
-            "ActionId": 1143,
+            "Id": 2718,
+            "GlobalId": "e1ff152f-355f-4d23-8b6e-d6d65b70f4cd",
+            "ActionId": 566,
             "Name": "UrlTokenContext",
             "Value": "Url",
             "ActionStackId": null,
@@ -84,9 +84,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5486,
-            "GlobalId": "ca9686f6-5ce3-4e4e-8cef-6029fd11ecbf",
-            "ActionId": 1143,
+            "Id": 2719,
+            "GlobalId": "8c2cc7d3-d4fb-4836-8595-773b136877f9",
+            "ActionId": 566,
             "Name": "UseSSL",
             "Value": null,
             "ActionStackId": null,
@@ -97,9 +97,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5487,
-            "GlobalId": "9f544bb0-43a0-4e23-990a-361b589003b1",
-            "ActionId": 1143,
+            "Id": 2720,
+            "GlobalId": "3de0db5e-fbd9-4ad0-afb1-cd525ea738ed",
+            "ActionId": 566,
             "Name": "Certificate",
             "Value": null,
             "ActionStackId": null,
@@ -110,9 +110,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5488,
-            "GlobalId": "c734d712-d672-47eb-8f1f-a788e6239afb",
-            "ActionId": 1143,
+            "Id": 2721,
+            "GlobalId": "af980b99-6777-4a55-a464-d68392a38239",
+            "ActionId": 566,
             "Name": "Timeout",
             "Value": null,
             "ActionStackId": null,
@@ -123,9 +123,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5489,
-            "GlobalId": "f80f406a-e78d-4f83-b680-6e266aac88a6",
-            "ActionId": 1143,
+            "Id": 2722,
+            "GlobalId": "9f3f4cf5-554c-464f-a777-0b5c7f4b779e",
+            "ActionId": 566,
             "Name": "HttpMethod",
             "Value": "GET",
             "ActionStackId": null,
@@ -136,9 +136,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5490,
-            "GlobalId": "38506166-fdfa-4476-be8b-a190afae5373",
-            "ActionId": 1143,
+            "Id": 2723,
+            "GlobalId": "102bf79e-e945-408c-9e54-0d7d788b4a32",
+            "ActionId": 566,
             "Name": "Data",
             "Value": null,
             "ActionStackId": null,
@@ -149,9 +149,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5491,
-            "GlobalId": "23c84bb3-3baf-4c0d-b128-87ec5542e2c1",
-            "ActionId": 1143,
+            "Id": 2724,
+            "GlobalId": "c7864952-38fc-4664-b33a-b44376fda7c8",
+            "ActionId": 566,
             "Name": "DoNotEscapeTokens",
             "Value": null,
             "ActionStackId": null,
@@ -162,9 +162,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5492,
-            "GlobalId": "34fe5104-5334-40dc-a286-6631ae772f32",
-            "ActionId": 1143,
+            "Id": 2725,
+            "GlobalId": "dfebf632-3e77-4529-9b3c-dcfda433808a",
+            "ActionId": 566,
             "Name": "DisableReferer",
             "Value": null,
             "ActionStackId": null,
@@ -175,9 +175,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5493,
-            "GlobalId": "a786fa0e-992a-48d4-93f1-f7fa7fca4d06",
-            "ActionId": 1143,
+            "Id": 2726,
+            "GlobalId": "aecfe38d-95af-431f-b9cc-001380c77ba5",
+            "ActionId": 566,
             "Name": "UseDNNProxySettings",
             "Value": null,
             "ActionStackId": null,
@@ -188,9 +188,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5494,
-            "GlobalId": "a3321eee-e312-4869-9791-5908e574da98",
-            "ActionId": 1143,
+            "Id": 2727,
+            "GlobalId": "094efadc-400a-47ee-a238-866bb26fb40d",
+            "ActionId": 566,
             "Name": "AddCurrentCookies",
             "Value": null,
             "ActionStackId": null,
@@ -201,9 +201,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5495,
-            "GlobalId": "fe6fb87e-eef5-4ab1-be6d-d8ff24d6e209",
-            "ActionId": 1143,
+            "Id": 2728,
+            "GlobalId": "653808c3-cc4a-483f-ab67-e57371cd5e15",
+            "ActionId": 566,
             "Name": "IgnoreErrors",
             "Value": null,
             "ActionStackId": null,
@@ -214,17 +214,17 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5496,
-            "GlobalId": "e4b5e621-6112-4518-ad8f-63cada6231ee",
-            "ActionId": 1143,
+            "Id": 2729,
+            "GlobalId": "a0c1e86f-b91f-43a0-a569-7b8ea6621a4c",
+            "ActionId": 566,
             "Name": "OnError",
             "Value": {
-              "Id": 1640,
-              "GlobalId": "cdd8c703-8cef-4730-a9ee-8bcadc77fbf8",
+              "Id": 812,
+              "GlobalId": "ff1fb445-e540-498e-ac4b-7cc1eaa6e2c9",
               "Actions": [],
               "IsInvalid": false
             },
-            "ActionStackId": 1640,
+            "ActionStackId": 812,
             "ParentParameterId": null,
             "IsExpression": false,
             "OrderIndex": 0,
@@ -232,9 +232,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5497,
-            "GlobalId": "9580517b-7e82-4d2b-a7b6-53959e11bd65",
-            "ActionId": 1143,
+            "Id": 2730,
+            "GlobalId": "a8754eea-b6f9-43d9-81bd-79cab285f194",
+            "ActionId": 566,
             "Name": "CookieContainerToken",
             "Value": null,
             "ActionStackId": null,
@@ -245,9 +245,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5498,
-            "GlobalId": "b83217e3-4e4a-4539-af55-862fe7ce00bc",
-            "ActionId": 1143,
+            "Id": 2731,
+            "GlobalId": "1bb67e90-a224-4cd7-8a00-f9e22941a0da",
+            "ActionId": 566,
             "Name": "Headers",
             "Value": [],
             "ActionStackId": null,
@@ -258,9 +258,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5499,
-            "GlobalId": "828bbb28-6d4b-4535-9d94-8fb40967ec53",
-            "ActionId": 1143,
+            "Id": 2732,
+            "GlobalId": "499c9657-df2f-4abf-875f-52e16c067965",
+            "ActionId": 566,
             "Name": "OutputTokenName",
             "Value": "Version",
             "ActionStackId": null,
@@ -271,9 +271,9 @@
             "LastModifiedBy": null
           },
           {
-            "Id": 5500,
-            "GlobalId": "b94291ca-1df4-4f08-bf1c-364cb935a890",
-            "ActionId": 1143,
+            "Id": 2733,
+            "GlobalId": "f7141f14-1faa-40ea-a7b9-6813332d1975",
+            "ActionId": 566,
             "Name": "OutputHeaders",
             "Value": [],
             "ActionStackId": null,

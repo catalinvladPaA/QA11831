@@ -1,19 +1,19 @@
 {
   "Id": 1,
-  "GlobalId": "680bb4df-59cd-45da-8f0a-500ecaecac85",
+  "GlobalId": "7e071f4b-4cee-4163-8a6f-c9caf2682e54",
   "BuiltInEntityType": "Users",
   "Properties": [
     {
       "Name": "Username",
-      "GlobalId": "569001af-f01c-43fd-ae26-551ba4a0a989"
+      "GlobalId": "a5163f47-ad0d-4802-9143-188d540bb02b"
     },
     {
       "Name": "DisplayName",
-      "GlobalId": "da84ecbb-26b9-4426-9e7f-c1a65dc8dbd4"
+      "GlobalId": "1d525a9b-3215-43bc-96d8-8a5e63cdb83a"
     },
     {
       "Name": "Email",
-      "GlobalId": "e7b23049-62ad-4f37-84db-28ee7e43253b"
+      "GlobalId": "149fa23b-b44e-4406-9c59-0c501629c39a"
     }
   ]
 }

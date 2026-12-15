@@ -1,0 +1,806 @@
+{
+  "Kind": "Module",
+  "Format": 1,
+  "GlobalId": "7866770d-c385-487f-9f30-05aefd4e13d8",
+  "Name": "Repro 13047 Plain Item Form",
+  "Model": {
+    "Type": "PlantAnApp.Form",
+    "Definition": "Form",
+    "Settings": {
+      "InternalIdentifier": "Entity_Form_92ab3376-b1b4-50c3-b0a9-a9dd2748f50d"
+    },
+    "Permissions": [],
+    "InheritViewPermissions": true,
+    "Placement": {
+      "Title": "Repro 13047 Plain Item Form",
+      "Pane": "ContentPane",
+      "Order": 5,
+      "Container": "",
+      "DisplayTitle": true,
+      "DisplayPrint": true,
+      "DisplaySyndicate": false,
+      "Header": "",
+      "Footer": "",
+      "Alignment": "",
+      "Color": "",
+      "Border": "",
+      "CacheTime": 0,
+      "CacheMethod": "",
+      "Visibility": "Maximized",
+      "Settings": {}
+    },
+    "Content": {
+      "OpenMode": "Manual",
+      "RootCssClasses": "",
+      "CanvasWidthCssClass": "",
+      "ShowLoading": false,
+      "ShowCondition": "([HasRole:Admins] || [HasRole:CitizenDevelopers] || [HasRole:Low-CodeEngineer] || [HasRole:Managers])",
+      "PopupName": "[popupTitle]",
+      "IsDebug": false,
+      "EnableLocalization": true,
+      "EnableAutoSaveDrafts": false,
+      "PreInitHiddenTokensFlag": true,
+      "PreInitHiddenTokens": "h_isEdit",
+      "AfterFieldsInitializationHiddenTokensFlag": false,
+      "AfterFieldsInitializationHiddenTokens": "",
+      "OnPreInit": [
+        {
+          "GlobalId": "00000000-0000-0000-0000-000000000000",
+          "ActionType": "InjectData",
+          "OrderIndex": 0,
+          "IsDisabled": false,
+          "ActionParameters": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "Data",
+              "Value": [
+                {
+                  "name": "isEdit",
+                  "value": "false"
+                },
+                {
+                  "name": "popupTitle",
+                  "value": "Add Repro 13047 Plain Item"
+                },
+                {
+                  "name": "original:Title",
+                  "value": ""
+                },
+                {
+                  "name": "original:Amount",
+                  "value": ""
+                }
+              ],
+              "IsExpression": false,
+              "OrderIndex": 0
+            }
+          ],
+          "Metadata": {
+            "PAP_InternalIdentifier": "PreInit.InitializeVariablesWithDefaultValues"
+          }
+        },
+        {
+          "GlobalId": "00000000-0000-0000-0000-000000000000",
+          "ActionType": "InjectData",
+          "Description": "Check if in edit mode",
+          "Condition": "!string.IsNullOrWhiteSpace([QueryString:Repro13047PlainItemId=])",
+          "OrderIndex": 1,
+          "IsDisabled": false,
+          "ActionParameters": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "Data",
+              "Value": [
+                {
+                  "name": "isEdit",
+                  "value": "true"
+                },
+                {
+                  "name": "popupTitle",
+                  "value": "Edit Repro 13047 Plain Item"
+                }
+              ],
+              "IsExpression": false,
+              "OrderIndex": 0
+            }
+          ],
+          "Metadata": {
+            "PAP_InternalIdentifier": "PreInit.CheckEditMode"
+          }
+        },
+        {
+          "GlobalId": "00000000-0000-0000-0000-000000000000",
+          "ActionType": "PlantAnApp.ReadEntity.92ab3376-b1b4-50c3-b0a9-a9dd2748f50d",
+          "Condition": "[isEdit]",
+          "OrderIndex": 2,
+          "IsDisabled": false,
+          "ActionParameters": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "OutputToken",
+              "Value": "original",
+              "IsExpression": false,
+              "OrderIndex": 0
+            },
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "RecordId",
+              "Value": "[QueryString:Repro13047PlainItemId=]",
+              "IsExpression": false,
+              "OrderIndex": 0
+            }
+          ],
+          "Metadata": {
+            "PAP_InternalIdentifier": "PreInit.LoadEntityValues",
+            "EntityIdentifier": "92ab3376-b1b4-50c3-b0a9-a9dd2748f50d",
+            "IsUidEnabled": "True"
+          }
+        },
+        {
+          "GlobalId": "00000000-0000-0000-0000-000000000000",
+          "ActionType": "InjectData",
+          "Description": "Hidden value h_isEdit",
+          "OrderIndex": 3,
+          "IsDisabled": false,
+          "ActionParameters": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "Data",
+              "Value": [
+                {
+                  "name": "h_isEdit",
+                  "value": "[isEdit]"
+                }
+              ],
+              "IsExpression": false,
+              "OrderIndex": 0
+            }
+          ],
+          "Metadata": {
+            "PAP_InternalIdentifier": "HiddenToken.HiddenField.IsEdit"
+          }
+        }
+      ],
+      "AfterFieldsInitialization": [
+        {
+          "GlobalId": "00000000-0000-0000-0000-000000000000",
+          "ActionType": "ShowError.Csp",
+          "Condition": "![h_isEdit] && ![HasRole:Admins] && ![HasRole:CitizenDevelopers] && ![HasRole:Low-CodeEngineer] && ![HasRole:Managers]",
+          "OrderIndex": 0,
+          "IsDisabled": false,
+          "ActionParameters": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "Message",
+              "Value": "You are not allowed to add items.",
+              "IsExpression": false,
+              "OrderIndex": 0
+            }
+          ],
+          "Metadata": {
+            "PAP_InternalIdentifier": "Action.CheckAddPermissions",
+            "PAP_GeneratedCondition": "![h_isEdit] && ![HasRole:Admins] && ![HasRole:CitizenDevelopers] && ![HasRole:Low-CodeEngineer] && ![HasRole:Managers]"
+          }
+        },
+        {
+          "GlobalId": "00000000-0000-0000-0000-000000000000",
+          "ActionType": "ShowError.Csp",
+          "Condition": "[h_isEdit] && ![HasRole:Admins] && ![HasRole:CitizenDevelopers] && ![HasRole:Low-CodeEngineer] && ![HasRole:Managers]",
+          "OrderIndex": 1,
+          "IsDisabled": false,
+          "ActionParameters": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "Message",
+              "Value": "You are not allowed to edit items.",
+              "IsExpression": false,
+              "OrderIndex": 0
+            }
+          ],
+          "Metadata": {
+            "PAP_InternalIdentifier": "Action.CheckEditPermissions",
+            "PAP_GeneratedCondition": "[h_isEdit] && ![HasRole:Admins] && ![HasRole:CitizenDevelopers] && ![HasRole:Low-CodeEngineer] && ![HasRole:Managers]"
+          }
+        }
+      ],
+      "Fields": [
+        {
+          "Type": "Container",
+          "Name": "FormData",
+          "Title": "Main Container",
+          "AutoName": false,
+          "VisibleOnLoad": "Visible",
+          "VisibilityReactToFieldChanges": false,
+          "SubmitValueWhenNotVisible": false,
+          "RemoveFromLayoutWhenNotVisible": false,
+          "EnabledOnLoad": "Enabled",
+          "EnableDynamically": false,
+          "SubmitValueWhenDisabled": false,
+          "ActiveState": "Active",
+          "Width": 12,
+          "Offset": 0,
+          "Row": 0,
+          "RowSpan": 1,
+          "Parameters": {
+            "Alignment": {
+              "Value": "start"
+            },
+            "Gap": {
+              "Value": "g-3"
+            },
+            "LayoutMode": {
+              "Value": "vertical"
+            },
+            "Padding": {
+              "Value": "8px 0px"
+            }
+          },
+          "Fields": [
+            {
+              "Type": "Textbox",
+              "Name": "p_Title",
+              "Title": "Title",
+              "AutoName": false,
+              "VisibleOnLoad": "Visible",
+              "VisibilityReactToFieldChanges": false,
+              "SubmitValueWhenNotVisible": false,
+              "RemoveFromLayoutWhenNotVisible": false,
+              "EnabledOnLoad": "Enabled",
+              "EnableDynamically": false,
+              "SubmitValueWhenDisabled": false,
+              "ActiveState": "Active",
+              "Width": 12,
+              "Offset": 0,
+              "Row": 0,
+              "RowSpan": 1,
+              "Parameters": {
+                "MaxLength": {
+                  "Value": "450"
+                },
+                "Value": {
+                  "Value": "[original:Title]"
+                }
+              },
+              "Validators": [
+                {
+                  "Type": "default-required"
+                }
+              ],
+              "Metadata": {
+                "PAP_InternalIdentifier": "Field.ed3551e9-ec9c-59fa-9c33-46d957e47cb5",
+                "PAP_Layout": "1,0,0,12"
+              }
+            },
+            {
+              "Type": "Number",
+              "Name": "p_Amount",
+              "Title": "Amount",
+              "AutoName": false,
+              "VisibleOnLoad": "Visible",
+              "VisibilityReactToFieldChanges": false,
+              "SubmitValueWhenNotVisible": false,
+              "RemoveFromLayoutWhenNotVisible": false,
+              "EnabledOnLoad": "Enabled",
+              "EnableDynamically": false,
+              "SubmitValueWhenDisabled": false,
+              "ActiveState": "Active",
+              "Width": 12,
+              "Offset": 0,
+              "Row": 1,
+              "RowSpan": 1,
+              "Parameters": {
+                "Value": {
+                  "Value": "[original:Amount]"
+                }
+              },
+              "Metadata": {
+                "PAP_InternalIdentifier": "Field.ec3c2882-436b-52c1-a939-c6eac84dff9a",
+                "PAP_Layout": "2,0,0,12"
+              }
+            },
+            {
+              "Type": "Container",
+              "Name": "Row3",
+              "Title": "Row 3",
+              "AutoName": true,
+              "VisibleOnLoad": "Visible",
+              "VisibilityReactToFieldChanges": false,
+              "SubmitValueWhenNotVisible": false,
+              "RemoveFromLayoutWhenNotVisible": false,
+              "EnabledOnLoad": "Enabled",
+              "EnableDynamically": false,
+              "SubmitValueWhenDisabled": false,
+              "ActiveState": "Active",
+              "Width": 12,
+              "Offset": 0,
+              "Row": 2,
+              "RowSpan": 1,
+              "Parameters": {
+                "Alignment": {
+                  "Value": "start"
+                },
+                "ColumnCount": {
+                  "Value": "12"
+                },
+                "Gap": {
+                  "Value": "g-3"
+                },
+                "LayoutMode": {
+                  "Value": "manual"
+                },
+                "Padding": {
+                  "Value": "8px 0px"
+                }
+              },
+              "Fields": [
+                {
+                  "Type": "Button",
+                  "Name": "Add",
+                  "Title": "Add",
+                  "AutoName": false,
+                  "VisibleOnLoad": "Conditional",
+                  "VisibleOnLoadCondition": "![h_isEdit]",
+                  "VisibilityReactToFieldChanges": false,
+                  "SubmitValueWhenNotVisible": false,
+                  "RemoveFromLayoutWhenNotVisible": true,
+                  "EnabledOnLoad": "Enabled",
+                  "EnableDynamically": false,
+                  "SubmitValueWhenDisabled": false,
+                  "ActiveState": "Active",
+                  "Width": 9,
+                  "Offset": 0,
+                  "Row": 0,
+                  "RowSpan": 1,
+                  "Parameters": {
+                    "Actions": {
+                      "Actions": [
+                        {
+                          "GlobalId": "00000000-0000-0000-0000-000000000000",
+                          "ActionType": "ShowError.Csp",
+                          "Condition": "![h_isEdit] && ![HasRole:Admins] && ![HasRole:CitizenDevelopers] && ![HasRole:Low-CodeEngineer] && ![HasRole:Managers]",
+                          "OrderIndex": 0,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Message",
+                              "Value": "You are not allowed to add items.",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {
+                            "PAP_InternalIdentifier": "Action.CheckAddPermissions",
+                            "PAP_GeneratedCondition": "![h_isEdit] && ![HasRole:Admins] && ![HasRole:CitizenDevelopers] && ![HasRole:Low-CodeEngineer] && ![HasRole:Managers]"
+                          }
+                        },
+                        {
+                          "GlobalId": "00000000-0000-0000-0000-000000000000",
+                          "ActionType": "PlantAnApp.CreateEntity.92ab3376-b1b4-50c3-b0a9-a9dd2748f50d",
+                          "OrderIndex": 1,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Amount",
+                              "Value": "[p_Amount]",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "OutputToken",
+                              "Value": "NewRepro13047PlainItemId",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Title",
+                              "Value": "[p_Title]",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {
+                            "PAP_InternalIdentifier": "Button.Add.CreateEntity",
+                            "EntityIdentifier": "92ab3376-b1b4-50c3-b0a9-a9dd2748f50d",
+                            "IsUidEnabled": "True"
+                          }
+                        },
+                        {
+                          "GlobalId": "00000000-0000-0000-0000-000000000000",
+                          "ActionType": "ShowToast.Csp",
+                          "Condition": "",
+                          "OrderIndex": 2,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "ContinueExecution",
+                              "Value": true,
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Duration",
+                              "Value": "10",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Heading",
+                              "Value": "Success",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Message",
+                              "Value": "<p>Your data was saved</p><p><a href=\"//[Portal:url]/Repro13047PlainItems/Detail?Repro13047PlainItemId=[NewRepro13047PlainItemId]\">View details</a></p>",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Position",
+                              "Value": "top-right",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Style",
+                              "Value": "success",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {
+                            "PAP_InternalIdentifier": "Button.Add.ConfirmationToast",
+                            "PAP_AF_AllowToastClose": "True",
+                            "PAP_AF_Transition": "Slide",
+                            "PAP_AF_StackCount": "3",
+                            "PAP_AF_ShowLoader": "True",
+                            "PAP_AF_LoaderColor": "#FFFF00"
+                          }
+                        },
+                        {
+                          "GlobalId": "00000000-0000-0000-0000-000000000000",
+                          "ActionType": "CloseFormPopup.Csp",
+                          "OrderIndex": 3,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "ContinueExecution",
+                              "Value": true,
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "ModuleId",
+                              "Value": "7866770d-c385-487f-9f30-05aefd4e13d8",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {
+                            "PAP_InternalIdentifier": "Button.Add.ClosePopup"
+                          }
+                        },
+                        {
+                          "GlobalId": "00000000-0000-0000-0000-000000000000",
+                          "ActionType": "FilterListing.Csp",
+                          "Condition": "",
+                          "OrderIndex": 4,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "ActionGridModule",
+                              "Value": "47660569-3638-4403-8b87-70a278d8c1a8",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {
+                            "PAP_InternalIdentifier": "Button.Add.RefreshGrid"
+                          }
+                        }
+                      ]
+                    },
+                    "Size": {
+                      "Value": "btn-normal"
+                    },
+                    "Style": {
+                      "Value": "btn-primary"
+                    },
+                    "Type": {
+                      "Value": "primary"
+                    },
+                    "ValidationScope": {
+                      "Value": "entireForm"
+                    }
+                  },
+                  "Metadata": {
+                    "PAP_InternalIdentifier": "Button.Add",
+                    "PAP_Layout": "3,1,0,9"
+                  }
+                },
+                {
+                  "Type": "Button",
+                  "Name": "Update",
+                  "Title": "Update",
+                  "AutoName": false,
+                  "VisibleOnLoad": "Conditional",
+                  "VisibleOnLoadCondition": "[h_isEdit]",
+                  "VisibilityReactToFieldChanges": false,
+                  "SubmitValueWhenNotVisible": false,
+                  "RemoveFromLayoutWhenNotVisible": true,
+                  "EnabledOnLoad": "Enabled",
+                  "EnableDynamically": false,
+                  "SubmitValueWhenDisabled": false,
+                  "ActiveState": "Active",
+                  "Width": 9,
+                  "Offset": 0,
+                  "Row": 1,
+                  "RowSpan": 1,
+                  "Parameters": {
+                    "Actions": {
+                      "Actions": [
+                        {
+                          "GlobalId": "00000000-0000-0000-0000-000000000000",
+                          "ActionType": "ShowError.Csp",
+                          "Condition": "[h_isEdit] && ![HasRole:Admins] && ![HasRole:CitizenDevelopers] && ![HasRole:Low-CodeEngineer] && ![HasRole:Managers]",
+                          "OrderIndex": 0,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Message",
+                              "Value": "You are not allowed to edit items.",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {
+                            "PAP_InternalIdentifier": "Action.CheckEditPermissions",
+                            "PAP_GeneratedCondition": "[h_isEdit] && ![HasRole:Admins] && ![HasRole:CitizenDevelopers] && ![HasRole:Low-CodeEngineer] && ![HasRole:Managers]"
+                          }
+                        },
+                        {
+                          "GlobalId": "00000000-0000-0000-0000-000000000000",
+                          "ActionType": "PlantAnApp.UpdateEntity.92ab3376-b1b4-50c3-b0a9-a9dd2748f50d",
+                          "OrderIndex": 1,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Amount",
+                              "Value": "[p_Amount]",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "RecordId",
+                              "Value": "[QueryString:Repro13047PlainItemId=]",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Title",
+                              "Value": "[p_Title]",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {
+                            "PAP_InternalIdentifier": "Button.Update.UpdateEntity",
+                            "EntityIdentifier": "92ab3376-b1b4-50c3-b0a9-a9dd2748f50d",
+                            "IsUidEnabled": "True"
+                          }
+                        },
+                        {
+                          "GlobalId": "00000000-0000-0000-0000-000000000000",
+                          "ActionType": "InitForm.Csp",
+                          "Condition": "[QueryString:detailPage=false]",
+                          "OrderIndex": 2,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "ContinueExecution",
+                              "Value": true,
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "ModuleId",
+                              "Value": "5f6a8654-84a8-4540-82b2-fbd9ce2496c7",
+                              "IsExpression": true,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Params",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {
+                            "PAP_InternalIdentifier": "Button.Update.RefreshDetailForm"
+                          }
+                        },
+                        {
+                          "GlobalId": "00000000-0000-0000-0000-000000000000",
+                          "ActionType": "InitForm.Csp",
+                          "Condition": "[QueryString:detailPage=false]",
+                          "OrderIndex": 3,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "ContinueExecution",
+                              "Value": true,
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "ModuleId",
+                              "Value": "7a9b6a7b-a5a5-4436-8b9f-c3f376cc595c",
+                              "IsExpression": true,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Params",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {
+                            "PAP_InternalIdentifier": "Button.Update.RefreshDetailTitleForm"
+                          }
+                        },
+                        {
+                          "GlobalId": "00000000-0000-0000-0000-000000000000",
+                          "ActionType": "ShowToast.Csp",
+                          "Condition": "![QueryString:detailPage=false]",
+                          "OrderIndex": 4,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "ContinueExecution",
+                              "Value": true,
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Duration",
+                              "Value": "10",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Heading",
+                              "Value": "Success",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Message",
+                              "Value": "<p>Your data was saved</p><p><a href=\"//[Portal:url]/Repro13047PlainItems/Detail?Repro13047PlainItemId=[QueryString:Repro13047PlainItemId=]\">View details</a></p>",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Position",
+                              "Value": "top-right",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "Style",
+                              "Value": "success",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {
+                            "PAP_InternalIdentifier": "Button.Update.ConfirmationToast",
+                            "PAP_AF_AllowToastClose": "True",
+                            "PAP_AF_Transition": "Slide",
+                            "PAP_AF_StackCount": "3",
+                            "PAP_AF_ShowLoader": "True",
+                            "PAP_AF_LoaderColor": "#FFFF00"
+                          }
+                        },
+                        {
+                          "GlobalId": "00000000-0000-0000-0000-000000000000",
+                          "ActionType": "CloseFormPopup.Csp",
+                          "OrderIndex": 5,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "ContinueExecution",
+                              "Value": true,
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "ModuleId",
+                              "Value": "7866770d-c385-487f-9f30-05aefd4e13d8",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {
+                            "PAP_InternalIdentifier": "Button.Update.ClosePopup"
+                          }
+                        },
+                        {
+                          "GlobalId": "00000000-0000-0000-0000-000000000000",
+                          "ActionType": "FilterListing.Csp",
+                          "Condition": "![QueryString:detailPage=false]",
+                          "OrderIndex": 6,
+                          "IsDisabled": false,
+                          "ActionParameters": [
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "Name": "ActionGridModule",
+                              "Value": "47660569-3638-4403-8b87-70a278d8c1a8",
+                              "IsExpression": false,
+                              "OrderIndex": 0
+                            }
+                          ],
+                          "Metadata": {
+                            "PAP_InternalIdentifier": "Button.Update.RefreshGrid"
+                          }
+                        }
+                      ]
+                    },
+                    "Size": {
+                      "Value": "btn-normal"
+                    },
+                    "Style": {
+                      "Value": "btn-primary"
+                    },
+                    "Type": {
+                      "Value": "primary"
+                    },
+                    "ValidationScope": {
+                      "Value": "entireForm"
+                    }
+                  },
+                  "Metadata": {
+                    "PAP_InternalIdentifier": "Button.Update",
+                    "PAP_Layout": "3,1,0,9"
+                  }
+                }
+              ],
+              "Metadata": {
+                "PAP_RowContainer": "true"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "Kind": "Page",
+  "Format": 1,
+  "GlobalId": "e3c098f7-0123-4f16-92b1-cc432278dbec",
+  "Name": "Detail",
+  "Model": {
+    "Path": "/Repro13047PlainItems/Detail",
+    "Parent": "e0732303-3c11-4b9e-939c-b627c3f6cfd2",
+    "Title": "",
+    "Description": "",
+    "Keywords": "",
+    "Visible": false,
+    "DisableLink": false,
+    "Secure": false,
+    "Skin": "[G]skins/pagebuilder/default-bs5.ascx",
+    "Container": "[G]containers/PageBuilder/nocardnotitle.ascx",
+    "HeadText": "",
+    "SiteMapPriority": 0.5,
+    "Permissions": [
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "EDIT",
+        "Role": "Citizen Developers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "EDIT",
+        "Role": "Low-Code Engineer",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "Admins",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "Citizen Developers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "Low-Code Engineer",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "Managers",
+        "Allow": true
+      }
+    ],
+    "Settings": {
+      "Pa_IconClass": "table"
+    }
+  }
+}

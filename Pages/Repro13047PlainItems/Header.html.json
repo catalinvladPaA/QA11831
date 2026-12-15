@@ -1,0 +1,33 @@
+{
+  "Kind": "Module",
+  "Format": 1,
+  "GlobalId": "b2b0de21-ff71-4724-9ca9-74ef93139332",
+  "Name": "Header",
+  "Model": {
+    "Type": "DNN_HTML",
+    "Definition": "Text/HTML",
+    "Settings": {
+      "InternalIdentifier": "Entity_HtmlModule_92ab3376-b1b4-50c3-b0a9-a9dd2748f50d"
+    },
+    "Permissions": [],
+    "InheritViewPermissions": true,
+    "Placement": {
+      "Title": "Header",
+      "Pane": "ContentPane",
+      "Order": 1,
+      "Container": "",
+      "DisplayTitle": true,
+      "DisplayPrint": true,
+      "DisplaySyndicate": false,
+      "Header": "",
+      "Footer": "",
+      "Alignment": "",
+      "Color": "",
+      "Border": "",
+      "CacheTime": 0,
+      "CacheMethod": "",
+      "Visibility": "Maximized",
+      "Settings": {}
+    }
+  }
+}

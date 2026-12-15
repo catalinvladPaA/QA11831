@@ -1,0 +1,35 @@
+{
+  "Kind": "Module",
+  "Format": 1,
+  "GlobalId": "72a6d39e-4b4c-4232-a17e-282d28b88ff1",
+  "Name": "Tabs",
+  "Model": {
+    "Type": "avt.TabsPro",
+    "Definition": "avt.TabsPro",
+    "Settings": {
+      "InternalIdentifier": "Detail_Tabs_d88ef37e-1775-50d3-91f0-a48ee7b699a5"
+    },
+    "Permissions": [],
+    "InheritViewPermissions": true,
+    "Placement": {
+      "Title": "Tabs",
+      "Pane": "ContentPane",
+      "Order": 7,
+      "Container": "",
+      "DisplayTitle": true,
+      "DisplayPrint": true,
+      "DisplaySyndicate": false,
+      "Header": "",
+      "Footer": "",
+      "Alignment": "",
+      "Color": "",
+      "Border": "",
+      "CacheTime": 0,
+      "CacheMethod": "",
+      "Visibility": "Maximized",
+      "Settings": {}
+    },
+    "ContentText": "<TabsPro>\r\n  <TabsLayout>HorizontalTop</TabsLayout>\r\n  <TabsFullWidth>False</TabsFullWidth>\r\n  <IsCollapsible>False</IsCollapsible>\r\n  <AutoScroll>False</AutoScroll>\r\n  <IsCollapsedInitially>False</IsCollapsedInitially>\r\n  <TabWidth>200</TabWidth>\r\n  <PanelHeight>-1</PanelHeight>\r\n  <TabsProRootClass />\r\n  <LoadProgressively>False</LoadProgressively>\r\n  <Effect>none</Effect>\r\n  <PersistOnPostback>True</PersistOnPostback>\r\n  <PersistInUrl>True</PersistInUrl>\r\n  <PersistInCookies>False</PersistInCookies>\r\n  <Dlg_Display>False</Dlg_Display>\r\n  <Dlg_HtmlTrigger />\r\n  <Dlg_ContentWidth>600</Dlg_ContentWidth>\r\n  <Dlg_ContentHeight>400</Dlg_ContentHeight>\r\n  <Dlg_Modal>False</Dlg_Modal>\r\n  <IncludeFontAwesome>True</IncludeFontAwesome>\r\n  <Delay>1</Delay>\r\n  <AppendIds>False</AppendIds>\r\n  <AccordionOnMobile>True</AccordionOnMobile>\r\n  <ShowEmptyTabs>False</ShowEmptyTabs>\r\n  <Modal_Display>False</Modal_Display>\r\n  <Modal_DisplayHeight>auto</Modal_DisplayHeight>\r\n  <Modal_DisplayMinHeight />\r\n  <Modal_DisplayPlaceholder />\r\n  <Modal_DisplayTitle />\r\n  <Modal_DisplayWidth>80%</Modal_DisplayWidth>\r\n  <ShowLoading>False</ShowLoading>\r\n  <WidgetProvider>{\"name\":\"WidgetProvider\",\"value\":\"Bootstrap5\",\"inherit\":true,\"canOverride\":true}</WidgetProvider>\r\n  <OpenAction>{\"name\":\"OpenAction\",\"value\":\"Click\",\"inherit\":true,\"canOverride\":true}</OpenAction>\r\n  <RevisionNumber>1</RevisionNumber>\r\n  <RevisionLastChangedBy>system</RevisionLastChangedBy>\r\n  <RevisionLastChangedDate>2026-12-15T14:27:06.0791361+00:00</RevisionLastChangedDate>\r\n  <Tabs>\r\n    <Tab>\r\n      <Title>Details</Title>\r\n      <RefName />\r\n      <CssClass />\r\n      <EnableCondition />\r\n      <ShowCondition />\r\n      <ImageType>None</ImageType>\r\n      <IconUrl />\r\n      <IconClass />\r\n      <DisplayAccordion>False</DisplayAccordion>\r\n      <ViewOrder>0</ViewOrder>\r\n      <TabUrl />\r\n      <StackDirection>Vertical</StackDirection>\r\n      <DefaultTab>True</DefaultTab>\r\n      <Reevaluate>False</Reevaluate>\r\n      <UseModuleTitles>True</UseModuleTitles>\r\n      <Localization>\r\n        <en-US>Details</en-US>\r\n      </Localization>\r\n      <Modules>\r\n        <Module>\r\n          <ModuleId>424</ModuleId>\r\n          <ModuleTitle>Details Form</ModuleTitle>\r\n          <ModuleOrder>1</ModuleOrder>\r\n          <DisplayTitle>False</DisplayTitle>\r\n        </Module>\r\n      </Modules>\r\n    </Tab>\r\n  </Tabs>\r\n</TabsPro>",
+    "ContentVersion": "06.00.23.00"
+  }
+}

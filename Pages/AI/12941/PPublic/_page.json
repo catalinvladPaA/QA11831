@@ -1,0 +1,92 @@
+{
+  "Kind": "Page",
+  "Format": 1,
+  "GlobalId": "b6152a99-e62d-42df-9924-7c5688d42bcc",
+  "Name": "P Public",
+  "Model": {
+    "Path": "/AI/12941/PPublic",
+    "Parent": "d3046cbc-6ca6-4194-8def-9dbe6c9ae564",
+    "Title": "12941 public 10",
+    "Description": "",
+    "Keywords": "",
+    "Visible": true,
+    "DisableLink": false,
+    "Secure": false,
+    "Skin": "",
+    "Container": "",
+    "HeadText": "",
+    "SiteMapPriority": 0.0,
+    "Permissions": [
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "ADD",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "CONTENT",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "COPY",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "DELETE",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "EDIT",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "EXPORT",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "IMPORT",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "MANAGE",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "NAVIGATE",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "Administrators",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "All Users",
+        "Allow": true
+      }
+    ],
+    "Settings": {
+      "AllowIndex": "False",
+      "LinkNewWindow": "False"
+    }
+  }
+}

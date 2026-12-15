@@ -1,0 +1,13 @@
+{
+  "Kind": "AppBuilder.Settings",
+  "Format": 1,
+  "GlobalId": "88a8b57f-d111-4261-ba44-9ca1e7b58c4c",
+  "Name": "release-20",
+  "Model": {
+    "Logo": "logo.png"
+  },
+  "Versioning": {
+    "VersionId": "2.0",
+    "LastFullAppExportVersionId": "2.0"
+  }
+}

@@ -1,4 +1,9 @@
 {
-  "ConnectorType": "Database",
-  "Name": "Built-in Database"
+  "Kind": "Connectors.Connector",
+  "Format": 1,
+  "GlobalId": "a7732844-a6f6-451d-88df-36cee32ebf05",
+  "Name": "Built-in Database",
+  "Model": {
+    "Type": "Database"
+  }
 }

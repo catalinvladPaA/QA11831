@@ -1,0 +1,192 @@
+{
+  "Kind": "Module",
+  "Format": 1,
+  "GlobalId": "5f6a8654-84a8-4540-82b2-fbd9ce2496c7",
+  "Name": "Details Form",
+  "Model": {
+    "Type": "PlantAnApp.Form",
+    "Definition": "Form",
+    "Settings": {
+      "InternalIdentifier": "Detail_Form_View_92ab3376-b1b4-50c3-b0a9-a9dd2748f50d"
+    },
+    "Permissions": [],
+    "InheritViewPermissions": true,
+    "Placement": {
+      "Title": "Details Form",
+      "Pane": "ContentPane",
+      "Order": 3,
+      "Container": "",
+      "DisplayTitle": true,
+      "DisplayPrint": true,
+      "DisplaySyndicate": false,
+      "Header": "",
+      "Footer": "",
+      "Alignment": "",
+      "Color": "",
+      "Border": "",
+      "CacheTime": 0,
+      "CacheMethod": "",
+      "Visibility": "Maximized",
+      "Settings": {}
+    },
+    "Content": {
+      "OpenMode": "Inline",
+      "RootCssClasses": "detail-form-root",
+      "CanvasWidthCssClass": "",
+      "ShowLoading": false,
+      "ShowCondition": "",
+      "PopupName": "",
+      "IsDebug": false,
+      "EnableLocalization": true,
+      "EnableAutoSaveDrafts": false,
+      "PreInitHiddenTokensFlag": false,
+      "PreInitHiddenTokens": "",
+      "AfterFieldsInitializationHiddenTokensFlag": false,
+      "AfterFieldsInitializationHiddenTokens": "",
+      "OnPreInit": [
+        {
+          "GlobalId": "00000000-0000-0000-0000-000000000000",
+          "ActionType": "InjectData",
+          "OrderIndex": 0,
+          "IsDisabled": false,
+          "ActionParameters": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "Data",
+              "Value": [
+                {
+                  "name": "original:Title",
+                  "value": ""
+                },
+                {
+                  "name": "original:Amount",
+                  "value": ""
+                }
+              ],
+              "IsExpression": false,
+              "OrderIndex": 0
+            }
+          ],
+          "Metadata": {
+            "PAP_InternalIdentifier": "PreInit.InitializeVariablesWithDefaultValues"
+          }
+        },
+        {
+          "GlobalId": "00000000-0000-0000-0000-000000000000",
+          "ActionType": "PlantAnApp.ReadEntity.92ab3376-b1b4-50c3-b0a9-a9dd2748f50d",
+          "OrderIndex": 1,
+          "IsDisabled": false,
+          "ActionParameters": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "OutputToken",
+              "Value": "original",
+              "IsExpression": false,
+              "OrderIndex": 0
+            },
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "RecordId",
+              "Value": "[QueryString:Repro13047PlainItemId=]",
+              "IsExpression": false,
+              "OrderIndex": 0
+            }
+          ],
+          "Metadata": {
+            "PAP_InternalIdentifier": "PreInit.LoadVariablesValues",
+            "EntityIdentifier": "92ab3376-b1b4-50c3-b0a9-a9dd2748f50d",
+            "IsUidEnabled": "True"
+          }
+        }
+      ],
+      "AfterFieldsInitialization": [
+        {
+          "GlobalId": "00000000-0000-0000-0000-000000000000",
+          "ActionType": "ShowError.Csp",
+          "Condition": "![HasRole:Admins] && ![HasRole:CitizenDevelopers] && ![HasRole:Low-CodeEngineer] && ![HasRole:Managers]",
+          "OrderIndex": 0,
+          "IsDisabled": false,
+          "ActionParameters": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "Message",
+              "Value": "You are not allowed to view this item.",
+              "IsExpression": false,
+              "OrderIndex": 0
+            }
+          ],
+          "Metadata": {
+            "PAP_InternalIdentifier": "Action.CheckViewPermissions",
+            "PAP_GeneratedCondition": "![HasRole:Admins] && ![HasRole:CitizenDevelopers] && ![HasRole:Low-CodeEngineer] && ![HasRole:Managers]"
+          }
+        }
+      ],
+      "Fields": [
+        {
+          "Type": "Container",
+          "Name": "FormData",
+          "Title": "Main Container",
+          "AutoName": false,
+          "VisibleOnLoad": "Visible",
+          "VisibilityReactToFieldChanges": false,
+          "SubmitValueWhenNotVisible": false,
+          "RemoveFromLayoutWhenNotVisible": false,
+          "EnabledOnLoad": "Enabled",
+          "EnableDynamically": false,
+          "SubmitValueWhenDisabled": false,
+          "ActiveState": "Active",
+          "Width": 12,
+          "Offset": 0,
+          "Row": 0,
+          "RowSpan": 1,
+          "Parameters": {
+            "Alignment": {
+              "Value": "start"
+            },
+            "Gap": {
+              "Value": "g-3"
+            },
+            "LayoutMode": {
+              "Value": "vertical"
+            },
+            "Padding": {
+              "Value": "8px 0px"
+            }
+          },
+          "Fields": [
+            {
+              "Type": "ContentBlock",
+              "Name": "c_ViewTemplate",
+              "Title": "",
+              "AutoName": false,
+              "VisibleOnLoad": "Visible",
+              "VisibilityReactToFieldChanges": false,
+              "SubmitValueWhenNotVisible": false,
+              "RemoveFromLayoutWhenNotVisible": false,
+              "EnabledOnLoad": "Enabled",
+              "EnableDynamically": false,
+              "SubmitValueWhenDisabled": false,
+              "ActiveState": "Active",
+              "Width": 12,
+              "Offset": 0,
+              "Row": 0,
+              "RowSpan": 1,
+              "Parameters": {
+                "AuthoringType": {
+                  "Value": "rich"
+                },
+                "RichValue": {
+                  "Value": "<table>\r\n    <tbody>\r\n        <tr>\r\n            <th>Title</th>\r\n            <td>[original:Title='-']</td>\r\n        </tr>\r\n        <tr>\r\n            <th>Amount</th>\r\n            <td>[original:Amount='-']</td>\r\n        </tr>\r\n    </tbody>\r\n</table>"
+                }
+              },
+              "Metadata": {
+                "PAP_InternalIdentifier": "Field.ViewTemplate",
+                "PAP_Layout": "1,0,0,12"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

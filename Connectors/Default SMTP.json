@@ -1,4 +1,9 @@
 {
-  "ConnectorType": "smtp",
-  "Name": "Default SMTP"
+  "Kind": "Connectors.Connector",
+  "Format": 1,
+  "GlobalId": "bfa7eb3f-5deb-478d-b1a4-c49293f094c1",
+  "Name": "Default SMTP",
+  "Model": {
+    "Type": "smtp"
+  }
 }

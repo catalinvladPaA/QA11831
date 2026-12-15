@@ -1,0 +1,402 @@
+{
+  "Kind": "Module",
+  "Format": 1,
+  "GlobalId": "7a9b6a7b-a5a5-4436-8b9f-c3f376cc595c",
+  "Name": "Header Form",
+  "Model": {
+    "Type": "PlantAnApp.Form",
+    "Definition": "Form",
+    "Settings": {
+      "InternalIdentifier": "Detail_Form_Title_92ab3376-b1b4-50c3-b0a9-a9dd2748f50d"
+    },
+    "Permissions": [],
+    "InheritViewPermissions": true,
+    "Placement": {
+      "Title": "Header Form",
+      "Pane": "ContentPane",
+      "Order": 1,
+      "Container": "",
+      "DisplayTitle": true,
+      "DisplayPrint": true,
+      "DisplaySyndicate": false,
+      "Header": "",
+      "Footer": "",
+      "Alignment": "",
+      "Color": "",
+      "Border": "",
+      "CacheTime": 0,
+      "CacheMethod": "",
+      "Visibility": "Maximized",
+      "Settings": {}
+    },
+    "Content": {
+      "OpenMode": "Inline",
+      "RootCssClasses": "header-form-root",
+      "CanvasWidthCssClass": "",
+      "ShowLoading": false,
+      "ShowCondition": "",
+      "PopupName": "",
+      "IsDebug": false,
+      "EnableLocalization": true,
+      "EnableAutoSaveDrafts": false,
+      "PreInitHiddenTokensFlag": false,
+      "PreInitHiddenTokens": "",
+      "AfterFieldsInitializationHiddenTokensFlag": false,
+      "AfterFieldsInitializationHiddenTokens": "",
+      "OnPreInit": [
+        {
+          "GlobalId": "00000000-0000-0000-0000-000000000000",
+          "ActionType": "InjectData",
+          "OrderIndex": 0,
+          "IsDisabled": false,
+          "ActionParameters": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "Data",
+              "Value": [
+                {
+                  "name": "original:Title",
+                  "value": ""
+                },
+                {
+                  "name": "original:Amount",
+                  "value": ""
+                }
+              ],
+              "IsExpression": false,
+              "OrderIndex": 0
+            }
+          ],
+          "Metadata": {
+            "PAP_InternalIdentifier": "PreInit.InitializeVariablesWithDefaultValues"
+          }
+        },
+        {
+          "GlobalId": "00000000-0000-0000-0000-000000000000",
+          "ActionType": "PlantAnApp.ReadEntity.92ab3376-b1b4-50c3-b0a9-a9dd2748f50d",
+          "OrderIndex": 1,
+          "IsDisabled": false,
+          "ActionParameters": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "OutputToken",
+              "Value": "original",
+              "IsExpression": false,
+              "OrderIndex": 0
+            },
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "Name": "RecordId",
+              "Value": "[QueryString:Repro13047PlainItemId=]",
+              "IsExpression": false,
+              "OrderIndex": 0
+            }
+          ],
+          "Metadata": {
+            "PAP_InternalIdentifier": "PreInit.LoadVariablesValues",
+            "EntityIdentifier": "92ab3376-b1b4-50c3-b0a9-a9dd2748f50d",
+            "IsUidEnabled": "True"
+          }
+        }
+      ],
+      "Fields": [
+        {
+          "Type": "Container",
+          "Name": "FormData",
+          "Title": "Main Container",
+          "AutoName": false,
+          "VisibleOnLoad": "Visible",
+          "VisibilityReactToFieldChanges": false,
+          "SubmitValueWhenNotVisible": false,
+          "RemoveFromLayoutWhenNotVisible": false,
+          "EnabledOnLoad": "Enabled",
+          "EnableDynamically": false,
+          "SubmitValueWhenDisabled": false,
+          "ActiveState": "Active",
+          "Width": 12,
+          "Offset": 0,
+          "Row": 0,
+          "RowSpan": 1,
+          "Parameters": {
+            "Alignment": {
+              "Value": "start"
+            },
+            "Gap": {
+              "Value": "g-3"
+            },
+            "LayoutMode": {
+              "Value": "vertical"
+            },
+            "Padding": {
+              "Value": "8px 0px"
+            }
+          },
+          "Fields": [
+            {
+              "Type": "Container",
+              "Name": "Row1",
+              "Title": "Row 1",
+              "AutoName": true,
+              "VisibleOnLoad": "Visible",
+              "VisibilityReactToFieldChanges": false,
+              "SubmitValueWhenNotVisible": false,
+              "RemoveFromLayoutWhenNotVisible": false,
+              "EnabledOnLoad": "Enabled",
+              "EnableDynamically": false,
+              "SubmitValueWhenDisabled": false,
+              "ActiveState": "Active",
+              "Width": 12,
+              "Offset": 0,
+              "Row": 0,
+              "RowSpan": 1,
+              "Parameters": {
+                "Alignment": {
+                  "Value": "start"
+                },
+                "ColumnCount": {
+                  "Value": "12"
+                },
+                "Gap": {
+                  "Value": "g-3"
+                },
+                "LayoutMode": {
+                  "Value": "manual"
+                },
+                "Padding": {
+                  "Value": "8px 0px"
+                }
+              },
+              "Fields": [
+                {
+                  "Type": "ContentBlock",
+                  "Name": "Title",
+                  "Title": "",
+                  "AutoName": false,
+                  "VisibleOnLoad": "Visible",
+                  "VisibilityReactToFieldChanges": false,
+                  "SubmitValueWhenNotVisible": false,
+                  "RemoveFromLayoutWhenNotVisible": false,
+                  "EnabledOnLoad": "Enabled",
+                  "EnableDynamically": false,
+                  "SubmitValueWhenDisabled": false,
+                  "ActiveState": "Active",
+                  "Width": 7,
+                  "Offset": 0,
+                  "Row": 0,
+                  "RowSpan": 1,
+                  "Parameters": {
+                    "AuthoringType": {
+                      "Value": "rich"
+                    },
+                    "RichValue": {
+                      "Value": "<h1>[original:Title] <small>#[original:Id]</small></h1>"
+                    }
+                  },
+                  "Metadata": {
+                    "PAP_InternalIdentifier": "Field.Title",
+                    "PAP_Layout": "1,0,0,7"
+                  }
+                },
+                {
+                  "Type": "Container",
+                  "Name": "ButtonGroup",
+                  "Title": "",
+                  "AutoName": false,
+                  "VisibleOnLoad": "Visible",
+                  "VisibilityReactToFieldChanges": false,
+                  "SubmitValueWhenNotVisible": false,
+                  "RemoveFromLayoutWhenNotVisible": false,
+                  "EnabledOnLoad": "Enabled",
+                  "EnableDynamically": false,
+                  "SubmitValueWhenDisabled": false,
+                  "ActiveState": "Active",
+                  "Width": 5,
+                  "Offset": 7,
+                  "Row": 0,
+                  "RowSpan": 1,
+                  "Parameters": {
+                    "Alignment": {
+                      "Value": "end"
+                    },
+                    "Gap": {
+                      "Value": "g-2"
+                    },
+                    "LayoutMode": {
+                      "Value": "horizontal"
+                    }
+                  },
+                  "Fields": [
+                    {
+                      "Type": "Button",
+                      "Name": "Edit",
+                      "Title": "Edit",
+                      "AutoName": false,
+                      "VisibleOnLoad": "Conditional",
+                      "VisibleOnLoadCondition": "[HasRole:Admins] || [HasRole:CitizenDevelopers] || [HasRole:Low-CodeEngineer] || [HasRole:Managers]",
+                      "VisibilityReactToFieldChanges": false,
+                      "SubmitValueWhenNotVisible": false,
+                      "RemoveFromLayoutWhenNotVisible": true,
+                      "EnabledOnLoad": "Enabled",
+                      "EnableDynamically": false,
+                      "SubmitValueWhenDisabled": false,
+                      "ActiveState": "Active",
+                      "Width": 9,
+                      "Offset": 0,
+                      "Row": 0,
+                      "RowSpan": 1,
+                      "Parameters": {
+                        "Actions": {
+                          "Actions": [
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "ActionType": "ShowError.Csp",
+                              "Condition": "[h_isEdit] && ![HasRole:Admins] && ![HasRole:CitizenDevelopers] && ![HasRole:Low-CodeEngineer] && ![HasRole:Managers]",
+                              "OrderIndex": 0,
+                              "IsDisabled": false,
+                              "ActionParameters": [
+                                {
+                                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                                  "Name": "Message",
+                                  "Value": "You are not allowed to edit items.",
+                                  "IsExpression": false,
+                                  "OrderIndex": 0
+                                }
+                              ],
+                              "Metadata": {
+                                "PAP_InternalIdentifier": "Action.CheckEditPermissions",
+                                "PAP_GeneratedCondition": "[h_isEdit] && ![HasRole:Admins] && ![HasRole:CitizenDevelopers] && ![HasRole:Low-CodeEngineer] && ![HasRole:Managers]"
+                              }
+                            },
+                            {
+                              "GlobalId": "00000000-0000-0000-0000-000000000000",
+                              "ActionType": "OpenFormPopup.Csp",
+                              "OrderIndex": 1,
+                              "IsDisabled": false,
+                              "ActionParameters": [
+                                {
+                                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                                  "Name": "CloseOnEscape",
+                                  "Value": true,
+                                  "IsExpression": false,
+                                  "OrderIndex": 0
+                                },
+                                {
+                                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                                  "Name": "CloseOnX",
+                                  "Value": true,
+                                  "IsExpression": false,
+                                  "OrderIndex": 0
+                                },
+                                {
+                                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                                  "Name": "ContinueExecution",
+                                  "Value": false,
+                                  "IsExpression": false,
+                                  "OrderIndex": 0
+                                },
+                                {
+                                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                                  "Name": "Display",
+                                  "Value": "popup",
+                                  "IsExpression": false,
+                                  "OrderIndex": 0
+                                },
+                                {
+                                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                                  "Name": "ModuleId",
+                                  "Value": "7866770d-c385-487f-9f30-05aefd4e13d8",
+                                  "IsExpression": false,
+                                  "OrderIndex": 0
+                                },
+                                {
+                                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                                  "Name": "QueryString",
+                                  "Value": [
+                                    {
+                                      "name": "detailPage",
+                                      "value": "true"
+                                    }
+                                  ],
+                                  "IsExpression": false,
+                                  "OrderIndex": 0
+                                },
+                                {
+                                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                                  "Name": "ReinitForm",
+                                  "Value": true,
+                                  "IsExpression": false,
+                                  "OrderIndex": 0
+                                },
+                                {
+                                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                                  "Name": "Title",
+                                  "Value": "Edit Repro 13047 Plain Item",
+                                  "IsExpression": false,
+                                  "OrderIndex": 0
+                                },
+                                {
+                                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                                  "Name": "TitleMode",
+                                  "Value": "custom",
+                                  "IsExpression": false,
+                                  "OrderIndex": 0
+                                },
+                                {
+                                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                                  "Name": "Width",
+                                  "Value": "600",
+                                  "IsExpression": false,
+                                  "OrderIndex": 0
+                                },
+                                {
+                                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                                  "Name": "WidthUnit",
+                                  "Value": "px",
+                                  "IsExpression": false,
+                                  "OrderIndex": 0
+                                }
+                              ],
+                              "Metadata": {
+                                "PAP_InternalIdentifier": "Button.Edit.OpenActionFormPopup"
+                              }
+                            }
+                          ]
+                        },
+                        "Size": {
+                          "Value": "btn-normal"
+                        },
+                        "Style": {
+                          "Value": "btn-primary"
+                        },
+                        "Type": {
+                          "Value": "primary"
+                        },
+                        "ValidationScope": {
+                          "Value": "entireForm"
+                        }
+                      },
+                      "Metadata": {
+                        "PAP_InternalIdentifier": "Button.Edit",
+                        "PAP_Layout": "3,1,3,9"
+                      }
+                    }
+                  ],
+                  "Metadata": {
+                    "PAP_AF_ButtonAlign": "2",
+                    "PAP_AF_Buttons": "[\"Edit\"]",
+                    "PAP_FieldKind": "button-group",
+                    "PAP_InternalIdentifier": "Field.ButtonGroup",
+                    "PAP_Layout": "1,1,0,5"
+                  }
+                }
+              ],
+              "Metadata": {
+                "PAP_RowContainer": "true"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

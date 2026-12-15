@@ -1,0 +1,80 @@
+{
+  "Kind": "AppBuilder.Entity",
+  "Format": 1,
+  "GlobalId": "d88ef37e-1775-50d3-91f0-a48ee7b699a5",
+  "Name": "Repro 13047 Product",
+  "Model": {
+    "PluralName": "Repro 13047 Products",
+    "Description": "A product in the catalogue: one record per item we sell.",
+    "Icon": "table",
+    "Namespace": "7da89e3b-ef2b-519c-ab15-d0ac98847141",
+    "NamespaceName": "Repro 13047",
+    "RecordName": "dd234446-3a45-5470-bf70-a563124c9143",
+    "EnableIndexing": false,
+    "ShowDashboardModule": false,
+    "GenerateApiAccess": false,
+    "DisplayInMenu": false,
+    "SupportsOwnership": false,
+    "FormEngine": "Form2",
+    "Page": "bae926b9-3597-4703-b729-5d55de48dd5f",
+    "Properties": [
+      {
+        "GlobalId": "dd234446-3a45-5470-bf70-a563124c9143",
+        "Name": "Product Name",
+        "Description": "The name customers see. Unique in the catalogue.",
+        "Type": "Text",
+        "IsRequired": true,
+        "IsSearchable": true,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 1
+      },
+      {
+        "GlobalId": "81a4be4c-50eb-5b3d-aa33-7e0e982cf91d",
+        "Name": "Weight Kg",
+        "Description": "Shipping weight in kilograms (kg).",
+        "Type": "Decimal",
+        "IsRequired": false,
+        "IsSearchable": false,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 2
+      },
+      {
+        "GlobalId": "1b139f0d-ed3a-5473-a2a6-f742ae2123d4",
+        "Name": "Status",
+        "Description": "One of: Draft, Active, Retired, Archived.",
+        "Type": "Text",
+        "IsRequired": false,
+        "IsSearchable": false,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 3
+      },
+      {
+        "GlobalId": "7b177e98-ef60-5127-b915-b9a21bce530f",
+        "Name": "Notes",
+        "Description": "Free text, for internal use only.",
+        "Type": "LargeText",
+        "IsRequired": false,
+        "IsSearchable": false,
+        "IsFilterable": false,
+        "IsSortable": false,
+        "Order": 4
+      },
+      {
+        "GlobalId": "48393298-a1ee-40d0-9575-1e150b145b25",
+        "Name": "Color",
+        "Description": "The product's main colour, as shown in the catalogue.",
+        "Type": "LargeText",
+        "IsRequired": false,
+        "IsSearchable": false,
+        "IsFilterable": false,
+        "IsSortable": false,
+        "Order": 5
+      }
+    ],
+    "Relations": [],
+    "Permissions": []
+  }
+}

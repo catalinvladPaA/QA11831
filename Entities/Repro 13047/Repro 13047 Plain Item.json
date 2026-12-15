@@ -1,0 +1,44 @@
+{
+  "Kind": "AppBuilder.Entity",
+  "Format": 1,
+  "GlobalId": "92ab3376-b1b4-50c3-b0a9-a9dd2748f50d",
+  "Name": "Repro 13047 Plain Item",
+  "Model": {
+    "PluralName": "Repro 13047 Plain Items",
+    "Icon": "table",
+    "Namespace": "7da89e3b-ef2b-519c-ab15-d0ac98847141",
+    "NamespaceName": "Repro 13047",
+    "RecordName": "ed3551e9-ec9c-59fa-9c33-46d957e47cb5",
+    "EnableIndexing": false,
+    "ShowDashboardModule": false,
+    "GenerateApiAccess": false,
+    "DisplayInMenu": false,
+    "SupportsOwnership": false,
+    "FormEngine": "Form2",
+    "Page": "e0732303-3c11-4b9e-939c-b627c3f6cfd2",
+    "Properties": [
+      {
+        "GlobalId": "ed3551e9-ec9c-59fa-9c33-46d957e47cb5",
+        "Name": "Title",
+        "Type": "Text",
+        "IsRequired": true,
+        "IsSearchable": true,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 1
+      },
+      {
+        "GlobalId": "ec3c2882-436b-52c1-a939-c6eac84dff9a",
+        "Name": "Amount",
+        "Type": "Integer",
+        "IsRequired": false,
+        "IsSearchable": false,
+        "IsFilterable": false,
+        "IsSortable": true,
+        "Order": 2
+      }
+    ],
+    "Relations": [],
+    "Permissions": []
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "Kind": "Page",
+  "Format": 1,
+  "GlobalId": "4ba40e01-435f-440c-8f65-14e61a7bd6d3",
+  "Name": "Detail",
+  "Model": {
+    "Path": "/Repro13047Products/Detail",
+    "Parent": "bae926b9-3597-4703-b729-5d55de48dd5f",
+    "Title": "",
+    "Description": "",
+    "Keywords": "",
+    "Visible": false,
+    "DisableLink": false,
+    "Secure": false,
+    "Skin": "[G]skins/pagebuilder/default-bs5.ascx",
+    "Container": "[G]containers/PageBuilder/nocardnotitle.ascx",
+    "HeadText": "",
+    "SiteMapPriority": 0.5,
+    "Permissions": [
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "EDIT",
+        "Role": "Citizen Developers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "EDIT",
+        "Role": "Low-Code Engineer",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "Admins",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "Citizen Developers",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "Low-Code Engineer",
+        "Allow": true
+      },
+      {
+        "Code": "SYSTEM_TAB",
+        "Key": "VIEW",
+        "Role": "Managers",
+        "Allow": true
+      }
+    ],
+    "Settings": {
+      "Pa_IconClass": "table"
+    }
+  }
+}

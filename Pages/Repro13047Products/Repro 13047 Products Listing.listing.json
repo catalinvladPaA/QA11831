@@ -1,0 +1,1094 @@
+{
+  "Kind": "Module",
+  "Format": 1,
+  "GlobalId": "c5567eab-65e3-4c99-870f-6d5e89abbb24",
+  "Name": "Repro 13047 Products Listing",
+  "Model": {
+    "Type": "Action Grid",
+    "Definition": "avt.ActionGrid",
+    "Settings": {
+      "InternalIdentifier": "Entity_Listing_d88ef37e-1775-50d3-91f0-a48ee7b699a5"
+    },
+    "Permissions": [],
+    "InheritViewPermissions": true,
+    "Placement": {
+      "Title": "Repro 13047 Products Listing",
+      "Pane": "ContentPane",
+      "Order": 3,
+      "Container": "",
+      "DisplayTitle": true,
+      "DisplayPrint": true,
+      "DisplaySyndicate": false,
+      "Header": "",
+      "Footer": "",
+      "Alignment": "",
+      "Color": "",
+      "Border": "",
+      "CacheTime": 0,
+      "CacheMethod": "",
+      "Visibility": "Maximized",
+      "Settings": {}
+    },
+    "Content": {
+      "Settings": {
+        "AditionalHtmlHeader": "",
+        "DataSourceAutoRefreshInterval": "1",
+        "DataSourceRefreshType": "manual",
+        "DefaultDesktopView": "",
+        "DefaultMobileView": "",
+        "DefaultPageSize": "12",
+        "DisplayMode": "Always",
+        "EnableEmbed": "False",
+        "EnableGridSelect": "True",
+        "EnableStickyHead": "False",
+        "ExactSearch": "False",
+        "FiltersEnabled": "True",
+        "GridBtnsGroupIcon": "fa-caret-down",
+        "GridBtnsGroupTitle": "",
+        "GridButtonGroupingOptions": "Off",
+        "GridGroupBtnHorizontalPosition": "Left",
+        "HideEmptyGrid": "False",
+        "HideTableHead": "False",
+        "IncludeFontAwesome": "True",
+        "InitLoadFromTabsPro": "False",
+        "IsDebug": "False",
+        "ItemBtnsGroupIcon": "fa-caret-down",
+        "ItemBtnsGroupTitle": "",
+        "ItemButtonGroupingOptions": "HorizontalAlign",
+        "ItemButtonPosition": "Right",
+        "ItemButtonPositionInColumn": "Right",
+        "LoadOnSearch": "False",
+        "LockIntoEditMode": "False",
+        "ModalRefresh": "False",
+        "NoDataMessage": "No Data",
+        "OnInitJs": "",
+        "OnRefreshJs": "",
+        "PageSizes": "[12,24,48]",
+        "PagerStyle": "TouchFriendly",
+        "PopupName": "",
+        "PopupWidth": "",
+        "RefreshOnTabChange": "False",
+        "RootCSSClasses": "",
+        "SearchDelayTime": "300",
+        "SearchEnabled": "True",
+        "SearchPlaceholder": "Search",
+        "SearchPosition": "ExpandableTop",
+        "SelectAllPosition": "None",
+        "ShowCondition": "",
+        "ShowFilters": "False",
+        "ShowLoading": "True",
+        "ShowTitle": "True",
+        "SyncUrl": "True",
+        "SyncUrlPrefix": "",
+        "TableHeight": "",
+        "TabsProLoading": "True",
+        "TooltipContent": "",
+        "TooltipDataTrigger": "",
+        "TooltipEnabled": "False",
+        "TooltipHeight": "0",
+        "TooltipIcon": "glyphicon-info-sign",
+        "TooltipIconPosition": "right",
+        "TooltipInEdit": "False",
+        "TooltipOrientation": "",
+        "TooltipTitle": "",
+        "TooltipWidth": "0",
+        "UseDragAndDropActions": "False",
+        "WidthCoordinate": "px"
+      },
+      "DataSource": {
+        "Definition": "PlantAnApp.EntityDatasource.d88ef37e-1775-50d3-91f0-a48ee7b699a5",
+        "Parameters": {},
+        "Fields": [
+          {
+            "Name": "ProductName",
+            "Title": "Product Name",
+            "Type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": true,
+            "CanBeSortable": true,
+            "CanBeFilterable": false,
+            "SupportsUpdate": false,
+            "IsNullable": false,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "WeightKg",
+            "Title": "Weight Kg",
+            "Type": "System.Nullable`1[[System.Decimal, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": false,
+            "CanBeSortable": true,
+            "CanBeFilterable": false,
+            "SupportsUpdate": false,
+            "IsNullable": true,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "Status",
+            "Title": "Status",
+            "Type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": false,
+            "CanBeSortable": true,
+            "CanBeFilterable": false,
+            "SupportsUpdate": false,
+            "IsNullable": false,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "Notes",
+            "Title": "Notes",
+            "Type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": false,
+            "CanBeSortable": false,
+            "CanBeFilterable": false,
+            "SupportsUpdate": false,
+            "IsNullable": false,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "Color",
+            "Title": "Color",
+            "Type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": false,
+            "CanBeSortable": false,
+            "CanBeFilterable": false,
+            "SupportsUpdate": false,
+            "IsNullable": false,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "CreatedBy",
+            "Title": "CreatedBy",
+            "Type": "System.Nullable`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": false,
+            "CanBeSortable": true,
+            "CanBeFilterable": true,
+            "SupportsUpdate": false,
+            "IsNullable": true,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "CreatedDate",
+            "Title": "CreatedDate",
+            "Type": "System.Nullable`1[[System.DateTimeOffset, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": false,
+            "CanBeSortable": true,
+            "CanBeFilterable": false,
+            "SupportsUpdate": false,
+            "IsNullable": true,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "LastModifiedBy",
+            "Title": "LastModifiedBy",
+            "Type": "System.Nullable`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": false,
+            "CanBeSortable": true,
+            "CanBeFilterable": true,
+            "SupportsUpdate": false,
+            "IsNullable": true,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "LastModifiedDate",
+            "Title": "LastModifiedDate",
+            "Type": "System.Nullable`1[[System.DateTimeOffset, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": false,
+            "CanBeSortable": true,
+            "CanBeFilterable": false,
+            "SupportsUpdate": false,
+            "IsNullable": true,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "CreatedByUsername",
+            "Title": "CreatedByUsername",
+            "Type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": true,
+            "CanBeSortable": true,
+            "CanBeFilterable": true,
+            "SupportsUpdate": false,
+            "IsNullable": false,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "CreatedByDisplayName",
+            "Title": "CreatedByDisplayName",
+            "Type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": true,
+            "CanBeSortable": true,
+            "CanBeFilterable": true,
+            "SupportsUpdate": false,
+            "IsNullable": false,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "CreatedByEmail",
+            "Title": "CreatedByEmail",
+            "Type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": true,
+            "CanBeSortable": true,
+            "CanBeFilterable": true,
+            "SupportsUpdate": false,
+            "IsNullable": false,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "LastModifiedByUsername",
+            "Title": "LastModifiedByUsername",
+            "Type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": true,
+            "CanBeSortable": true,
+            "CanBeFilterable": true,
+            "SupportsUpdate": false,
+            "IsNullable": false,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "LastModifiedByDisplayName",
+            "Title": "LastModifiedByDisplayName",
+            "Type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": true,
+            "CanBeSortable": true,
+            "CanBeFilterable": true,
+            "SupportsUpdate": false,
+            "IsNullable": false,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "LastModifiedByEmail",
+            "Title": "LastModifiedByEmail",
+            "Type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": true,
+            "CanBeSortable": true,
+            "CanBeFilterable": true,
+            "SupportsUpdate": false,
+            "IsNullable": false,
+            "DefaultValue": ""
+          },
+          {
+            "Name": "Id",
+            "Title": "Id",
+            "Type": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "CanBeSearchable": true,
+            "CanBeSortable": true,
+            "CanBeFilterable": false,
+            "SupportsUpdate": false,
+            "IsNullable": false,
+            "DefaultValue": 0
+          }
+        ]
+      },
+      "Columns": [
+        {
+          "Name": "Id",
+          "Settings": {
+            "AllowHtml": false,
+            "CanBeFilterable": false,
+            "CanBeSearchable": true,
+            "CanBeSortable": true,
+            "CellCondition": null,
+            "ColumnTextAlignment": "left",
+            "ColumnWidth": null,
+            "ColumnWidthCoordinate": null,
+            "EditFieldType": "none",
+            "EnableCondition": null,
+            "FieldCondition": null,
+            "FieldCssClasses": null,
+            "FieldType": "Field",
+            "Format": "",
+            "FormatFilters": false,
+            "HeaderTextAlignment": false,
+            "IsEnabled": true,
+            "IsFilterable": false,
+            "IsInitiallyVisible": true,
+            "IsSearchable": true,
+            "IsSortable": true,
+            "LabelCssClasses": null,
+            "OverrideValueForInlineEdit": null,
+            "ShowInFooter": "no",
+            "ShowInFooterSumDecimals": "2",
+            "ShowInFooterText": null,
+            "ShowInFooterTextAfterSum": null,
+            "ShowInFooterTextBeforeSum": null,
+            "ShowOnDesktop": true,
+            "ShowOnDetail": false,
+            "ShowOnLargeScreens": true,
+            "ShowOnMobile": true,
+            "ShowOnTablet": true,
+            "Template": "",
+            "Title": "Id",
+            "TooltipContent": null,
+            "TooltipDataTrigger": "click",
+            "TooltipEnabled": false,
+            "TooltipHeight": 0,
+            "TooltipIcon": null,
+            "TooltipIconPosition": "right",
+            "TooltipInEdit": false,
+            "TooltipOrientation": "top",
+            "TooltipTitle": null,
+            "TooltipWidth": 0
+          },
+          "Metadata": {
+            "PAP_InternalIdentifier": "Field.Id"
+          }
+        },
+        {
+          "Name": "ProductName",
+          "Settings": {
+            "AllowHtml": true,
+            "CanBeFilterable": false,
+            "CanBeSearchable": true,
+            "CanBeSortable": true,
+            "CellCondition": null,
+            "ColumnTextAlignment": "left",
+            "ColumnWidth": null,
+            "ColumnWidthCoordinate": null,
+            "EditFieldType": "none",
+            "EnableCondition": null,
+            "FieldCondition": null,
+            "FieldCssClasses": null,
+            "FieldType": "Field",
+            "Format": "Link",
+            "FormatFilters": false,
+            "HeaderTextAlignment": false,
+            "IsEnabled": true,
+            "IsFilterable": false,
+            "IsInitiallyVisible": true,
+            "IsSearchable": true,
+            "IsSortable": true,
+            "LabelCssClasses": null,
+            "OverrideValueForInlineEdit": null,
+            "ShowInFooter": "no",
+            "ShowInFooterSumDecimals": "2",
+            "ShowInFooterText": null,
+            "ShowInFooterTextAfterSum": null,
+            "ShowInFooterTextBeforeSum": null,
+            "ShowOnDesktop": true,
+            "ShowOnDetail": false,
+            "ShowOnLargeScreens": true,
+            "ShowOnMobile": true,
+            "ShowOnTablet": true,
+            "Template": "",
+            "Title": "Product Name",
+            "TooltipContent": null,
+            "TooltipDataTrigger": "click",
+            "TooltipEnabled": false,
+            "TooltipHeight": 0,
+            "TooltipIcon": null,
+            "TooltipIconPosition": "right",
+            "TooltipInEdit": false,
+            "TooltipOrientation": "top",
+            "TooltipTitle": null,
+            "TooltipWidth": 0
+          },
+          "Metadata": {
+            "PAP_InternalIdentifier": "Field.dd234446-3a45-5470-bf70-a563124c9143"
+          },
+          "FormatParameters": {
+            "Link": {
+              "Value": "//[Portal:url]/Repro13047Products/Detail?Repro13047ProductId=[Id]",
+              "IsExpression": false
+            },
+            "Target": {
+              "Value": "_self",
+              "IsExpression": false
+            }
+          }
+        },
+        {
+          "Name": "WeightKg",
+          "Settings": {
+            "AllowHtml": false,
+            "CanBeFilterable": false,
+            "CanBeSearchable": false,
+            "CanBeSortable": true,
+            "CellCondition": null,
+            "ColumnTextAlignment": "left",
+            "ColumnWidth": null,
+            "ColumnWidthCoordinate": null,
+            "EditFieldType": "none",
+            "EnableCondition": null,
+            "FieldCondition": null,
+            "FieldCssClasses": null,
+            "FieldType": "Field",
+            "Format": "Number",
+            "FormatFilters": false,
+            "HeaderTextAlignment": false,
+            "IsEnabled": true,
+            "IsFilterable": false,
+            "IsInitiallyVisible": true,
+            "IsSearchable": false,
+            "IsSortable": true,
+            "LabelCssClasses": null,
+            "OverrideValueForInlineEdit": null,
+            "ShowInFooter": "no",
+            "ShowInFooterSumDecimals": "2",
+            "ShowInFooterText": null,
+            "ShowInFooterTextAfterSum": null,
+            "ShowInFooterTextBeforeSum": null,
+            "ShowOnDesktop": true,
+            "ShowOnDetail": false,
+            "ShowOnLargeScreens": true,
+            "ShowOnMobile": true,
+            "ShowOnTablet": true,
+            "Template": "",
+            "Title": "Weight Kg",
+            "TooltipContent": null,
+            "TooltipDataTrigger": "click",
+            "TooltipEnabled": false,
+            "TooltipHeight": 0,
+            "TooltipIcon": null,
+            "TooltipIconPosition": "right",
+            "TooltipInEdit": false,
+            "TooltipOrientation": "top",
+            "TooltipTitle": null,
+            "TooltipWidth": 0
+          },
+          "Metadata": {
+            "PAP_InternalIdentifier": "Field.81a4be4c-50eb-5b3d-aa33-7e0e982cf91d"
+          },
+          "FormatParameters": {
+            "DecimalPlaces": {
+              "Value": 4,
+              "IsExpression": false
+            }
+          }
+        },
+        {
+          "Name": "Status",
+          "Settings": {
+            "AllowHtml": false,
+            "CanBeFilterable": false,
+            "CanBeSearchable": false,
+            "CanBeSortable": true,
+            "CellCondition": null,
+            "ColumnTextAlignment": "left",
+            "ColumnWidth": null,
+            "ColumnWidthCoordinate": null,
+            "EditFieldType": "none",
+            "EnableCondition": null,
+            "FieldCondition": null,
+            "FieldCssClasses": null,
+            "FieldType": "Field",
+            "Format": "",
+            "FormatFilters": false,
+            "HeaderTextAlignment": false,
+            "IsEnabled": true,
+            "IsFilterable": false,
+            "IsInitiallyVisible": true,
+            "IsSearchable": false,
+            "IsSortable": true,
+            "LabelCssClasses": null,
+            "OverrideValueForInlineEdit": null,
+            "ShowInFooter": "no",
+            "ShowInFooterSumDecimals": "2",
+            "ShowInFooterText": null,
+            "ShowInFooterTextAfterSum": null,
+            "ShowInFooterTextBeforeSum": null,
+            "ShowOnDesktop": true,
+            "ShowOnDetail": false,
+            "ShowOnLargeScreens": true,
+            "ShowOnMobile": true,
+            "ShowOnTablet": true,
+            "Template": "",
+            "Title": "Status",
+            "TooltipContent": null,
+            "TooltipDataTrigger": "click",
+            "TooltipEnabled": false,
+            "TooltipHeight": 0,
+            "TooltipIcon": null,
+            "TooltipIconPosition": "right",
+            "TooltipInEdit": false,
+            "TooltipOrientation": "top",
+            "TooltipTitle": null,
+            "TooltipWidth": 0
+          },
+          "Metadata": {
+            "PAP_InternalIdentifier": "Field.1b139f0d-ed3a-5473-a2a6-f742ae2123d4"
+          }
+        },
+        {
+          "Name": "Notes",
+          "Settings": {
+            "AllowHtml": false,
+            "CanBeFilterable": false,
+            "CanBeSearchable": false,
+            "CanBeSortable": false,
+            "CellCondition": null,
+            "ColumnTextAlignment": "left",
+            "ColumnWidth": null,
+            "ColumnWidthCoordinate": null,
+            "EditFieldType": "none",
+            "EnableCondition": null,
+            "FieldCondition": null,
+            "FieldCssClasses": null,
+            "FieldType": "Field",
+            "Format": "",
+            "FormatFilters": false,
+            "HeaderTextAlignment": false,
+            "IsEnabled": true,
+            "IsFilterable": false,
+            "IsInitiallyVisible": true,
+            "IsSearchable": false,
+            "IsSortable": false,
+            "LabelCssClasses": null,
+            "OverrideValueForInlineEdit": null,
+            "ShowInFooter": "no",
+            "ShowInFooterSumDecimals": "2",
+            "ShowInFooterText": null,
+            "ShowInFooterTextAfterSum": null,
+            "ShowInFooterTextBeforeSum": null,
+            "ShowOnDesktop": true,
+            "ShowOnDetail": false,
+            "ShowOnLargeScreens": true,
+            "ShowOnMobile": true,
+            "ShowOnTablet": true,
+            "Template": "",
+            "Title": "Notes",
+            "TooltipContent": null,
+            "TooltipDataTrigger": "click",
+            "TooltipEnabled": false,
+            "TooltipHeight": 0,
+            "TooltipIcon": null,
+            "TooltipIconPosition": "right",
+            "TooltipInEdit": false,
+            "TooltipOrientation": "top",
+            "TooltipTitle": null,
+            "TooltipWidth": 0
+          },
+          "Metadata": {
+            "PAP_InternalIdentifier": "Field.7b177e98-ef60-5127-b915-b9a21bce530f"
+          }
+        },
+        {
+          "Name": "Color",
+          "Settings": {
+            "AllowHtml": false,
+            "CanBeFilterable": false,
+            "CanBeSearchable": false,
+            "CanBeSortable": false,
+            "CellCondition": null,
+            "ColumnTextAlignment": "left",
+            "ColumnWidth": null,
+            "ColumnWidthCoordinate": null,
+            "EditFieldType": "none",
+            "EnableCondition": null,
+            "FieldCondition": null,
+            "FieldCssClasses": null,
+            "FieldType": "Field",
+            "Format": "",
+            "FormatFilters": false,
+            "HeaderTextAlignment": false,
+            "IsEnabled": true,
+            "IsFilterable": false,
+            "IsInitiallyVisible": true,
+            "IsSearchable": false,
+            "IsSortable": false,
+            "LabelCssClasses": null,
+            "OverrideValueForInlineEdit": null,
+            "ShowInFooter": "no",
+            "ShowInFooterSumDecimals": "2",
+            "ShowInFooterText": null,
+            "ShowInFooterTextAfterSum": null,
+            "ShowInFooterTextBeforeSum": null,
+            "ShowOnDesktop": true,
+            "ShowOnDetail": false,
+            "ShowOnLargeScreens": true,
+            "ShowOnMobile": true,
+            "ShowOnTablet": true,
+            "Template": "",
+            "Title": "Color",
+            "TooltipContent": null,
+            "TooltipDataTrigger": "click",
+            "TooltipEnabled": false,
+            "TooltipHeight": 0,
+            "TooltipIcon": null,
+            "TooltipIconPosition": "right",
+            "TooltipInEdit": false,
+            "TooltipOrientation": "top",
+            "TooltipTitle": null,
+            "TooltipWidth": 0
+          },
+          "Metadata": {
+            "PAP_InternalIdentifier": "Field.48393298-a1ee-40d0-9575-1e150b145b25"
+          }
+        }
+      ],
+      "ItemButtons": [
+        {
+          "Name": "Edit",
+          "Roles": [
+            "Admins",
+            "Citizen Developers",
+            "Low-Code Engineer",
+            "Managers"
+          ],
+          "Settings": {
+            "AskForConfirmation": false,
+            "AutoName": false,
+            "ConfirmationCancel": null,
+            "ConfirmationMessage": null,
+            "ConfirmationOk": null,
+            "CssClass": "default",
+            "CustomCssClass": null,
+            "EnableCondition": null,
+            "FaIconClass": "fas fa-pen",
+            "Help": "Edit",
+            "IconClass": "",
+            "JsCode": null,
+            "OrderIndex": 0,
+            "PermissionAllUsers": false,
+            "RunAt": "Server",
+            "ShowCondition": "([HasRole:Admins] || [HasRole:CitizenDevelopers] || [HasRole:Low-CodeEngineer] || [HasRole:Managers])",
+            "Title": ""
+          },
+          "Metadata": {
+            "PAP_InternalIdentifier": "Button.Edit"
+          },
+          "ItemActions": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "ActionType": "OpenFormPopup.Csp",
+              "OrderIndex": 0,
+              "IsDisabled": false,
+              "ActionParameters": [
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "CloseOnEscape",
+                  "Value": true,
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "CloseOnX",
+                  "Value": true,
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "ContinueExecution",
+                  "Value": false,
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "Display",
+                  "Value": "popup",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "ModuleId",
+                  "Value": "582a2fae-6ad6-4b6f-b0c6-a4cbb19bc708",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "QueryString",
+                  "Value": [
+                    {
+                      "name": "Repro13047ProductId",
+                      "value": "[Id]"
+                    }
+                  ],
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "ReinitForm",
+                  "Value": true,
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "Title",
+                  "Value": "Edit Repro 13047 Product",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "TitleMode",
+                  "Value": "custom",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "Width",
+                  "Value": "600",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "WidthUnit",
+                  "Value": "px",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                }
+              ],
+              "Metadata": {
+                "PAP_InternalIdentifier": "Button.Edit.OpenForm"
+              }
+            }
+          ]
+        },
+        {
+          "Name": "Delete",
+          "Roles": [
+            "Admins",
+            "Citizen Developers",
+            "Low-Code Engineer",
+            "Managers"
+          ],
+          "Settings": {
+            "AskForConfirmation": true,
+            "AutoName": false,
+            "ConfirmationCancel": "No",
+            "ConfirmationMessage": "Delete this Repro 13047 Product? Note: Any related fields that reference this record will lose their value.",
+            "ConfirmationOk": "Yes",
+            "CssClass": "danger",
+            "CustomCssClass": null,
+            "EnableCondition": null,
+            "FaIconClass": "fas fa-trash",
+            "Help": "Delete",
+            "IconClass": "",
+            "JsCode": null,
+            "OrderIndex": 1,
+            "PermissionAllUsers": false,
+            "RunAt": "Server",
+            "ShowCondition": "([HasRole:Admins] || [HasRole:CitizenDevelopers] || [HasRole:Low-CodeEngineer] || [HasRole:Managers])",
+            "Title": ""
+          },
+          "Metadata": {
+            "PAP_InternalIdentifier": "Button.Delete"
+          },
+          "ItemActions": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "ActionType": "PlantAnApp.DeleteEntity.d88ef37e-1775-50d3-91f0-a48ee7b699a5",
+              "OrderIndex": 0,
+              "IsDisabled": false,
+              "ActionParameters": [
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "RecordId",
+                  "Value": "[Id]",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                }
+              ],
+              "Metadata": {
+                "PAP_InternalIdentifier": "Button.Delete.DeleteEntity",
+                "EntityIdentifier": "d88ef37e-1775-50d3-91f0-a48ee7b699a5",
+                "IsUidEnabled": "True"
+              }
+            },
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "ActionType": "DataSource.Refresh",
+              "OrderIndex": 1,
+              "IsDisabled": false,
+              "ActionParameters": [],
+              "Metadata": {
+                "PAP_InternalIdentifier": "Button.Delete.RefreshDatasource"
+              }
+            }
+          ]
+        }
+      ],
+      "GridButtons": [
+        {
+          "Name": "Add",
+          "Roles": [
+            "Admins",
+            "Citizen Developers",
+            "Low-Code Engineer",
+            "Managers"
+          ],
+          "Settings": {
+            "AskForConfirmation": false,
+            "AutoName": false,
+            "ConfirmationCancel": null,
+            "ConfirmationMessage": null,
+            "ConfirmationOk": null,
+            "ConfirmationPosition": "centered",
+            "CssClass": "primary",
+            "CustomCssClass": null,
+            "EnableCondition": null,
+            "EnableSelection": false,
+            "FaIconClass": null,
+            "Help": "Add",
+            "HorizontalPosition": "Left",
+            "IconClass": null,
+            "JsCode": null,
+            "OrderIndex": 0,
+            "PermissionAllUsers": false,
+            "RequiresData": false,
+            "RequiresSelection": false,
+            "RunAt": "Server",
+            "ShowCondition": null,
+            "ShowCount": false,
+            "SumCoefficient": null,
+            "SumColumn": null,
+            "SumMode": "Default",
+            "TextAfterSum": null,
+            "TextBeforeSum": null,
+            "Title": "New",
+            "VerticalPosition": "Top"
+          },
+          "Metadata": {
+            "PAP_InternalIdentifier": "Button.Add"
+          },
+          "BulkActions": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "ActionType": "OpenFormPopup.Csp",
+              "OrderIndex": 0,
+              "IsDisabled": false,
+              "ActionParameters": [
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "CloseOnEscape",
+                  "Value": true,
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "CloseOnX",
+                  "Value": true,
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "ContinueExecution",
+                  "Value": false,
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "Display",
+                  "Value": "popup",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "ModuleId",
+                  "Value": "582a2fae-6ad6-4b6f-b0c6-a4cbb19bc708",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "QueryString",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "ReinitForm",
+                  "Value": true,
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "Title",
+                  "Value": "Add Repro 13047 Product",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "TitleMode",
+                  "Value": "custom",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "Width",
+                  "Value": "600",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "WidthUnit",
+                  "Value": "px",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                }
+              ],
+              "Metadata": {
+                "PAP_InternalIdentifier": "Button.Add.OpenForm"
+              }
+            }
+          ]
+        },
+        {
+          "Name": "Export",
+          "Roles": [
+            "Admins",
+            "Citizen Developers",
+            "Low-Code Engineer",
+            "Managers"
+          ],
+          "Settings": {
+            "AskForConfirmation": false,
+            "AutoName": true,
+            "ConfirmationCancel": null,
+            "ConfirmationMessage": null,
+            "ConfirmationOk": null,
+            "ConfirmationPosition": "centered",
+            "CssClass": "link",
+            "CustomCssClass": null,
+            "EnableCondition": null,
+            "EnableSelection": false,
+            "FaIconClass": null,
+            "Help": "Export",
+            "HorizontalPosition": "Right",
+            "IconClass": null,
+            "JsCode": null,
+            "OrderIndex": 1,
+            "PermissionAllUsers": false,
+            "RequiresData": false,
+            "RequiresSelection": false,
+            "RunAt": "Server",
+            "ShowCondition": null,
+            "ShowCount": false,
+            "SumCoefficient": null,
+            "SumColumn": null,
+            "SumMode": "Default",
+            "TextAfterSum": null,
+            "TextBeforeSum": null,
+            "Title": "Export",
+            "VerticalPosition": "Bottom"
+          },
+          "Metadata": {
+            "PAP_InternalIdentifier": "Button.Export"
+          },
+          "BulkActions": [
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "ActionType": "ExcelFromEntityList",
+              "OrderIndex": 0,
+              "IsDisabled": false,
+              "ActionParameters": [
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "Duplicates",
+                  "Value": "Rename",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "IncludeAllFields",
+                  "Value": true,
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "StoreAbsoluteURL",
+                  "Value": "ExcelUrl",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                }
+              ],
+              "Metadata": {
+                "PAP_InternalIdentifier": "Button.Export.ExportXlsx"
+              }
+            },
+            {
+              "GlobalId": "00000000-0000-0000-0000-000000000000",
+              "ActionType": "RedirectToUrl",
+              "OrderIndex": 1,
+              "IsDisabled": false,
+              "ActionParameters": [
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "ForceDownload",
+                  "Value": true,
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                },
+                {
+                  "GlobalId": "00000000-0000-0000-0000-000000000000",
+                  "Name": "Url",
+                  "Value": "[ExcelUrl]",
+                  "IsExpression": false,
+                  "OrderIndex": 0
+                }
+              ],
+              "Metadata": {
+                "PAP_InternalIdentifier": "Button.Export.RedirectUrl"
+              }
+            }
+          ]
+        }
+      ],
+      "ItemButtonGroups": [],
+      "GridButtonGroups": [],
+      "Views": [
+        {
+          "Name": "Calendar",
+          "IsEnabled": false,
+          "Settings": {
+            "EventCssClasses": null
+          }
+        },
+        {
+          "Name": "Cards",
+          "IsEnabled": false,
+          "Settings": {
+            "CardCssClasses": null,
+            "DefaultPageSize": 10,
+            "ItemButtonGroupingOptions": 0,
+            "ItemButtonPositionInColumn": 0,
+            "PageSizes": "10,20,50"
+          }
+        },
+        {
+          "Name": "Conversation",
+          "IsEnabled": false,
+          "Settings": {}
+        },
+        {
+          "Name": "DataTable",
+          "IsEnabled": true,
+          "Settings": {
+            "DefaultPageSize": 10,
+            "ItemButtonGroupingOptions": 0,
+            "ItemButtonPosition": 0,
+            "ItemButtonPositionInColumn": 0,
+            "PageSizes": "10,20,50",
+            "RowCssClasses": null
+          }
+        },
+        {
+          "Name": "Hierarchy",
+          "IsEnabled": false,
+          "Settings": {}
+        },
+        {
+          "Name": "Kanban",
+          "IsEnabled": false,
+          "Settings": {}
+        }
+      ]
+    }
+  }
+}
